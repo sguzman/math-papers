@@ -5,7 +5,7 @@
 - Working title: Exact tower selectors, passive frames and iterator traces in pure S
 - Owner: sguzman/lemora; source branch research/frontier14-proof-resume; use a dedicated editorial branch from the pinned baseline, after checking upstream active work.
 - Baseline: 423f72506616a8fc3cff4de99e2c99d69003ce14
-- Authorization/status: approved. Approved by owner on 2026-12-02 for the exact preparation scope; see [authorization record](../intake/reconciliation/author-decision-packet.md). Final publication approval remains separate. Use dedicated editorial branches where needed; preserve active research.
+- Authorization/status: in-progress; approved. Approved by owner on 2026-12-02 for the exact preparation scope; see [authorization record](../intake/reconciliation/author-decision-packet.md). Final publication approval remains separate. Use dedicated editorial branches where needed; preserve active research.
 
 ## Scope
 
@@ -22,3 +22,7 @@ One canonical source with a matching compiled PDF, bibliography, accurate disclo
 ## Non-goals
 
 No new instruction synthesis, universality proof, register-machine simulation, expanded census, frontier15, prize claim or external submission. No substantive new research required. Separate regular-event and frontier14 papers are outside this commission.
+
+## Execution checkpoint — 2026-12-02
+
+[Consolidated editorial draft](https://github.com/sguzman/lemora/blob/dc40f382de9cf12ea396369e7d5a5ddcdfddefb0/problems/wolfram-s-combinator/paper/tower-calling-conventions.tex) and theorem mapping committed and verified remotely. Original three notes retained. Unindexed Lean reachability distinguished from explicit contraction counts; normal-register LO macro gap distinguished from machine-level open problems. Final formula/primary-source checks, clean Lean/Rust replay, PDF and rights clearance outstanding. No supersession or release.

@@ -151,6 +151,11 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - P04 and IntegraX builds remain deferred: direct retrieval DNS failure reported previously, no recorded P04 run. Avoid repeated identical diagnostics. GitHub connector writes work. Previous headquarters CI and Pages passed at 86b1a36.
 - Next: begin tower-family consolidation on separate branch. Plan clean pinned frontier14 replay using existing memory-bounded scripts; do not imply prior logs satisfy fresh replay. Resolve build routes for all papers before final release.
 
+## Tower consolidation started (2026-12-02)
+- Dedicated Lemora editorial/tower-release branch at dc40f382de9cf12ea396369e7d5a5ddcdfddefb0; combined draft and claim/theorem map persisted and verified. All three original notes retained, no registry supersession yet. No new proof or test execution.
+- All four authorized preparation tracks initiated. Headquarters CI and Pages passed at 1f5d984. Build route remains unresolved for P04/IntegraX; Frontier14 independent replay and tower source/Lean/Rust checks remain.
+- Next: audit merged tower definitions and exact adapter/orbit formulas against pinned Lean, then resolve PDF build route by exact source transfer or scoped hosted build; do not repeat DNS diagnostics. If a clean heavy replay needs owner's local environment, prepare one bounded consolidated handoff rather than claim success. Final publication still requires approval.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

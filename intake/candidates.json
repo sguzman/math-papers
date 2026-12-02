@@ -553,9 +553,15 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
-      "next_action": "Proposed single combined manuscript; retain source record until authorized upstream consolidation and verified replacement.",
+      "next_action": "Combined editorial draft exists; verify exact formulas, primary-source attribution, pinned Lean/Rust replay and PDF before replacement/supersession.",
       "family": "lemora-pure-s-tower-calling-conventions",
-      "commission": "commissions/lemora-tower-calling-conventions.md"
+      "commission": "commissions/lemora-tower-calling-conventions.md",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/tower-release",
+        "commit": "dc40f382de9cf12ea396369e7d5a5ddcdfddefb0",
+        "status": "in-progress"
+      }
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a02-framed-selector",
@@ -584,9 +590,15 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
-      "next_action": "Proposed single combined manuscript; retain source record until authorized upstream consolidation and verified replacement.",
+      "next_action": "Combined editorial draft exists; verify exact formulas, primary-source attribution, pinned Lean/Rust replay and PDF before replacement/supersession.",
       "family": "lemora-pure-s-tower-calling-conventions",
-      "commission": "commissions/lemora-tower-calling-conventions.md"
+      "commission": "commissions/lemora-tower-calling-conventions.md",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/tower-release",
+        "commit": "dc40f382de9cf12ea396369e7d5a5ddcdfddefb0",
+        "status": "in-progress"
+      }
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-b02-tower-iterator",
@@ -615,9 +627,15 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
-      "next_action": "Proposed single combined manuscript; retain source record until authorized upstream consolidation and verified replacement.",
+      "next_action": "Combined editorial draft exists; verify exact formulas, primary-source attribution, pinned Lean/Rust replay and PDF before replacement/supersession.",
       "family": "lemora-pure-s-tower-calling-conventions",
-      "commission": "commissions/lemora-tower-calling-conventions.md"
+      "commission": "commissions/lemora-tower-calling-conventions.md",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/tower-release",
+        "commit": "dc40f382de9cf12ea396369e7d5a5ddcdfddefb0",
+        "status": "in-progress"
+      }
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
