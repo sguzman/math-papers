@@ -625,7 +625,7 @@
       "project": "Zetral",
       "source_path": "papers/obstructions/01-small-window-spectrum/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -651,14 +651,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p01.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific review and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-02-theta-pencil-obstructions-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/02-theta-pencil-obstructions/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -684,14 +687,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p02.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific review and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-03-fixed-zero-system-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/03-fixed-zero-system/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -717,7 +723,10 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p03.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific review and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-04-shift-heat-inequivalence-paper",
@@ -760,7 +769,7 @@
       "project": "Zetral",
       "source_path": "papers/obstructions/05-sampling-obstructions/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -786,7 +795,10 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p05.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific review and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-06-sobolev-parity-trace-paper",

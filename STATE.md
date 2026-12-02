@@ -43,6 +43,12 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Retained as candidate; no independent proof replay, PDF byte/visual inspection, primary-literature review or author/rights approval claimed. Do not require a blanket independent-review gate for properly labeled unreviewed preprints unless the source specifically requires it or material claims remain unsupported.
 - Frontier14 assessment CI and Pages deployment passed. Next: batch editorial screening of Zetral canonical collection and remaining Lemora sources; prepare consolidated author/rights decisions and proposed upstream commissions, then admission checks.
 
+## Zetral screening batch 1 (2026-12-02)
+- Screened P01, P02, P03 and P05 at the pinned acceptance snapshot; item-specific assessments in intake/assessments/. All remain candidates, not ready or published. P02 primary-source theta specialization and P05 conditional kernel input explicitly flagged.
+- Initial screenings: 5/24 Zetral canonical manuscripts, 1/21 Lemora, 0/1 IntegraX = 6/46 active records (including the deferred frontier14).
+- P04 pilot CI and Pages deployment succeeded at dacca9a. Website public catalogue unchanged because there are no new releases or forthcoming-status changes.
+- Next batch: P06-A, P06-B, P07, P08-A/B; retain explicit proof and literature limits, then continue through remaining canonical collection.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
