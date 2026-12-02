@@ -26,8 +26,14 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Final upstream acceptance evidence linked; individual archive admission and independent review remain pending. P16 still gated, P09/P22 audit-only.
 - Architecture commit cdf1919 validation and Pages deployment succeeded. Next: Lemora branch reconciliation, then pilot assessments.
 
+## Lemora branch reconciliation (2026-12-02)
+- All 26 listed branches (25 distinct commit trees) screened for LaTeX/PDF paths; 21 unique manuscript paths, no new paths, one tracked PDF. Preferred source revisions recorded; main takes precedence for shared manuscripts, current frontier14-proof-resume for branch-only work. Content-level equivalence and overlap not established.
+- [Reconciliation report](intake/reconciliation/lemora-2026-12-02.md) records exact branch heads and source paths. Current frontier branch: 423f72506616a8fc3cff4de99e2c99d69003ce14.
+- 46 active candidate records, two superseded, two prospective. Previous Zetral reconciliation CI and Pages deployment succeeded.
+- Next: individual frontier14 pilot assessment; fresh independent proof replay is explicitly outstanding upstream, author attribution is not finalized.
+
 ## Next unfinished work (in order)
-1. Inventory reconciliation: Zetral complete. Inspect upstream Lemora paper branch alternatives (including frontier branches), check other relevant branches only where manuscript-bearing, and resolve versions, archived drafts and families. Record candidate reasons and exact source revisions.
+1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Pilot the Lemora frontier14 paper: inspect current source, PDF and evidence; verify the exact bounded claim, limitations, authorship, references, AI disclosure, rights and rendering. Record pass/fail and proposed metadata; do not admit if defects remain.
 3. Pilot Zetral: reconcile upstream readiness and remaining integrity gates; choose one self-contained manuscript; apply same checklist.
 4. Batch candidate assessment by family, grouping overlapping results and recording deferrals. Create scoped commissions for missing or substantively revised manuscripts in their owning projects. Reproduce exact pinned upstream source PDFs in isolation only when necessary; author, revise or research centrally only within a separately approved exception. Reconcile prospective, planned and draft records alongside candidate families.

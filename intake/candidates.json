@@ -32,6 +32,12 @@
       "repository": "sguzman/zetral",
       "branch": "research/obstruction-papers",
       "commit": "9d394d8963f92dcc3bed8d3863eb2246d3809452"
+    },
+    {
+      "project": "Lemora",
+      "repository": "sguzman/lemora",
+      "branch": "research/frontier14-proof-resume",
+      "commit": "423f72506616a8fc3cff4de99e2c99d69003ce14"
     }
   ],
   "entries": [
@@ -58,7 +64,7 @@
       "project": "Lemora",
       "source_path": "problems/erdos-1052/paper/exceptional-basin-reduction.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -69,14 +75,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-1052-paper-unitary-perfect-reductions",
       "project": "Lemora",
       "source_path": "problems/erdos-1052/paper/unitary-perfect-reductions.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -95,14 +102,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-1191-paper-stability-and-localization",
       "project": "Lemora",
       "source_path": "problems/erdos-1191/paper/stability-and-localization.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -121,14 +129,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-128-paper-fixed-direction-certificate",
       "project": "Lemora",
       "source_path": "problems/erdos-128/paper/fixed-direction-certificate.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -147,14 +156,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-128-paper-one-exception",
       "project": "Lemora",
       "source_path": "problems/erdos-128/paper/one-exception.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -173,14 +183,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-128-paper-two-exceptions",
       "project": "Lemora",
       "source_path": "problems/erdos-128/paper/two-exceptions.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -199,14 +210,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-159-paper-ramsey-exchange-quadratic",
       "project": "Lemora",
       "source_path": "problems/erdos-159/paper/ramsey-exchange-quadratic.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -225,14 +237,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-241-paper-signed-packing-and-lifts",
       "project": "Lemora",
       "source_path": "problems/erdos-241/paper/signed-packing-and-lifts.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -251,14 +264,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-30-paper-trimming-and-smoothing",
       "project": "Lemora",
       "source_path": "problems/erdos-30/paper/trimming-and-smoothing.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -277,14 +291,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-470-paper-odd-core-extensions",
       "project": "Lemora",
       "source_path": "problems/erdos-470/paper/odd-core-extensions.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -303,14 +318,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-552-paper-degree-and-construction-barriers",
       "project": "Lemora",
       "source_path": "problems/erdos-552/paper/degree-and-construction-barriers.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -329,14 +345,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-64-paper-interval-score",
       "project": "Lemora",
       "source_path": "problems/erdos-64/paper/interval-score.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -355,14 +372,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-708-paper-integer-two-prime-dominance",
       "project": "Lemora",
       "source_path": "problems/erdos-708/paper/integer-two-prime-dominance.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -381,14 +399,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-erdos-86-paper-hypercube-defects-and-lifts",
       "project": "Lemora",
       "source_path": "problems/erdos-86/paper/hypercube-defects-and-lifts.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -407,14 +426,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-oeis-308734-paper-sparse-shifts",
       "project": "Lemora",
       "source_path": "problems/oeis-308734/paper/sparse-shifts.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -433,14 +453,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-shallit-4-paper-replacement-and-rank",
       "project": "Lemora",
       "source_path": "problems/shallit-4/paper/replacement-and-rank.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -459,14 +480,15 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a01-tower-selector",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/a01-tower-selector.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -476,15 +498,24 @@
           "source_blob": "3241459998e87479f8d21c895a1cac996cc72912",
           "pdf_path": null,
           "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+          "source_blob": "3241459998e87479f8d21c895a1cac996cc72912",
+          "pdf_path": null,
+          "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a02-framed-selector",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/a02-framed-selector.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -494,15 +525,24 @@
           "source_blob": "59e0f6a219b04d8f36101aa1ee53dcf5a04639a2",
           "pdf_path": null,
           "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+          "source_blob": "59e0f6a219b04d8f36101aa1ee53dcf5a04639a2",
+          "pdf_path": null,
+          "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-b02-tower-iterator",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/b02-tower-iterator.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -512,15 +552,24 @@
           "source_blob": "338c3fc938ae989461992ba77616db92499647ba",
           "pdf_path": null,
           "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+          "source_blob": "3f536a0732dd721f95e104686846ddc5df598320",
+          "pdf_path": null,
+          "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Latest research-branch manuscript and tracked PDF; source abstract explicitly identifies fresh independent proof replay as an outstanding publication gate. Archive admission pending.",
       "priority": "first",
       "snapshots": [
         {
@@ -530,15 +579,24 @@
           "source_blob": "5f3941fc729852b8a31b1ae255626fd74ca95531",
           "pdf_path": "problems/wolfram-s-combinator/paper/frontier14-protection.pdf",
           "pdf_blob": "69fdb49be7f89633e8f273dd020e9b5bd0f6888d"
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+          "source_blob": "5f3941fc729852b8a31b1ae255626fd74ca95531",
+          "pdf_path": "problems/wolfram-s-combinator/paper/frontier14-protection.pdf",
+          "pdf_blob": "69fdb49be7f89633e8f273dd020e9b5bd0f6888d"
         }
-      ]
+      ],
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-regular-separators",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/regular-separators.tex",
       "disposition": "candidate",
-      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
       "priority": "normal",
       "snapshots": [
         {
@@ -557,7 +615,8 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
     },
     {
       "id": "zetral-papers-obstructions-01-small-window-spectrum-paper",
