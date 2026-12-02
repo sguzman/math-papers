@@ -724,7 +724,7 @@
       "project": "Zetral",
       "source_path": "papers/obstructions/04-shift-heat-inequivalence/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Source-level pilot screening complete; algebraic coefficients and restricted scope consistent; final upstream source, proof and PDF blob provenance matched. Personal authorship, rights confirmation, archival PDF checksum/inspection, and final editorial review outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -750,7 +750,10 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p04.md",
+      "next_action": "Batch author/rights confirmation and archive PDF checks; independent mathematical and novelty review explicitly outstanding; no release yet.",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452"
     },
     {
       "id": "zetral-papers-obstructions-05-sampling-obstructions-paper",

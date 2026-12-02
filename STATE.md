@@ -38,10 +38,15 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Current disposition totals: 45 candidates, one deferred, two superseded; two prospective records. Public catalogue unchanged (zero releases).
 - Lemora reconciliation CI and Pages passed. Next: Zetral pilot assessment, using final acceptance report and a self-contained manuscript; continue other candidates while frontier14 awaits authorization.
 
+## Zetral P04 pilot assessment (2026-12-02)
+- [Assessment](intake/assessments/zetral-p04.md) records source-level coefficient checks, bounded negative-result scope, selective Lean evidence, provisional authorship and AI disclosure. TeX/PDF/Lean blobs matched across final source, generated-PDF and acceptance snapshots.
+- Retained as candidate; no independent proof replay, PDF byte/visual inspection, primary-literature review or author/rights approval claimed. Do not require a blanket independent-review gate for properly labeled unreviewed preprints unless the source specifically requires it or material claims remain unsupported.
+- Frontier14 assessment CI and Pages deployment passed. Next: batch editorial screening of Zetral canonical collection and remaining Lemora sources; prepare consolidated author/rights decisions and proposed upstream commissions, then admission checks.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
-3. Pilot Zetral: reconcile upstream readiness and remaining integrity gates; choose one self-contained manuscript; apply same checklist.
+3. Zetral P04 pilot screening complete; remaining release gates recorded in assessment.
 4. Batch candidate assessment by family, grouping overlapping results and recording deferrals. Create scoped commissions for missing or substantively revised manuscripts in their owning projects. Reproduce exact pinned upstream source PDFs in isolation only when necessary; author, revise or research centrally only within a separately approved exception. Reconcile prospective, planned and draft records alongside candidate families.
 5. Batch author QA/approval of initial releases, then copy actual versioned PDFs with hashes, metadata and citations into this repository. Validate and publish.
 6. Verify Pages, desktop/mobile accessibility and PDF downloads, links, filters, and correction/version workflow.
