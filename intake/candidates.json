@@ -1184,7 +1184,7 @@
       "project": "Zetral",
       "source_path": "papers/obstructions/14-derivative-chain/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source statement and scope screening recorded; item-specific proof dependencies, final attribution, rights and PDF inspection outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1210,14 +1210,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p14.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-15-global-semiboundedness-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/15-global-semiboundedness/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source statement and scope screening recorded; item-specific proof dependencies, final attribution, rights and PDF inspection outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1243,14 +1246,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p15.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-17-boundary-profile-inverse-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/17-boundary-profile-inverse/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source statement and scope screening recorded; item-specific proof dependencies, final attribution, rights and PDF inspection outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1276,14 +1282,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p17.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-18-prime-shift-rigidity-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/18-prime-shift-rigidity/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source statement and scope screening recorded; item-specific proof dependencies, final attribution, rights and PDF inspection outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1309,14 +1318,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p18a.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-18b-phase-characterization-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/18b-phase-characterization/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source statement and scope screening recorded; item-specific proof dependencies, final attribution, rights and PDF inspection outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1342,14 +1354,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p18b.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-18c-spectral-decoupling-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/18c-spectral-decoupling/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source statement and scope screening recorded; item-specific proof dependencies, final attribution, rights and PDF inspection outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1375,7 +1390,10 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p18c.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-19-finite-moment-obstruction-paper",

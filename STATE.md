@@ -63,6 +63,13 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Batch 2 validation and Pages deployment passed at e32f2e7. Public catalogue unchanged.
 - Next: P14, P15, P17, P18-A/B/C, then P19–P21.
 
+## Zetral screening batch 4 (2026-12-02)
+- Screened openings, section inventories and scope statements of P14, P15, P17 and P18-A/B/C at pinned acceptance snapshot; six item-specific assessment records. All remain candidates. No line-by-line proof audit.
+- P14 QER01 reconstruction remains a review obligation; P15 conditional density bounds distinguished from attained spectra; P17 finite hypothetical off-line assumptions retained; P18 companion boundaries and unresolved residual rate recorded. All six lack dedicated abstract environments.
+- Initial screenings: 21/24 Zetral, 1/21 Lemora, 0/1 IntegraX = 22/46 active records including deferred frontier14.
+- Batch 3 validation and Pages deployment passed at 717af2b. Public catalogue unchanged.
+- Next: P19, P20, P21, then Lemora remaining manuscript screenings.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
