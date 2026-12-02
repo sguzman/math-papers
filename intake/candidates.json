@@ -568,8 +568,8 @@
       "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
-      "disposition": "candidate",
-      "reason": "Latest research-branch manuscript and tracked PDF; source abstract explicitly identifies fresh independent proof replay as an outstanding publication gate. Archive admission pending.",
+      "disposition": "deferred",
+      "reason": "Pilot assessment: upstream manuscript expressly requires a fresh independent proof-corpus replay; author attribution and AI disclosure need finalization. No archive release until these gates and PDF/source checks are satisfied.",
       "priority": "first",
       "snapshots": [
         {
@@ -589,7 +589,9 @@
           "pdf_blob": "69fdb49be7f89633e8f273dd020e9b5bd0f6888d"
         }
       ],
-      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+      "assessment": "intake/assessments/lemora-frontier14.md",
+      "next_action": "Propose upstream publication-readiness commission; continue other archive candidates without waiting for authorization."
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-regular-separators",
