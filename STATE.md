@@ -119,6 +119,11 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Tower family CI and Pages passed at a0b6668. No upstream edits or publication authorization.
 - Next: consolidate a decision packet for author approval of scoped commissions, attribution/disclosure and rights. Prepare exact admission evidence for the initial pilots within the authorized archive scope; do not mark ready or publish prematurely.
 
+## Author decision gate (2026-12-02)
+- Prepared [author decision packet](intake/reconciliation/author-decision-packet.md) covering four scoped preparation commissions, proposed byline, substantial AI disclosure and manuscript rights.
+- Previous CI and Pages deployment passed at 6b22e74.
+- Owner approval is outstanding. Do not initiate upstream writes until the selected commissions are authorized. Final release approval remains separate. No public catalogue change.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
