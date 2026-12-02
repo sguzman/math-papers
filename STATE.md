@@ -168,6 +168,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Archive validation and Pages passed at c44db47; editorial run 46942119210 reached P04 two-pass compilation, then failed on 13.55528pt overfull line. Toolchain and source retrieval worked. Other three manuscripts not reached.
 - P04 wording-only repair fb87d511e9e3b3ab91bbd14e45016756f4d31d0b, exact readback verified; pin and registry updated. Build driver now isolates each manuscript subprocess and collects all outcomes even when one fails; render and hash outputs before returning layout failure. Next inspect rerun logs and artifacts; no publication.
 
+## Four-paper compilation and typography repairs (2026-12-02)
+- Hosted run 46947001581 compiled and rendered all four manuscripts (24 pages total). P04 and IntegraX passed the layout gate; Frontier14 and tower failed on overfull boxes. Artifact 15643290936 is provisional, not a release. Archive and Pages passed at 356e498.
+- Frontier14 typography-only repair 06bf581f2bdf782b17e15bf19da7dec5dc14f62e; tower typography-only repair 17c96c5f53d44754da3f844eab97d4b4695451d5. Exact source readback verified. Updated build pins and registry to retrigger compilation. No fresh build or visual inspection claimed. Next inspect new run, preserve accepted artifacts, complete primary-source and formal evidence audits; no publication approval yet.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

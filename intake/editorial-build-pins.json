@@ -16,15 +16,15 @@
   {
     "id": "lemora-frontier14",
     "repository": "sguzman/lemora",
-    "commit": "16d3ae6d78549ce187e7ce38bd42b519161e18c8",
+    "commit": "06bf581f2bdf782b17e15bf19da7dec5dc14f62e",
     "path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
-    "blob": "4990a396dc5f423089eaf007f527762e9214cf4a"
+    "blob": "6fef8aaa5ae0caf18d76de8f0605599e638450c0"
   },
   {
     "id": "lemora-tower",
     "repository": "sguzman/lemora",
-    "commit": "3d486c09e51127c7104c0e7ea82cbd9e25355ba0",
+    "commit": "17c96c5f53d44754da3f844eab97d4b4695451d5",
     "path": "problems/wolfram-s-combinator/paper/tower-calling-conventions.tex",
-    "blob": "7b16954b4d0876882092144534d4d04fc74626a4"
+    "blob": "dc84781f675fd7a06163b287ade59f2173d767ee"
   }
 ]
