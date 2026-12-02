@@ -4,7 +4,7 @@
 - Title: Shift and Heat Deformations of the Riemann Xi Function: Restricted Inequivalence Results
 - Owner: sguzman/zetral; source branch research/obstruction-papers
 - Baseline: 9d394d8963f92dcc3bed8d3863eb2246d3809452
-- Authorization/status: approved. Approved by owner on 2026-12-02 for the exact preparation scope; see [authorization record](../intake/reconciliation/author-decision-packet.md). Final publication approval remains separate. Use dedicated editorial branches where needed; preserve active research.
+- Authorization/status: in-progress; approved. Approved by owner on 2026-12-02 for the exact preparation scope; see [authorization record](../intake/reconciliation/author-decision-packet.md). Final publication approval remains separate. Use dedicated editorial branches where needed; preserve active research.
 
 ## Scope and deliverables
 
@@ -22,3 +22,7 @@ Confirm personal author attribution, contribution credit, AI-assisted mathematic
 ## Non-goals
 
 No new RH work, stronger intertwiner theorem, additional campaign, collection-wide reworking or external submission. No independent novelty or peer-review claim. See [assessment](../intake/assessments/zetral-p04.md).
+
+## Execution checkpoint — 2026-12-02
+
+Dedicated [editorial branch](https://github.com/sguzman/zetral/tree/editorial/p04-release), source commit [1299db72dd37598ad251b8a9ce3fa18deafaa81c](https://github.com/sguzman/zetral/commit/1299db72dd37598ad251b8a9ce3fa18deafaa81c) verified remotely. Author attribution, disclosure, manuscript license intent and logarithmic derivative clarification prepared. Existing proof file unchanged; historical exact axiom output verified from final Lean job 143202008382. Polymath normalization inspected directly; Suzuki primary equation recheck incomplete. Isolated PDF workflow added, not yet verified successful. Prior tracked PDF is stale for the edited source. No final release approval.

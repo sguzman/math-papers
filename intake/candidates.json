@@ -812,9 +812,15 @@
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
       },
       "assessment": "intake/assessments/zetral-p04.md",
-      "next_action": "Proposed bounded release-preparation commission; author/rights and exact PDF gates pending.",
+      "next_action": "Authorized preparation source revision committed on editorial/p04-release; verify PDF CI, exact artifact, source and citation checks before handoff.",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "commission": "commissions/zetral-p04-release.md"
+      "commission": "commissions/zetral-p04-release.md",
+      "preparation": {
+        "repository": "sguzman/zetral",
+        "branch": "editorial/p04-release",
+        "commit": "1299db72dd37598ad251b8a9ce3fa18deafaa81c",
+        "status": "in-progress"
+      }
     },
     {
       "id": "zetral-papers-obstructions-05-sampling-obstructions-paper",

@@ -135,6 +135,12 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Previous authorization CI and Pages passed at c2b6aa7. Final artifact approval and per-item rights clearance remain required; no paper released or software relicensed.
 - Next action unchanged: execute approved Zetral P04 preparation, then other scoped commissions.
 
+## P04 preparation started (2026-12-02)
+- Dedicated Zetral editorial/p04-release branch at 1299db72dd37598ad251b8a9ce3fa18deafaa81c, verified remote. Accepted research branch unchanged. Source attribution/disclosure/license intent and clarification committed, with scoped PDF workflow.
+- Existing Lean job exact axiom output checked; no new replay. Primary heat normalization checked; Suzuki exact source review and PDF build/inspection remain pending. Prior PDF is stale.
+- Headquarters licensing-confirmation CI and Pages passed at eba1967.
+- Next: verify P04 branch build and source header/date, finish source comparison and artifact checks; proceed with IntegraX while external build runs if useful. No publication until final approval.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
