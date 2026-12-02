@@ -146,6 +146,11 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - P04 editorial branch still has no visible workflow run; investigate triggering/build route rather than claiming queued or successful CI. Existing accepted PDF stale.
 - Headquarters previous CI and Pages passed at 6017769. Next: establish a working PDF build path for both manuscripts, finish audits, then Lemora commissions. No public release.
 
+## Frontier14 preparation started (2026-12-02)
+- Dedicated Lemora editorial/frontier14-release branch at 16d3ae6d78549ce187e7ce38bd42b519161e18c8, verified remote. Fresh exact identity check of original Rust trees, crosswalk and ledger passed 183/183; first-hit counts sum to 183. No Lean execution. Byline/disclosure/license intent prepared; old PDF stale.
+- P04 and IntegraX builds remain deferred: direct retrieval DNS failure reported previously, no recorded P04 run. Avoid repeated identical diagnostics. GitHub connector writes work. Previous headquarters CI and Pages passed at 86b1a36.
+- Next: begin tower-family consolidation on separate branch. Plan clean pinned frontier14 replay using existing memory-bounded scripts; do not imply prior logs satisfy fresh replay. Resolve build routes for all papers before final release.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

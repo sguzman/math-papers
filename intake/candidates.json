@@ -646,7 +646,13 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-frontier14.md",
-      "next_action": "Propose upstream publication-readiness commission; continue other archive candidates without waiting for authorization."
+      "next_action": "Fresh exact 183-input identity/ledger comparison passed; clean kernel replay, per-theorem axiom crosswalk, census provenance, literature and matching PDF outstanding. Remain deferred.",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/frontier14-release",
+        "commit": "16d3ae6d78549ce187e7ce38bd42b519161e18c8",
+        "status": "in-progress"
+      }
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-regular-separators",
