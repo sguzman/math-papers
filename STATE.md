@@ -49,6 +49,13 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - P04 pilot CI and Pages deployment succeeded at dacca9a. Website public catalogue unchanged because there are no new releases or forthcoming-status changes.
 - Next batch: P06-A, P06-B, P07, P08-A/B; retain explicit proof and literature limits, then continue through remaining canonical collection.
 
+## Zetral screening batch 2 (2026-12-02)
+- Screened P06-A/B, P07 and P08-A/B at pinned acceptance snapshot. Five item-specific reports in intake/assessments/. All remain candidates, not admitted.
+- Distinguish generalized Sobolev spectra from ordinary L² spectra, RH-conditional Clark limits from a zero-independent construction, fixed-width positivity from absolute boundedness, and exact-data inversion from a practical algorithm. P08-B lacks an abstract environment; prepare accurate public abstract during admission.
+- Initial screenings: 10/24 Zetral, 1/21 Lemora, 0/1 IntegraX = 11/46 active records including deferred frontier14.
+- Batch 1 validation and Pages deployment passed at 348bd44. Public catalogue unchanged; no externally relevant release/status change.
+- Next: P10, P11, P12, P13-A/B, then remaining canonical manuscripts.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
