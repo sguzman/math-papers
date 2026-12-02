@@ -156,6 +156,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - All four authorized preparation tracks initiated. Headquarters CI and Pages passed at 1f5d984. Build route remains unresolved for P04/IntegraX; Frontier14 independent replay and tower source/Lean/Rust checks remain.
 - Next: audit merged tower definitions and exact adapter/orbit formulas against pinned Lean, then resolve PDF build route by exact source transfer or scoped hosted build; do not repeat DNS diagnostics. If a clean heavy replay needs owner's local environment, prepare one bounded consolidated handoff rather than claim success. Final publication still requires approval.
 
+## Tower formula audit persisted (2026-12-02)
+- Editorial commit 3d486c09e51127c7104c0e7ea82cbd9e25355ba0 verified remotely. Adapter, normalizing orbit and continuation-push definitions compared with pinned Lean; 45 finite JS path checks passed, including repeated zero controls. No fresh kernel/Rust replay.
+- Prior headquarters CI and Pages passed at d512568. Connector reads/writes recovered. Next: resolve exact-source PDF compilation route, and finish primary-source and evidence audits. No final publication.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

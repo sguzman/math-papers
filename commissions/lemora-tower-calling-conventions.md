@@ -26,3 +26,7 @@ No new instruction synthesis, universality proof, register-machine simulation, e
 ## Execution checkpoint — 2026-12-02
 
 [Consolidated editorial draft](https://github.com/sguzman/lemora/blob/dc40f382de9cf12ea396369e7d5a5ddcdfddefb0/problems/wolfram-s-combinator/paper/tower-calling-conventions.tex) and theorem mapping committed and verified remotely. Original three notes retained. Unindexed Lean reachability distinguished from explicit contraction counts; normal-register LO macro gap distinguished from machine-level open problems. Final formula/primary-source checks, clean Lean/Rust replay, PDF and rights clearance outstanding. No supersession or release.
+
+## Formula audit checkpoint
+
+[Verified commit](https://github.com/sguzman/lemora/commit/3d486c09e51127c7104c0e7ea82cbd9e25355ba0): exact adapter and orbit definitions compared, 45 finite strict-LO JavaScript checks passed (including repeated zero controls). No Lean or Rust replay. Primary-source attribution and compilation remain pending.

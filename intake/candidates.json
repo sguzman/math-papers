@@ -553,13 +553,13 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
-      "next_action": "Combined editorial draft exists; verify exact formulas, primary-source attribution, pinned Lean/Rust replay and PDF before replacement/supersession.",
+      "next_action": "Source formula comparison and 45 finite JS trace checks passed; primary-source attribution, clean pinned Lean/Rust replay and matching PDF remain.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
-        "commit": "dc40f382de9cf12ea396369e7d5a5ddcdfddefb0",
+        "commit": "3d486c09e51127c7104c0e7ea82cbd9e25355ba0",
         "status": "in-progress"
       }
     },
@@ -590,13 +590,13 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
-      "next_action": "Combined editorial draft exists; verify exact formulas, primary-source attribution, pinned Lean/Rust replay and PDF before replacement/supersession.",
+      "next_action": "Source formula comparison and 45 finite JS trace checks passed; primary-source attribution, clean pinned Lean/Rust replay and matching PDF remain.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
-        "commit": "dc40f382de9cf12ea396369e7d5a5ddcdfddefb0",
+        "commit": "3d486c09e51127c7104c0e7ea82cbd9e25355ba0",
         "status": "in-progress"
       }
     },
@@ -627,13 +627,13 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
-      "next_action": "Combined editorial draft exists; verify exact formulas, primary-source attribution, pinned Lean/Rust replay and PDF before replacement/supersession.",
+      "next_action": "Source formula comparison and 45 finite JS trace checks passed; primary-source attribution, clean pinned Lean/Rust replay and matching PDF remain.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
-        "commit": "dc40f382de9cf12ea396369e7d5a5ddcdfddefb0",
+        "commit": "3d486c09e51127c7104c0e7ea82cbd9e25355ba0",
         "status": "in-progress"
       }
     },
