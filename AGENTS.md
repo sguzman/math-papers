@@ -9,3 +9,6 @@ Read STATE.md, EDITORIAL.md and COMMISSIONING.md before executing. The approved 
 - Record blockers, dispositions, evidence and next action in durable state. Verify commits by readback and distinguish queued jobs from successful runs.
 - Batch author approval and browser QA; stop at acceptance criteria. Do not submit to external venues without explicit approval.
 - Prefer Medium for routine inventory and publication iteration; use High for difficult mathematical review or substantial architecture decisions, not for routine bookkeeping.
+
+## Presentation and organization
+Keep the README concise, professional and reader-facing; put execution logs, reconciliation evidence and working records in STATE.md or appropriate intake/ subdirectories. Update the public website and catalogue whenever an externally relevant collection, forthcoming record or release changes. Distinguish upstream manuscript counts from actual archive publications; never expose internal agent bookkeeping as scholarly claims. Keep filenames and directories consistent, and avoid clutter or unverified badges.

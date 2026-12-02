@@ -8,10 +8,10 @@
       "stage": "prospective",
       "readiness": "gated",
       "description": "Potential computational-mathematics methods paper on interval arithmetic, rational Schur witnesses, residual-directed bounds and direct-form entry auditing.",
-      "remaining_work": "Upstream integrity checks remain outstanding, including independent full parity-matrix reconstruction and original-form entry identification. The existing partial entry audit does not establish a full original-form positivity certificate.",
-      "source_url": "https://github.com/sguzman/zetral/blob/83f3c2723f0b93ae74656950dec653acf2fd1899/papers/obstructions/16-arithmetic-certification/AUDIT.md",
+      "remaining_work": "The final upstream acceptance report retains P16 as gated audit-only: identification of the direct entry formula with the closed form and independent complete outward-rounded 52-by-52 parity matrices remain unresolved. No full original-form positivity certificate or new numerical record is established.",
+      "source_url": "https://github.com/sguzman/zetral/blob/9d394d8963f92dcc3bed8d3863eb2246d3809452/papers/obstructions/ACCEPTANCE.md",
       "source_repository": "sguzman/zetral",
-      "source_commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+      "source_commit": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
       "checked_on": "2026-12-02",
       "publication_intent": "conditional",
       "candidate_id": null

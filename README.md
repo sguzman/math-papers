@@ -6,12 +6,23 @@ A research publication headquarters and curated public archive of mathematical r
 
 Research remains in its original repositories: [Lemora](https://github.com/sguzman/lemora), [Zetral](https://github.com/sguzman/zetral), and [IntegraX](https://github.com/sguzman/integrax). This repository coordinates discovery, commissioning, editorial assessment, publication and corrections. Research, LaTeX and Lean normally remain together in their owning project; this repository hosts released PDFs, citations and precise provenance. Standalone or genuinely cross-project work may be developed here under an explicitly approved exception.
 
+## Research collections
+
+| Project | Focus | Editorial status |
+|---|---|---|
+| [Lemora](https://github.com/sguzman/lemora) | Combinatory logic and discrete mathematics | Manuscript inventory under reconciliation |
+| [Zetral](https://github.com/sguzman/zetral) | Analytic number theory and operator theory | 24 canonical manuscripts identified; archive assessment pending |
+| [IntegraX](https://github.com/sguzman/integrax) | Arithmetic descriptions and lossless compression | Technical report and research prospectus identified |
+
+These are upstream research collections, not counts of released or peer-reviewed papers. See the [public catalogue](https://sguzman.github.io/math-papers/) for admitted releases.
+
 ## Editorial workflow
 
 - [Commissioning and handoff workflow](COMMISSIONING.md): coordinate work across source projects.
 - [Agent instructions](AGENTS.md): resumption and execution boundaries.
 - [Publication policy](EDITORIAL.md): admission criteria, disclosure, evidence and corrections.
 - [Forthcoming-work registry](docs/data/forthcoming.json): prospective, planned or draft manuscripts, grounded in upstream records; not publications or promises of release.
+- [Zetral reconciliation report](intake/reconciliation/zetral-2026-12-02.md): canonical manuscript inventory and upstream evidence.
 - [Candidate registry](intake/candidates.json): discovered manuscripts awaiting individual assessment. Candidate status does not imply correctness or acceptance.
 - [Project state and roadmap](STATE.md): resumable execution.
 - [Public catalogue](docs/data/publications.json): only admitted works.
