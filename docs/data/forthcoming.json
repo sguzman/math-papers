@@ -15,6 +15,21 @@
       "checked_on": "2026-12-02",
       "publication_intent": "conditional",
       "candidate_id": null
+    },
+    {
+      "id": "integrax-arithmetic-description-length",
+      "project": "IntegraX",
+      "working_title": "Arithmetic description length for large-integer compression",
+      "stage": "prospective",
+      "readiness": "open",
+      "description": "Existing upstream research prospectus on exact arithmetic descriptions and serialized costs. Subsequent factor-inventory, residual-refinement, search-cost and archive-pricing experiments may support a bounded negative-results or methods companion manuscript.",
+      "remaining_work": "Upstream author to decide manuscript scope, separate or consolidate overlapping results with the exponential-approximation report, reconcile experimental evidence and assess redistribution rights. No general impossibility claim or compression win is established.",
+      "source_url": "https://github.com/sguzman/integrax/blob/8ed188f0321773c1e6ca9677d32f38634f9296ce/papers/P001-arithmetic-description-length.md",
+      "source_repository": "sguzman/integrax",
+      "source_commit": "8ed188f0321773c1e6ca9677d32f38634f9296ce",
+      "checked_on": "2026-12-02",
+      "publication_intent": "conditional",
+      "candidate_id": null
     }
   ]
 }

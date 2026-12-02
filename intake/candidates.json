@@ -20,9 +20,33 @@
       "repository": "sguzman/zetral",
       "branch": "research/obstruction-papers",
       "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899"
+    },
+    {
+      "project": "IntegraX",
+      "repository": "sguzman/integrax",
+      "branch": "research/exponential-approximation",
+      "commit": "19872eab7d03da34e42af6bca820958b9f87f95f"
     }
   ],
   "entries": [
+    {
+      "id": "integrax-exponential-approximation",
+      "project": "IntegraX",
+      "source_path": "research/exponential/paper/integrax-exponential.tex",
+      "disposition": "candidate",
+      "reason": "Existing AI-assisted technical-report draft, Exponential Approximation as a Lossless Integer Codec: A bounded negative result on enwik9. No tracked matching PDF at scanned revision. Assess bounded claims, provenance, author review, redistribution rights and upstream build before admission.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/integrax",
+          "branch": "research/exponential-approximation",
+          "commit": "19872eab7d03da34e42af6bca820958b9f87f95f",
+          "source_blob": "44a10d4ca152b7736b4cfc20c60c096684a2822e",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
     {
       "id": "lemora-problems-erdos-1052-paper-exceptional-basin-reduction",
       "project": "Lemora",
