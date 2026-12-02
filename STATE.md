@@ -77,6 +77,12 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Batch 4 validation and Pages deployment passed at 00b6694. Public catalogue unchanged; no releases approved.
 - Next: Lemora remaining 20 manuscript screenings, grouped by problem family; begin Erdős 1052, 1191 and 128 families. Then IntegraX and consolidated editorial follow-up.
 
+## Lemora screening batch 1 (2026-12-02)
+- Screened six source paths across Erdős 1052, 1191 and 128. Consolidated 1052 family under the newer reductions manuscript (older basin note superseded provisionally, retain Graham citation). Excluded both Petersen exceptional-part notes per explicit upstream prior-art disposition. Three distinct candidate manuscripts retained.
+- Initial screenings: 31/46 records in the original active cohort (24 Zetral, 7 Lemora, 0 IntegraX). Current registry: 42 candidates, 1 deferred, 3 superseded, 2 excluded. These are not publication counts.
+- Zetral final screening CI and Pages passed at 5079e03. Next: Lemora Erdős 159, 241, 30, 470, 552 and 64, then remaining sources.
+- Public catalogue remains empty; collection description distinguishes source inventory from releases.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
