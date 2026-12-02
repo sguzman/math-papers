@@ -2,13 +2,14 @@
 
 A curated public archive of mathematical research by Salvador Guzman.
 
-**Website:** https://sguzman.github.io/math-papers/ (requires Pages activation)
+**Website:** https://sguzman.github.io/math-papers/
 
-Research remains in its original repositories: [Lemora](https://github.com/sguzman/lemora) and [Zetral](https://github.com/sguzman/zetral). This repository hosts selected, versioned manuscripts, citations and precise provenance, not research development itself.
+Research remains in its original repositories: [Lemora](https://github.com/sguzman/lemora) and [Zetral](https://github.com/sguzman/zetral). This repository hosts selected, versioned manuscripts, citations and precise provenance, not research development itself. All original research, proof development and manuscript writing or substantive revision belong upstream. Archive work is discovery, editorial selection, provenance checks, exact PDF reproduction/import and presentation.
 
 ## Editorial workflow
 
 - [Publication policy](EDITORIAL.md): admission criteria, disclosure, evidence and corrections.
+- [Forthcoming-work registry](docs/data/forthcoming.json): prospective, planned or draft manuscripts, grounded in upstream records; not publications or promises of release.
 - [Candidate registry](intake/candidates.json): discovered manuscripts awaiting individual assessment. Candidate status does not imply correctness or acceptance.
 - [Project state and roadmap](STATE.md): resumable execution.
 - [Public catalogue](docs/data/publications.json): only admitted works.

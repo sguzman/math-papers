@@ -3,6 +3,12 @@
 ## Scope
 Consider every substantive authored mathematical manuscript in the nominated research repositories. A negative result, finite computation or conditional result may be valuable. Publication is a curated self-hosted release, not journal acceptance. Do not automatically import every TeX file, internal report or worker branch.
 
+## Repository boundary
+This is strictly the presentation and archival layer. Original mathematics, experiments, proof reconstruction, manuscript authorship and substantive revisions belong in the owning research repository. If a defect or missing manuscript is identified, record it and link or hand it back to the upstream project; do not solve it here. Recompilation of an exact pinned upstream manuscript for archival reproduction is permitted, without mathematical or editorial source changes. Evidence assessment here checks existing upstream work, not new research.
+
+## Pre-manuscript and forthcoming registry
+Record evidence-backed potential manuscripts even before LaTeX exists in `docs/data/forthcoming.json`. This is a public-facing planning index, not a publication count. Distinguish prospective (possible paper), planned (explicit upstream intent), and draft (unfinished manuscript). Each record requires a working title, project, stage, readiness (open, gated), description, outstanding work, pinned upstream record, repository, commit, last evidence check, and publication intent (conditional or intended). "Intended" requires explicit upstream intent; all future inclusion remains subject to editorial admission. Never invent a manuscript, date, claim, guarantee or PDF. Do not surface audit-only/excluded items as forthcoming. Gated prospects must state the blockers prominently. Link an existing candidate id for drafts when applicable, and remove the forthcoming record when admitted or explicitly abandoned; preserve disposition history in the intake ledger. Avoid duplicates with existing manuscript families. Use public-safe information only; both registries are public repositories.
+
 ## Intake and disposition
 Track one candidate per manuscript family; preserve source revisions and resolve duplicate paths, splits, merges and supersession before admission. Dispositions: candidate (not audited), ready (all gates satisfied), published (PDF and metadata live), deferred (repair required), excluded (outside scope or duplicate), superseded (replacement identified). Record reason, evidence and next action. Do not promote from filename or PDF availability alone.
 
