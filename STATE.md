@@ -160,6 +160,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Editorial commit 3d486c09e51127c7104c0e7ea82cbd9e25355ba0 verified remotely. Adapter, normalizing orbit and continuation-push definitions compared with pinned Lean; 45 finite JS path checks passed, including repeated zero controls. No fresh kernel/Rust replay.
 - Prior headquarters CI and Pages passed at d512568. Connector reads/writes recovered. Next: resolve exact-source PDF compilation route, and finish primary-source and evidence audits. No final publication.
 
+## Exact-source build route (2026-12-02)
+- Added scoped headquarters CI reproduction for four pinned editorial revisions. Each source is fetched from its owning repository and checked by Git blob SHA before two pdfLaTeX passes; warnings gate, source and PDF SHA256, metadata, text and page PNGs recorded in CI artifacts, not deployed. No canonical source duplication or upstream change. Hosted toolchain records version but is not yet fully locked; visual review and durable accepted PDF handoff remain separate.
+- Next: check actual run registration and results, inspect any build failures, return substantive edits upstream. No success claimed until actual logs. Do not publish drafts.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

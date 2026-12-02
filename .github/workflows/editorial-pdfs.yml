@@ -1,0 +1,32 @@
+name: Editorial PDF reproduction
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'intake/editorial-build-pins.json'
+      - 'scripts/build-editorial-pdfs.sh'
+      - '.github/workflows/editorial-pdfs.yml'
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install PDF toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-latex-extra texlive-fonts-recommended poppler-utils
+      - name: Reproduce exact pinned manuscripts
+        run: bash scripts/build-editorial-pdfs.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-pdf-reproduction
+          path: build/editorial/
+          if-no-files-found: warn
+          retention-days: 14
