@@ -1,7 +1,7 @@
 # Execution state
 
 ## Approved goal
-Bootstrap a professional, public mathematical-paper archive on GitHub Pages; systematically select, audit and host manuscripts from Lemora, Zetral and IntegraX. No external journal submissions, research-repository changes or new mathematical claims. All research and manuscript creation/revision happen upstream; this repository is exclusively the presentation, selection and archive layer.
+Bootstrap a professional, public mathematical-paper archive on GitHub Pages; systematically select, audit and host manuscripts from Lemora, Zetral and IntegraX. No external journal submissions or unsolicited new research. Owner approved the hybrid headquarters model on 2026-12-02: coordinate publications centrally, develop manuscripts and Lean in situ by default, and allow specifically approved standalone/cross-project exceptions. Separate upstream execution requires an authorized work specification; existing research branches must be respected.
 
 ## Bootstrap
 - Static site, editorial policy, candidate registry, public catalogue and validation script introduced.
@@ -9,7 +9,7 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Initial source-tree screening: 47 unique repository/path records (21 Lemora, 26 Zetral); 25 have a same-path PDF at one or more scanned snapshots. These are not approved paper counts.
 - Zetral upstream intake index reports 235 editorial entries across 95 campaigns, 22 editorial dispositions; use the existing intake, coverage and state files.
 - Public catalogue intentionally empty. No admission gate or mathematical review is claimed completed.
-- User configured main:/docs. Initial Pages deployment run 46800504583 and archive validation run 46800284219 both succeeded at 018f7afa4de3cca4fe85ed14ab271269cca0867c. Live browser rendering still unverified.
+- User configured main:/docs. Initial Pages deployment run 46800504583 and archive validation run 46800284219 both succeeded at 018f7afa4de3cca4fe85ed14ab271269cca0867c. Live browser rendering still unverified. Subsequent IntegraX-intake validation run 46897465009 and Pages deployment run 46897462811 both succeeded at 02a97b9e750ff8daf7f5bcddc8933a87bd1fc287.
 - Forthcoming registry and public section introduced; initial P16 prospective/gated record grounded in Zetral's upstream integrity audit. No manuscript or guaranteed publication is implied.
 
 ## IntegraX intake (2026-12-02)
@@ -24,10 +24,13 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 1. Inventory reconciliation: inspect upstream Lemora paper branch alternatives (including frontier branches) and Zetral publication STATE/COVERAGE/catalogue; check other relevant branches only where manuscript-bearing. Resolve versions, archived drafts and families. Record candidate reasons and exact source revisions.
 2. Pilot the Lemora frontier14 paper: inspect current source, PDF and evidence; verify the exact bounded claim, limitations, authorship, references, AI disclosure, rights and rendering. Record pass/fail and proposed metadata; do not admit if defects remain.
 3. Pilot Zetral: reconcile upstream readiness and remaining integrity gates; choose one self-contained manuscript; apply same checklist.
-4. Batch candidate assessment by family, grouping overlapping results and recording deferrals. Request missing or substantively revised manuscripts from their owning projects. Reproduce exact pinned upstream source PDFs in isolation only when necessary; do not author, revise or research here. Reconcile prospective, planned and draft records alongside candidate families.
+4. Batch candidate assessment by family, grouping overlapping results and recording deferrals. Create scoped commissions for missing or substantively revised manuscripts in their owning projects. Reproduce exact pinned upstream source PDFs in isolation only when necessary; author, revise or research centrally only within a separately approved exception. Reconcile prospective, planned and draft records alongside candidate families.
 5. Batch author QA/approval of initial releases, then copy actual versioned PDFs with hashes, metadata and citations into this repository. Validate and publish.
 6. Verify Pages, desktop/mobile accessibility and PDF downloads, links, filters, and correction/version workflow.
 7. Stop when all nominated candidate families have documented dispositions and approved releases are hosted; do not endlessly expand research.
 
 ## Resume instructions
-Read EDITORIAL.md, this file, intake/candidates.json and docs/data/forthcoming.json first. Record every disposition and evidence link durably. Update state after each meaningful batch. Work in the archive only. Human intervention: initial author approval and batched browser QA. Pages source configuration is complete. No invented evidence, test outcomes or progress.
+Read AGENTS.md, EDITORIAL.md, COMMISSIONING.md, this file, intake/candidates.json and docs/data/forthcoming.json first. Record every disposition and evidence link durably. Update state after each meaningful batch. Routine archive iteration may proceed at Medium. Escalate difficult mathematical checks, significant architecture changes or final high-risk claim audits to High when needed. Follow AGENTS.md and COMMISSIONING.md; do not edit upstream without a scoped authorization. Human intervention: initial author approval and batched browser QA. Pages source configuration is complete. No invented evidence, test outcomes or progress.
+
+## Architecture handoff
+Hybrid headquarters policy, commissioning workflow and agent instructions established. Next unfinished step remains inventory reconciliation, beginning with Zetral's completed publication branch at 9d394d8963f92dcc3bed8d3863eb2246d3809452 and its ACCEPTANCE.md. Prior comparison found all 24 canonical manuscript paths already present, all with PDF counterparts, plus two legacy source records. Reconcile exact revisions and dispositions rather than counting drafts twice. Then reconcile Lemora branches and assess the pilots. No claim of paper admission, proof review or live browser QA. No further architecture decision is needed for routine iteration.
