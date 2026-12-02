@@ -46,7 +46,7 @@
       "project": "IntegraX",
       "source_path": "research/exponential/paper/integrax-exponential.tex",
       "disposition": "candidate",
-      "reason": "Existing AI-assisted technical-report draft, Exponential Approximation as a Lossless Integer Codec: A bounded negative result on enwik9. No tracked matching PDF at scanned revision. Assess bounded claims, provenance, author review, redistribution rights and upstream build before admission.",
+      "reason": "Screened as bounded negative-result computational report; EA10 totals independently recomputed from pinned records and successful workflow status confirmed. PDF, author/rights and implementation/record review outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -57,7 +57,10 @@
           "pdf_path": null,
           "pdf_blob": null
         }
-      ]
+      ],
+      "preferred_snapshot": "19872eab7d03da34e42af6bca820958b9f87f95f",
+      "assessment": "intake/assessments/integrax-exponential-approximation.md",
+      "next_action": "Prepare exact reproducible PDF, reconcile all experiment records and decoder evidence, review literature and preserve source license; batch owner approval."
     },
     {
       "id": "lemora-problems-erdos-1052-paper-exceptional-basin-reduction",

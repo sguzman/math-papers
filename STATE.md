@@ -102,11 +102,17 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Batch 3 validation and Pages passed at 9f86ecf. Public catalogue unchanged.
 - Next: IntegraX exponential-approximation manuscript assessment and consolidated editorial follow-up.
 
+## Initial screening closure (2026-12-02)
+- IntegraX exponential draft screened; all 18 EA10 rows checked, sums recomputed and upstream successful run confirmed. No fresh codec run. Source competition-restricted license requires preservation.
+- 46/46 original screening targets complete; 48 total registry records, 42 candidates, 1 deferred, 3 superseded, 2 excluded. Two prospective records, zero published. [Consolidated summary](intake/reconciliation/screening-summary.md).
+- Lemora screening closure CI and Pages passed at dd9ddac.
+- Next: S-combinator family reconciliation and prioritized editorial preparation/commission proposals. No upstream edits or new research authorized. Public catalogue remains unchanged until admission.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
 3. Zetral P04 pilot screening complete; remaining release gates recorded in assessment.
-4. Batch candidate assessment by family, grouping overlapping results and recording deferrals. Create scoped commissions for missing or substantively revised manuscripts in their owning projects. Reproduce exact pinned upstream source PDFs in isolation only when necessary; author, revise or research centrally only within a separately approved exception. Reconcile prospective, planned and draft records alongside candidate families.
+4. Initial batch screening complete. Finish remaining family reconciliation and item-specific admission assessment, grouping overlapping results and recording deferrals. Create scoped commissions for missing or substantively revised manuscripts in their owning projects. Reproduce exact pinned upstream source PDFs in isolation only when necessary; author, revise or research centrally only within a separately approved exception. Reconcile prospective, planned and draft records alongside candidate families.
 5. Batch author QA/approval of initial releases, then copy actual versioned PDFs with hashes, metadata and citations into this repository. Validate and publish.
 6. Verify Pages, desktop/mobile accessibility and PDF downloads, links, filters, and correction/version workflow.
 7. Stop when all nominated candidate families have documented dispositions and approved releases are hosted; do not endlessly expand research.
