@@ -40,3 +40,7 @@ Owner explicitly authorized all four preparation commissions, confirmed Salvador
 Owner added a preference for maximally permissive scholarly publication, distinct from restrictions on research software such as IntegraX. Adopt CC BY 4.0 as the proposed manuscript default (commercial reuse and adaptation permitted with attribution); confirm exact paper-specific license in final artifact approval. CC0 remains an option if the owner wants to waive attribution requirements. No software relicensing authorized. Preserve third-party rights and notices. Do not apply a restrictive software license to separately authorized original paper content merely because it resides in that repository.
 
 Final publication of exact PDFs remains unapproved.
+
+### Licensing decision confirmed — 2026-12-02
+
+Owner explicitly agreed to the license recommendations: CC BY 4.0 for papers and original mathematical supplements, MIT for standalone reproduction code and Lean proofs where rights permit, existing software licenses unchanged, third-party terms respected. Published successful and unsuccessful approaches are equally available for reuse, including commercial and competitive independent work. This is approval of the default licensing policy, not approval to release unfinished artifacts or relicense existing software. Confirm ownership and exceptions for each final artifact; preserve applicable notices. Exact PDF publication approval remains separate.
