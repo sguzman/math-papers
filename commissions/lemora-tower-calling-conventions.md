@@ -1,0 +1,24 @@
+# Commission: pure-S tower selectors, frames and iterators
+
+- ID: lemora-tower-calling-conventions
+- Linked candidates: `lemora-problems-wolfram-s-combinator-paper-a01-tower-selector`, `lemora-problems-wolfram-s-combinator-paper-a02-framed-selector`, `lemora-problems-wolfram-s-combinator-paper-b02-tower-iterator`
+- Working title: Exact tower selectors, passive frames and iterator traces in pure S
+- Owner: sguzman/lemora; source branch research/frontier14-proof-resume; use a dedicated editorial branch from the pinned baseline, after checking upstream active work.
+- Baseline: 423f72506616a8fc3cff4de99e2c99d69003ce14
+- Authorization/status: **proposed**, not authorized for upstream writes.
+
+## Scope
+
+Prepare one coherent LaTeX manuscript preserving A01 head-path semantics and unequal-arity limitation, A02 restricted normal-register LO lifting and decoder, and B02 arbitrary-term iterator and equal-arity dispatch. Distinguish syntactic retention, duplication, and garbage activation. Credit Zachos tower background and appropriate primary sources. Correct contradictory strategy wording, absolute paths, informal code formatting and missing AI disclosure/byline. Preserve original notes and source provenance.
+
+## Verification targets
+
+Use existing A01Selector.lean definitions and pinned proof environment; audit exact statements of selector_zero_trace, selector_positive_trace, substitution and occurrence/signature lemmas, selector_zero_adapter_framed_lo_trace, selector_positive_adapter_framed_lo_trace, framed_adapter_config_injective, tower_positive_iterator_lo, tower_zero_iterator_lo, tower_positive_s_dispatch_residual_lo, tower_zero_s_dispatch_residual_lo, tower_positive_s_control_push_lo, tower_zero_s_control_push_lo and tower_ss_lo_iterates. Include their necessary dependencies; distinguish exact trace-length evidence from relation reachability if the relation does not encode lengths. Re-run portable pinned Lean and relevant Rust tests; record axiom reports and exact finite coverage, no forbidden axioms. Do not assert new coverage from merely reading declarations.
+
+## Acceptance
+
+One canonical source with a matching compiled PDF, bibliography, accurate disclosure, explicit non-universality scope, portable commands and pinned proof/test evidence. Verify source and PDF hashes and rendering; confirm author and rights. Mark original records superseded only after replacement is handed off and verified.
+
+## Non-goals
+
+No new instruction synthesis, universality proof, register-machine simulation, expanded census, frontier15, prize claim or external submission. No substantive new research required. Separate regular-event and frontier14 papers are outside this commission.

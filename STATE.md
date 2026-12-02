@@ -108,6 +108,12 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Lemora screening closure CI and Pages passed at dd9ddac.
 - Next: S-combinator family reconciliation and prioritized editorial preparation/commission proposals. No upstream edits or new research authorized. Public catalogue remains unchanged until admission.
 
+## Tower family reconciliation (2026-12-02)
+- Reviewed pinned A01/A02 evidence notes and shared Lean declarations; proposed one combined paper for the three tower notes. Linked all three records to a common family and proposed commission; counts unchanged until replacement exists.
+- Compared regular-separators revisions: later branch adds fourteen-leaf material. Keep main preferred provisionally and reconcile overlap with separate frontier14 release.
+- Initial screening closure CI and Pages passed at d08676e. No upstream edits, new proofs or releases.
+- Next: prepare prioritized Zetral P04 and IntegraX release-preparation proposals, plus a bounded author decision packet; avoid unnecessary mathematical expansion.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

@@ -546,7 +546,9 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
-      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
+      "next_action": "Proposed single combined manuscript; retain source record until authorized upstream consolidation and verified replacement.",
+      "family": "lemora-pure-s-tower-calling-conventions",
+      "commission": "commissions/lemora-tower-calling-conventions.md"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a02-framed-selector",
@@ -575,7 +577,9 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
-      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
+      "next_action": "Proposed single combined manuscript; retain source record until authorized upstream consolidation and verified replacement.",
+      "family": "lemora-pure-s-tower-calling-conventions",
+      "commission": "commissions/lemora-tower-calling-conventions.md"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-b02-tower-iterator",
@@ -604,7 +608,9 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
-      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
+      "next_action": "Proposed single combined manuscript; retain source record until authorized upstream consolidation and verified replacement.",
+      "family": "lemora-pure-s-tower-calling-conventions",
+      "commission": "commissions/lemora-tower-calling-conventions.md"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
@@ -662,7 +668,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-s-regular-separators.md",
-      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
+      "next_action": "Review main and later frontier branch revisions; later version adds fourteen-leaf material overlapping separate deferred frontier14 manuscript. Prefer main baseline provisionally; reconcile scope before admission."
     },
     {
       "id": "zetral-papers-obstructions-01-small-window-spectrum-paper",
