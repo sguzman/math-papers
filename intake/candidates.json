@@ -1,0 +1,1001 @@
+{
+  "schema_version": 1,
+  "discovered_on": "2026-12-02",
+  "scope": "Selected manuscript-bearing snapshots, not exhaustive all-branch inventory. Paths are candidate records, not distinct verified publications. Resolve duplicates, revisions and supersession before promotion.",
+  "sources": [
+    {
+      "project": "Lemora",
+      "repository": "sguzman/lemora",
+      "branch": "main",
+      "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
+    },
+    {
+      "project": "Lemora",
+      "repository": "sguzman/lemora",
+      "branch": "research/frontier14-proof-resume",
+      "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1"
+    },
+    {
+      "project": "Zetral",
+      "repository": "sguzman/zetral",
+      "branch": "research/obstruction-papers",
+      "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899"
+    }
+  ],
+  "entries": [
+    {
+      "id": "lemora-problems-erdos-1052-paper-exceptional-basin-reduction",
+      "project": "Lemora",
+      "source_path": "problems/erdos-1052/paper/exceptional-basin-reduction.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "3fd0f22dd4b86007127af9ad9133d090a4a169cf",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-1052-paper-unitary-perfect-reductions",
+      "project": "Lemora",
+      "source_path": "problems/erdos-1052/paper/unitary-perfect-reductions.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "0a130ac9b45224780bb355f4abe260d899805055",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "0a130ac9b45224780bb355f4abe260d899805055",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-1191-paper-stability-and-localization",
+      "project": "Lemora",
+      "source_path": "problems/erdos-1191/paper/stability-and-localization.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "9b8341189b2f96da83023fffaaca470d4ad1f6c1",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "9b8341189b2f96da83023fffaaca470d4ad1f6c1",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-128-paper-fixed-direction-certificate",
+      "project": "Lemora",
+      "source_path": "problems/erdos-128/paper/fixed-direction-certificate.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "46dee68ba7b5a216cdbb71cd3211a05837ac5bda",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "46dee68ba7b5a216cdbb71cd3211a05837ac5bda",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-128-paper-one-exception",
+      "project": "Lemora",
+      "source_path": "problems/erdos-128/paper/one-exception.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "3177f6cc2415cdac740fd94fde8fd48cce424616",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "3177f6cc2415cdac740fd94fde8fd48cce424616",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-128-paper-two-exceptions",
+      "project": "Lemora",
+      "source_path": "problems/erdos-128/paper/two-exceptions.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "030eaed87f930279fb1b2e2e11d074da05dcdb07",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "030eaed87f930279fb1b2e2e11d074da05dcdb07",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-159-paper-ramsey-exchange-quadratic",
+      "project": "Lemora",
+      "source_path": "problems/erdos-159/paper/ramsey-exchange-quadratic.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "7221c44527830a4b657710b8158cf6831507dbac",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "7221c44527830a4b657710b8158cf6831507dbac",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-241-paper-signed-packing-and-lifts",
+      "project": "Lemora",
+      "source_path": "problems/erdos-241/paper/signed-packing-and-lifts.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "0f7c244e26f3e544f3dc3dfb5054bd519abac5a9",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "0f7c244e26f3e544f3dc3dfb5054bd519abac5a9",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-30-paper-trimming-and-smoothing",
+      "project": "Lemora",
+      "source_path": "problems/erdos-30/paper/trimming-and-smoothing.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "95a1fb9dd1bb4fb48cc8c9e77789a3a97ba5d555",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "95a1fb9dd1bb4fb48cc8c9e77789a3a97ba5d555",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-470-paper-odd-core-extensions",
+      "project": "Lemora",
+      "source_path": "problems/erdos-470/paper/odd-core-extensions.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "285b4b287039c98228b1b36e47ffd8622fb238cf",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "285b4b287039c98228b1b36e47ffd8622fb238cf",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-552-paper-degree-and-construction-barriers",
+      "project": "Lemora",
+      "source_path": "problems/erdos-552/paper/degree-and-construction-barriers.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "8b3ada094c1ba4790665898e8b8d91f023f1ac8a",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "8b3ada094c1ba4790665898e8b8d91f023f1ac8a",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-64-paper-interval-score",
+      "project": "Lemora",
+      "source_path": "problems/erdos-64/paper/interval-score.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "a8c72baa9c5d4b40b4723c4868027c1333681606",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "a8c72baa9c5d4b40b4723c4868027c1333681606",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-708-paper-integer-two-prime-dominance",
+      "project": "Lemora",
+      "source_path": "problems/erdos-708/paper/integer-two-prime-dominance.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "e280ceaf6b979118d4719d5e36695dc964475d58",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "e280ceaf6b979118d4719d5e36695dc964475d58",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-erdos-86-paper-hypercube-defects-and-lifts",
+      "project": "Lemora",
+      "source_path": "problems/erdos-86/paper/hypercube-defects-and-lifts.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "d0c641161b682f8be59e58399b57908bfcf94fc0",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "d0c641161b682f8be59e58399b57908bfcf94fc0",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-oeis-308734-paper-sparse-shifts",
+      "project": "Lemora",
+      "source_path": "problems/oeis-308734/paper/sparse-shifts.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "e522b6192e320b3dafd8ac9c52ae073afcaa9b9a",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "e522b6192e320b3dafd8ac9c52ae073afcaa9b9a",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-shallit-4-paper-replacement-and-rank",
+      "project": "Lemora",
+      "source_path": "problems/shallit-4/paper/replacement-and-rank.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "885f597bf19037ebd79a05b87df503e515f3d09e",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "885f597bf19037ebd79a05b87df503e515f3d09e",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-wolfram-s-combinator-paper-a01-tower-selector",
+      "project": "Lemora",
+      "source_path": "problems/wolfram-s-combinator/paper/a01-tower-selector.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "3241459998e87479f8d21c895a1cac996cc72912",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-wolfram-s-combinator-paper-a02-framed-selector",
+      "project": "Lemora",
+      "source_path": "problems/wolfram-s-combinator/paper/a02-framed-selector.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "59e0f6a219b04d8f36101aa1ee53dcf5a04639a2",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-wolfram-s-combinator-paper-b02-tower-iterator",
+      "project": "Lemora",
+      "source_path": "problems/wolfram-s-combinator/paper/b02-tower-iterator.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "338c3fc938ae989461992ba77616db92499647ba",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
+      "project": "Lemora",
+      "source_path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "first",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "5f3941fc729852b8a31b1ae255626fd74ca95531",
+          "pdf_path": "problems/wolfram-s-combinator/paper/frontier14-protection.pdf",
+          "pdf_blob": "69fdb49be7f89633e8f273dd020e9b5bd0f6888d"
+        }
+      ]
+    },
+    {
+      "id": "lemora-problems-wolfram-s-combinator-paper-regular-separators",
+      "project": "Lemora",
+      "source_path": "problems/wolfram-s-combinator/paper/regular-separators.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "main",
+          "commit": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+          "source_blob": "e30200a81bf2df90139d75c990e36f6f9034b90c",
+          "pdf_path": null,
+          "pdf_blob": null
+        },
+        {
+          "repository": "sguzman/lemora",
+          "branch": "research/frontier14-proof-resume",
+          "commit": "1111c39ef90d3d90af0887d334f52fedcad94ad1",
+          "source_blob": "532b588801a6e76640b6c1d2d1f46c4bf72452ff",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-01-small-window-spectrum-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/01-small-window-spectrum/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "50d011d1e204f919c8d0160835df853ea9f9fcaa",
+          "pdf_path": "papers/obstructions/01-small-window-spectrum/paper.pdf",
+          "pdf_blob": "f16f136f9c99c0cce2f2e959613112884b69bc64"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-02-theta-pencil-obstructions-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/02-theta-pencil-obstructions/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "6202b3fba559575937e65eaa14ce69522646e770",
+          "pdf_path": "papers/obstructions/02-theta-pencil-obstructions/paper.pdf",
+          "pdf_blob": "6410d5af403863dee016d56176e887bbf307eb6f"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-03-fixed-zero-system-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/03-fixed-zero-system/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "24ad5fd353c38f14b054f9a14bbe122a3c9991d1",
+          "pdf_path": "papers/obstructions/03-fixed-zero-system/paper.pdf",
+          "pdf_blob": "68d098e24084bffb8bac51465ff87c814ad86fef"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-04-shift-heat-inequivalence-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/04-shift-heat-inequivalence/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "910f04afd0fe75d880cff2ba8f87b947b593aa83",
+          "pdf_path": "papers/obstructions/04-shift-heat-inequivalence/paper.pdf",
+          "pdf_blob": "5ffde1147edf7feb065295eb6cec341068b31f49"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-05-sampling-obstructions-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/05-sampling-obstructions/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "3e03272ab0fdf80622e92e068eff1439cb4c04c2",
+          "pdf_path": "papers/obstructions/05-sampling-obstructions/paper.pdf",
+          "pdf_blob": "f1bd5875aa55057beba7fdf4c1d69d6fea51e753"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-06-sobolev-parity-trace-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/06-sobolev-parity-trace/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "450ba06aee3ccf70d97decafcea0d6c363b7211d",
+          "pdf_path": "papers/obstructions/06-sobolev-parity-trace/paper.pdf",
+          "pdf_blob": "0d51ccdb6c40a3e01c64a5df04570af5c792a9a7"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-06b-sobolev-endpoint-spectrum-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/06b-sobolev-endpoint-spectrum/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "65dcd66445a2ea148832db1b846268fadc6c0b09",
+          "pdf_path": "papers/obstructions/06b-sobolev-endpoint-spectrum/paper.pdf",
+          "pdf_blob": "b4fc3a42f34f1294f7b3ed2205dd7dad15ee70f3"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-07-clark-common-limit-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/07-clark-common-limit/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "d12c8a800585a7ab0b960cbccce6caf0ca75748c",
+          "pdf_path": "papers/obstructions/07-clark-common-limit/paper.pdf",
+          "pdf_blob": "7ab99ebd201ece3748c961077288628f33fdde79"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-08-fixed-width-packet-criterion-archived-draft",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/08-fixed-width-packet-criterion/archived-draft.tex",
+      "disposition": "deferred",
+      "reason": "Explicitly archived upstream; inspect replacement before considering.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "f841622a1eef5a113d5b0f641260ae2d9315eb6d",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-08-fixed-width-positivity-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/08-fixed-width-positivity/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "9a89ea80f1c46b70d3769004cc8c31b9e79d0c46",
+          "pdf_path": "papers/obstructions/08-fixed-width-positivity/paper.pdf",
+          "pdf_blob": "e10af9044b2633005a1d9a388d72850f7c60f64c"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-08b-endpoint-multiplier-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/08b-endpoint-multiplier/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "d165108c861602d0d53a4fdaac3f7ce4f5b3d6c6",
+          "pdf_path": "papers/obstructions/08b-endpoint-multiplier/paper.pdf",
+          "pdf_blob": "b12ff90c65feb707ab288ba2cb0d6c7a7bce3f9b"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-10-finite-pick-obstruction-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/10-finite-pick-obstruction/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "094f006c7b3258830b51eea1cf2b1716c5fb99fc",
+          "pdf_path": "papers/obstructions/10-finite-pick-obstruction/paper.pdf",
+          "pdf_blob": "dd672f64349a56db8d73065fc5269df57965d398"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-11-theta-cardinal-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/11-theta-cardinal/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "7e4b6678ed37cc14feb32cbd9041579bb8164d42",
+          "pdf_path": "papers/obstructions/11-theta-cardinal/paper.pdf",
+          "pdf_blob": "7e71ddca69f7abf9b605916e5782e461f95f89ea"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-12-phase-resonance-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/12-phase-resonance/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "d36ed23b47679a1d007d2109b2ef5ad0c9893113",
+          "pdf_path": "papers/obstructions/12-phase-resonance/paper.pdf",
+          "pdf_blob": "bd34831bc64b87d1267ef788532b591ac44f2613"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-13-relative-evaluation-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/13-relative-evaluation/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "208841f10c44f3835a336f16994a4c0658958901",
+          "pdf_path": "papers/obstructions/13-relative-evaluation/paper.pdf",
+          "pdf_blob": "bd55052b2545b01eabcde6f0ff6850f0d42415bf"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-13b-spectral-monotonicity-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/13b-spectral-monotonicity/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "5ef15fd6159c0ae3f5ddc20b40b8fd5f9897e5a6",
+          "pdf_path": "papers/obstructions/13b-spectral-monotonicity/paper.pdf",
+          "pdf_blob": "ab737d1a9e2ea33a70fffbab3d6f641c829c47ca"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-14-derivative-chain-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/14-derivative-chain/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "7a46a0a7c69ddf209a24bcaf45aed3e1fc3954b0",
+          "pdf_path": "papers/obstructions/14-derivative-chain/paper.pdf",
+          "pdf_blob": "2078abf7401eb346af4de00b1ec1d268cae9280a"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-15-global-semiboundedness-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/15-global-semiboundedness/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "6f036b1ecc2240175e54d493cd857f8153c88c76",
+          "pdf_path": "papers/obstructions/15-global-semiboundedness/paper.pdf",
+          "pdf_blob": "32516c9de7ac9c811a2f876fcf8bc0265fb574ae"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-17-boundary-profile-inverse-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/17-boundary-profile-inverse/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "af9300b8d44cc2348fece9cdcdd1a02ad51836aa",
+          "pdf_path": "papers/obstructions/17-boundary-profile-inverse/paper.pdf",
+          "pdf_blob": "b398596e9cd3adc0956bcb63b5aa1866e39ff966"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-18-prime-shift-rigidity-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/18-prime-shift-rigidity/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "1e6afc1878e22580d5849231147652485e042a0b",
+          "pdf_path": "papers/obstructions/18-prime-shift-rigidity/paper.pdf",
+          "pdf_blob": "33427e4d38fc6993ace98baffbeb162efc6a0f67"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-18b-phase-characterization-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/18b-phase-characterization/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "2112ea2222fdb2e3f5722645c5117118e5febfcf",
+          "pdf_path": "papers/obstructions/18b-phase-characterization/paper.pdf",
+          "pdf_blob": "7eaff8bec26eea59929e13e3e2408bdf974ead29"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-18c-spectral-decoupling-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/18c-spectral-decoupling/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "568e0bf01dd77731cc9f78e0357ba05d0c69ba9e",
+          "pdf_path": "papers/obstructions/18c-spectral-decoupling/paper.pdf",
+          "pdf_blob": "041cccc1d00b7b3667b2dea1b33b6e04c7c24d7a"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-19-finite-moment-obstruction-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/19-finite-moment-obstruction/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "990715b88c41c4bdb40ff06a23b28a775d9604d3",
+          "pdf_path": "papers/obstructions/19-finite-moment-obstruction/paper.pdf",
+          "pdf_blob": "40c7a9bf495f016f0fddb9d58b25d35dbfb3598b"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-20-certified-arithmetic-moments-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/20-certified-arithmetic-moments/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "19ffd449f26930728f8278226351cd00894e1237",
+          "pdf_path": "papers/obstructions/20-certified-arithmetic-moments/paper.pdf",
+          "pdf_blob": "d38bbaac00b75d17f224cb2807d8bffa7dc43cee"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-obstructions-21-paired-packet-oscillation-paper",
+      "project": "Zetral",
+      "source_path": "papers/obstructions/21-paired-packet-oscillation/paper.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "0f37d350ed5b6377c6057e9e1e7d040cff27d499",
+          "pdf_path": "papers/obstructions/21-paired-packet-oscillation/paper.pdf",
+          "pdf_blob": "4ae1970d75c6b3479ba9c330b1063c2be15bfd7d"
+        }
+      ]
+    },
+    {
+      "id": "zetral-papers-theta-cardinal-bound",
+      "project": "Zetral",
+      "source_path": "papers/theta-cardinal-bound.tex",
+      "disposition": "candidate",
+      "reason": "Discovered manuscript; content and provenance assessment pending.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/zetral",
+          "branch": "research/obstruction-papers",
+          "commit": "83f3c2723f0b93ae74656950dec653acf2fd1899",
+          "source_blob": "aabf597901969bd2ca9d32dcfff1c894f7bef7cf",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ]
+    }
+  ]
+}
