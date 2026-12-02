@@ -60,8 +60,14 @@
       ],
       "preferred_snapshot": "19872eab7d03da34e42af6bca820958b9f87f95f",
       "assessment": "intake/assessments/integrax-exponential-approximation.md",
-      "next_action": "Proposed bounded release-preparation commission; author/rights, record review and reproducible PDF pending.",
-      "commission": "commissions/integrax-exponential-release.md"
+      "next_action": "Complete record/implementation audit and reproducible PDF build; editorial source committed. No final release.",
+      "commission": "commissions/integrax-exponential-release.md",
+      "preparation": {
+        "repository": "sguzman/integrax",
+        "branch": "editorial/exponential-release",
+        "commit": "6d233fabc20c8aac2b17df53c510978544a3b88f",
+        "status": "in-progress"
+      }
     },
     {
       "id": "lemora-problems-erdos-1052-paper-exceptional-basin-reduction",

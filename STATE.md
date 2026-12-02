@@ -141,6 +141,11 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Headquarters licensing-confirmation CI and Pages passed at eba1967.
 - Next: verify P04 branch build and source header/date, finish source comparison and artifact checks; proceed with IntegraX while external build runs if useful. No publication until final approval.
 
+## IntegraX preparation started (2026-12-02)
+- Dedicated editorial/exponential-release branch at 6d233fabc20c8aac2b17df53c510978544a3b88f; byline, AI disclosure and paper-specific license intent verified remotely. Selected code and records checked; full audit/build pending. No new experiment.
+- P04 editorial branch still has no visible workflow run; investigate triggering/build route rather than claiming queued or successful CI. Existing accepted PDF stale.
+- Headquarters previous CI and Pages passed at 6017769. Next: establish a working PDF build path for both manuscripts, finish audits, then Lemora commissions. No public release.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
