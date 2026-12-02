@@ -842,13 +842,13 @@
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
       },
       "assessment": "intake/assessments/zetral-p04.md",
-      "next_action": "Authorized preparation source revision committed on editorial/p04-release; verify PDF CI, exact artifact, source and citation checks before handoff.",
+      "next_action": "P04 compiled twice on hosted CI, overfull line identified; wording fix committed, repeat build and visual review pending.",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
       "commission": "commissions/zetral-p04-release.md",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/p04-release",
-        "commit": "1299db72dd37598ad251b8a9ce3fa18deafaa81c",
+        "commit": "fb87d511e9e3b3ab91bbd14e45016756f4d31d0b",
         "status": "in-progress"
       }
     },

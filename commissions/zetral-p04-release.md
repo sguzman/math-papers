@@ -26,3 +26,7 @@ No new RH work, stronger intertwiner theorem, additional campaign, collection-wi
 ## Execution checkpoint — 2026-12-02
 
 Dedicated [editorial branch](https://github.com/sguzman/zetral/tree/editorial/p04-release), source commit [1299db72dd37598ad251b8a9ce3fa18deafaa81c](https://github.com/sguzman/zetral/commit/1299db72dd37598ad251b8a9ce3fa18deafaa81c) verified remotely. Author attribution, disclosure, manuscript license intent and logarithmic derivative clarification prepared. Existing proof file unchanged; historical exact axiom output verified from final Lean job 143202008382. Polymath normalization inspected directly; Suzuki primary equation recheck incomplete. Isolated PDF workflow added, not yet verified successful. Prior tracked PDF is stale for the edited source. No final release approval.
+
+## Hosted reproduction checkpoint
+
+Run [46942119210](https://github.com/sguzman/math-papers/actions/runs/46942119210) installed the compiler, verified pinned P04 source and compiled twice, then rejected a 13.55528pt overfull line in the corollary (130–133). Wording-only fix at fb87d511e9e3b3ab91bbd14e45016756f4d31d0b; repeat build pending. No accepted PDF.

@@ -164,6 +164,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Added scoped headquarters CI reproduction for four pinned editorial revisions. Each source is fetched from its owning repository and checked by Git blob SHA before two pdfLaTeX passes; warnings gate, source and PDF SHA256, metadata, text and page PNGs recorded in CI artifacts, not deployed. No canonical source duplication or upstream change. Hosted toolchain records version but is not yet fully locked; visual review and durable accepted PDF handoff remain separate.
 - Next: check actual run registration and results, inspect any build failures, return substantive edits upstream. No success claimed until actual logs. Do not publish drafts.
 
+## Hosted build diagnosis (2026-12-02)
+- Archive validation and Pages passed at c44db47; editorial run 46942119210 reached P04 two-pass compilation, then failed on 13.55528pt overfull line. Toolchain and source retrieval worked. Other three manuscripts not reached.
+- P04 wording-only repair fb87d511e9e3b3ab91bbd14e45016756f4d31d0b, exact readback verified; pin and registry updated. Build driver now isolates each manuscript subprocess and collects all outcomes even when one fails; render and hash outputs before returning layout failure. Next inspect rerun logs and artifacts; no publication.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
