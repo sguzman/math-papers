@@ -5,7 +5,7 @@
 - Working title: Exact tower selectors, passive frames and iterator traces in pure S
 - Owner: sguzman/lemora; source branch research/frontier14-proof-resume; use a dedicated editorial branch from the pinned baseline, after checking upstream active work.
 - Baseline: 423f72506616a8fc3cff4de99e2c99d69003ce14
-- Authorization/status: **proposed**, not authorized for upstream writes.
+- Authorization/status: approved. Approved by owner on 2026-12-02 for the exact preparation scope; see [authorization record](../intake/reconciliation/author-decision-packet.md). Final publication approval remains separate. Use dedicated editorial branches where needed; preserve active research.
 
 ## Scope
 

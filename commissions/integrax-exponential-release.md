@@ -4,7 +4,7 @@
 - Title: Exponential Approximation as a Lossless Integer Codec: A bounded negative result on enwik9
 - Owner: sguzman/integrax; source branch research/exponential-approximation
 - Baseline: 19872eab7d03da34e42af6bca820958b9f87f95f
-- Authorization/status: proposed; no upstream edits authorized. Use a dedicated editorial branch if approved and necessary.
+- Authorization/status: approved. Approved by owner on 2026-12-02 for the exact preparation scope; see [authorization record](../intake/reconciliation/author-decision-packet.md). Final publication approval remains separate. Use dedicated editorial branches where needed; preserve active research.
 
 ## Scope and deliverables
 
@@ -16,7 +16,7 @@ The 18 sample rows sum to 31,488 raw bytes, 31,620 IEX1 bytes and 12,976 Zstanda
 
 - Pinned [EA10-E002](https://github.com/sguzman/integrax/blob/8dd4a4196ae21664e843513c5437c248f3d8362b/research/exponential/records/EA10-E002.json) and [successful run 46080789914](https://github.com/sguzman/integrax/actions/runs/46080789914). Existing evidence verified at record/status level; inspect implementation and remaining records. Re-run bounded controls only where necessary to resolve discrepancies; no new full-corpus campaign required. Document any artifact expiry or inability to replay.
 - No formal proof in Lean requested: distinguish proof arguments, executable regression and measured observations.
-- Confirm author attribution and AI-assistance disclosure; preserve [competition-restricted source license](https://github.com/sguzman/integrax/blob/19872eab7d03da34e42af6bca820958b9f87f95f/LICENSE) and copyright. No implicit MIT relicensing; owner must confirm paper-specific distribution terms.
+- Confirm author attribution and AI-assistance disclosure; distinguish the proposed CC BY 4.0 manuscript grant from the unchanged [competition-restricted source license](https://github.com/sguzman/integrax/blob/19872eab7d03da34e42af6bca820958b9f87f95f/LICENSE) and copyright. No software relicensing; confirm paper-specific CC BY 4.0 distribution terms at final approval, preserve applicable notices and identify separately licensed material.
 - No tracked PDF at baseline. Provide reproducible LaTeX build, matching source/PDF, SHA-256 and rendering checks; correct bibliography and presentation if needed. Return pinned handoff and limitations. Separate author approval before release.
 
 ## Non-goals

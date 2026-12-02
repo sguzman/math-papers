@@ -124,6 +124,12 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Previous CI and Pages deployment passed at 6b22e74.
 - Owner approval is outstanding. Do not initiate upstream writes until the selected commissions are authorized. Final release approval remains separate. No public catalogue change.
 
+## Preparation authorization (2026-12-02)
+- Owner explicitly approved all four scoped commissions, proposed personal byline subject to contributor checks, AI disclosure and qualified redistribution authority. [Decision record](intake/reconciliation/author-decision-packet.md).
+- Scholarly licensing preference: permissive paper-specific licensing independent of software restrictions; proposed CC BY 4.0 default, final exact grant at release approval. No software relicensing.
+- Previous authorization packet CI and Pages passed at 0313251. No upstream edits executed yet.
+- Next: execute approved P04 preparation first on an appropriate dedicated upstream editorial branch, after inspecting its agent instructions, active branches and pinned source. Then IntegraX, frontier14 replay and tower consolidation within their respective scopes. Final publication approval remains separate.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

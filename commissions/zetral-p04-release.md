@@ -4,7 +4,7 @@
 - Title: Shift and Heat Deformations of the Riemann Xi Function: Restricted Inequivalence Results
 - Owner: sguzman/zetral; source branch research/obstruction-papers
 - Baseline: 9d394d8963f92dcc3bed8d3863eb2246d3809452
-- Authorization/status: proposed; no upstream edits authorized. Preserve the accepted collection branch; if changes are needed, use a dedicated editorial branch from the approved baseline.
+- Authorization/status: approved. Approved by owner on 2026-12-02 for the exact preparation scope; see [authorization record](../intake/reconciliation/author-decision-packet.md). Final publication approval remains separate. Use dedicated editorial branches where needed; preserve active research.
 
 ## Scope and deliverables
 

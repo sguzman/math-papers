@@ -1,6 +1,6 @@
 # Author decision packet — initial publication preparation
 
-**Status: awaiting owner decision.** Prepared 2026-12-02. No authorization is presumed. This packet authorizes preparation only if explicitly accepted; final publication is a separate decision on exact artifacts.
+**Status: preparation authorized; final release approval pending.** Prepared 2026-12-02. No authorization is presumed. This packet authorizes preparation only if explicitly accepted; final publication is a separate decision on exact artifacts.
 
 ## A. Preparation commissions
 
@@ -33,6 +33,10 @@ Confirm authority to redistribute each manuscript and included material. Preserv
 
 After handoff, present exact title/byline, disclosure, rights, source commit, PDF hash, review limitations and rendering evidence for the proposed first release. Obtain separate approval before publication. If evidence is unavailable or material claims fail review, report and defer rather than publish.
 
-## Decision record
+## Decision record — 2026-12-02
 
-Pending. Owner may approve all four preparation scopes or select a subset, confirm or amend byline and disclosure, and confirm or qualify rights. Record actual response and exact scope here or in a linked authorization record; do not infer assent from routine continuation before the packet is presented.
+Owner explicitly authorized all four preparation commissions, confirmed Salvador Guzman as proposed byline subject to contributor checks, approved the AI disclosure approach, and confirmed redistribution authority subject to applicable rights and licenses.
+
+Owner added a preference for maximally permissive scholarly publication, distinct from restrictions on research software such as IntegraX. Adopt CC BY 4.0 as the proposed manuscript default (commercial reuse and adaptation permitted with attribution); confirm exact paper-specific license in final artifact approval. CC0 remains an option if the owner wants to waive attribution requirements. No software relicensing authorized. Preserve third-party rights and notices. Do not apply a restrictive software license to separately authorized original paper content merely because it resides in that repository.
+
+Final publication of exact PDFs remains unapproved.

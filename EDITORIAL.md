@@ -23,6 +23,10 @@ Public genres: research-paper, research-note, negative-result, computational-rep
 6. Obtain a current compiled PDF from the pinned source or an evidenced matching build. Verify SHA-256, page rendering, typography, bibliography, title and abstract agreement, and absence of unresolved placeholders. Link evidence and source commit. Store actual PDF bytes locally in docs/papers/<project>/<id>/<version>.pdf; never a link masquerading as an archived PDF.
 7. Record stable id, version, release date, authors, abstract, project, genre, evidence summary, review status, limitations, AI disclosure, license/rights, source commit URL, PDF checksum and BibTeX citation. Public metadata must not overstate the manuscript. Validate site and PDF before publish.
 
+## Open scholarly licensing
+
+Owner preference recorded 2026-12-02: scholarly publications should be maximally permissive, independently of research software restrictions. Default proposed release license for original owner-controlled paper text, figures and mathematical supplements is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), allowing commercial reuse and adaptations with attribution, with exact grant confirmed at final publication approval. CC0 is available if explicitly selected. Identify excluded third-party content, preserve applicable prior notices and permissions, and never grant rights the author does not hold. Existing software, Lean code and dependencies retain their licenses unless separately authorized; no automatic software relicensing. IntegraX competition restrictions remain on covered software, not on separately CC BY-licensed original manuscript content. Include clear paper-specific license markings in the PDF and catalogue and link the license. Do not treat the repository code license as a blanket paper license.
+
 ## Review status
 unreviewed: no documented independent review.
 independently-reviewed: documented independent mathematical review, not necessarily peer review.
