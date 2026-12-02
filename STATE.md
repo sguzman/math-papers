@@ -172,6 +172,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Hosted run 46947001581 compiled and rendered all four manuscripts (24 pages total). P04 and IntegraX passed the layout gate; Frontier14 and tower failed on overfull boxes. Artifact 15643290936 is provisional, not a release. Archive and Pages passed at 356e498.
 - Frontier14 typography-only repair 06bf581f2bdf782b17e15bf19da7dec5dc14f62e; tower typography-only repair 17c96c5f53d44754da3f844eab97d4b4695451d5. Exact source readback verified. Updated build pins and registry to retrigger compilation. No fresh build or visual inspection claimed. Next inspect new run, preserve accepted artifacts, complete primary-source and formal evidence audits; no publication approval yet.
 
+## Four-paper build milestone (2026-12-02)
+- All four exact pinned sources compiled twice and passed automated reference/layout gates; page rasterization completed. Run 46994474630, job 143870005566, artifact 15665048879 (14-day retention). P04 5 pages; IntegraX 6; Frontier14 6; tower 4; total 21. Archive validation 46994475071 and Pages 46994473182 passed at 3391fa9473103c426105aafad25d6d49f950d05e.
+- Durable hash and provenance ledger: intake/editorial-build-results.json. PDF bytes still in expiring CI artifact, not admitted or published. Next preserve exact bytes outside deployed docs and visually inspect pages, complete existing evidence gates and batch author approval. Do not confuse automated layout with visual inspection or compilation with proof verification.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

@@ -1,0 +1,57 @@
+{
+  "headquarters_commit": "3391fa9473103c426105aafad25d6d49f950d05e",
+  "run_id": 46994474630,
+  "job_id": 143870005566,
+  "artifact_id": 15665048879,
+  "conclusion": "success",
+  "checked_on": "2026-12-02",
+  "toolchain": "pdfLaTeX on GitHub-hosted runner; version details in artifact",
+  "artifact_retention_days": 14,
+  "limitations": "Automated source identity, two-pass compilation, reference/layout gates, page rasterization and checksums passed. No human or AI visual inspection of rasterized pages yet. No fresh formal replay, independent scholarly review, final rights clearance or publication approval implied. Artifact is provisional and expires.",
+  "manuscripts": [
+    {
+      "id": "zetral-p04",
+      "repository": "sguzman/zetral",
+      "commit": "fb87d511e9e3b3ab91bbd14e45016756f4d31d0b",
+      "path": "papers/obstructions/04-shift-heat-inequivalence/paper.tex",
+      "blob": "81d2075617fe6527cf76a1f5c401709a4e854f03",
+      "pages": 5,
+      "source_sha256": "7eb596193b8c548837fe84293b1b79a2e05968c04e9f4000906cc4cc0e772d7c",
+      "pdf_sha256": "31add67b08fc358daddfc1227f0cb8c20359e98e603e455b326016716cedfe79",
+      "result": "pass"
+    },
+    {
+      "id": "integrax-exponential",
+      "repository": "sguzman/integrax",
+      "commit": "6d233fabc20c8aac2b17df53c510978544a3b88f",
+      "path": "research/exponential/paper/integrax-exponential.tex",
+      "blob": "d2d28ef1c8756c1f40dc0d9a5fb39c3166b6e56e",
+      "pages": 6,
+      "source_sha256": "57554ba1387fa3767454f293d1b39123316a2166af450959d9f50d94da986c3a",
+      "pdf_sha256": "06544d26c200f8996d2c9869c30cd741382574e43445eda18df1edf737509b3d",
+      "result": "pass"
+    },
+    {
+      "id": "lemora-frontier14",
+      "repository": "sguzman/lemora",
+      "commit": "06bf581f2bdf782b17e15bf19da7dec5dc14f62e",
+      "path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
+      "blob": "6fef8aaa5ae0caf18d76de8f0605599e638450c0",
+      "pages": 6,
+      "source_sha256": "937920bcef7a0d8b6c03b6d8738069b4928055a4e34ff06fa7f31cf65179d315",
+      "pdf_sha256": "cd156d87fe45c3f7063138b5a7041597c3170a6f7d03f5accb9304d206770ce7",
+      "result": "pass"
+    },
+    {
+      "id": "lemora-tower",
+      "repository": "sguzman/lemora",
+      "commit": "17c96c5f53d44754da3f844eab97d4b4695451d5",
+      "path": "problems/wolfram-s-combinator/paper/tower-calling-conventions.tex",
+      "blob": "dc84781f675fd7a06163b287ade59f2173d767ee",
+      "pages": 4,
+      "source_sha256": "b46c4df3992cea94bf00f8e16d52b05044e5f239cd060569a569feaf55c1168c",
+      "pdf_sha256": "8abd515a8d0f5256dfb67bf11eeb52cc449b1c368c2406a85ca7e741789ae4b5",
+      "result": "pass"
+    }
+  ]
+}
