@@ -405,7 +405,7 @@
       "project": "Lemora",
       "source_path": "problems/erdos-708/paper/integer-two-prime-dominance.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -425,14 +425,16 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+      "assessment": "intake/assessments/lemora-erdos-708.md",
+      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
     },
     {
       "id": "lemora-problems-erdos-86-paper-hypercube-defects-and-lifts",
       "project": "Lemora",
       "source_path": "problems/erdos-86/paper/hypercube-defects-and-lifts.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -452,14 +454,16 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+      "assessment": "intake/assessments/lemora-erdos-86.md",
+      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
     },
     {
       "id": "lemora-problems-oeis-308734-paper-sparse-shifts",
       "project": "Lemora",
       "source_path": "problems/oeis-308734/paper/sparse-shifts.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -479,14 +483,16 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+      "assessment": "intake/assessments/lemora-oeis-308734.md",
+      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
     },
     {
       "id": "lemora-problems-shallit-4-paper-replacement-and-rank",
       "project": "Lemora",
       "source_path": "problems/shallit-4/paper/replacement-and-rank.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -506,7 +512,9 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+      "assessment": "intake/assessments/lemora-shallit-4.md",
+      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a01-tower-selector",

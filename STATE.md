@@ -89,6 +89,12 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Previous validation and Pages deployment passed at 5863b58. Public catalogue unchanged; no release or forthcoming status change.
 - Next: remaining eight Lemora records, starting with Erdős 708, 86, OEIS 308734 and Shallit 4, then S-combinator companion sources. Verify registry before selecting next batch.
 
+## Lemora screening batch 3 (2026-12-02)
+- Screened Erdős 708 and 86, OEIS 308734 and Shallit 4. Four distinct candidates retained; conditional and restricted statements, source dependencies and computational limitations recorded individually.
+- Initial screenings: 41/46 original cohort (24 Zetral, 17 Lemora, 0 IntegraX). Registry: 42 candidates, 1 deferred, 3 superseded, 2 excluded.
+- Batch 2 validation and Pages deployment passed at 79e6410. Public catalogue unchanged; no new release or forthcoming status.
+- Next: four remaining S-combinator manuscripts (A01, A02, B02, regular separators), checking overlapping revisions and evidence, then IntegraX.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
