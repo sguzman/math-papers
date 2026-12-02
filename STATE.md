@@ -114,6 +114,11 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Initial screening closure CI and Pages passed at d08676e. No upstream edits, new proofs or releases.
 - Next: prepare prioritized Zetral P04 and IntegraX release-preparation proposals, plus a bounded author decision packet; avoid unnecessary mathematical expansion.
 
+## First release preparation proposals (2026-12-02)
+- Created bounded P04 and IntegraX release-preparation commissions and linked candidate records. First-release plan includes deferred frontier14 and tower consolidation as separate preparation tracks.
+- Tower family CI and Pages passed at a0b6668. No upstream edits or publication authorization.
+- Next: consolidate a decision packet for author approval of scoped commissions, attribution/disclosure and rights. Prepare exact admission evidence for the initial pilots within the authorized archive scope; do not mark ready or publish prematurely.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

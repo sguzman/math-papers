@@ -60,7 +60,8 @@
       ],
       "preferred_snapshot": "19872eab7d03da34e42af6bca820958b9f87f95f",
       "assessment": "intake/assessments/integrax-exponential-approximation.md",
-      "next_action": "Prepare exact reproducible PDF, reconcile all experiment records and decoder evidence, review literature and preserve source license; batch owner approval."
+      "next_action": "Proposed bounded release-preparation commission; author/rights, record review and reproducible PDF pending.",
+      "commission": "commissions/integrax-exponential-release.md"
     },
     {
       "id": "lemora-problems-erdos-1052-paper-exceptional-basin-reduction",
@@ -811,8 +812,9 @@
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
       },
       "assessment": "intake/assessments/zetral-p04.md",
-      "next_action": "Batch author/rights confirmation and archive PDF checks; independent mathematical and novelty review explicitly outstanding; no release yet.",
-      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452"
+      "next_action": "Proposed bounded release-preparation commission; author/rights and exact PDF gates pending.",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "commission": "commissions/zetral-p04-release.md"
     },
     {
       "id": "zetral-papers-obstructions-05-sampling-obstructions-paper",
