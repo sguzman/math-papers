@@ -521,7 +521,7 @@
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/a01-tower-selector.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -541,14 +541,16 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+      "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
+      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a02-framed-selector",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/a02-framed-selector.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -568,14 +570,16 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+      "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
+      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-b02-tower-iterator",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/b02-tower-iterator.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -595,7 +599,9 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14"
+      "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
+      "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
+      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
@@ -631,7 +637,7 @@
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/regular-separators.tex",
       "disposition": "candidate",
-      "reason": "Preferred source selected from main where present, otherwise current manuscript-bearing research branch. Manuscript content, overlap and publication readiness still require individual assessment.",
+      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -651,7 +657,9 @@
           "pdf_blob": null
         }
       ],
-      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1"
+      "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
+      "assessment": "intake/assessments/lemora-s-regular-separators.md",
+      "next_action": "Reconcile S-combinator family overlap and precise formal evidence, fix source presentation upstream under authorized commission, prepare PDF and batch approval."
     },
     {
       "id": "zetral-papers-obstructions-01-small-window-spectrum-paper",

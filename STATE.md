@@ -95,6 +95,13 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Batch 2 validation and Pages deployment passed at 79e6410. Public catalogue unchanged; no new release or forthcoming status.
 - Next: four remaining S-combinator manuscripts (A01, A02, B02, regular separators), checking overlapping revisions and evidence, then IntegraX.
 
+## Lemora screening batch 4 (2026-12-02)
+- Screened A01 tower selector, A02 passive frame, B02 iterator and regular separators. All remain provisional candidates; A01/A02/B02 family overlap needs consolidation review. A02 inconsistent strategy scope and absolute reproduction paths flagged.
+- All 21 Lemora source paths now individually screened. [Summary](intake/reconciliation/lemora-screening-summary.md) links assessments and remaining gates.
+- Initial screenings: 45/46 original cohort (24 Zetral, 21 Lemora, 0 IntegraX). Registry: 42 candidates, 1 deferred, 3 superseded, 2 excluded.
+- Batch 3 validation and Pages passed at 9f86ecf. Public catalogue unchanged.
+- Next: IntegraX exponential-approximation manuscript assessment and consolidated editorial follow-up.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
