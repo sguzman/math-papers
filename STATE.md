@@ -56,6 +56,13 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Batch 1 validation and Pages deployment passed at 348bd44. Public catalogue unchanged; no externally relevant release/status change.
 - Next: P10, P11, P12, P13-A/B, then remaining canonical manuscripts.
 
+## Zetral screening batch 3 (2026-12-02)
+- Screened P10, P11, P12 and P13-A/B at pinned acceptance snapshot; five item-specific reports in intake/assessments/. All remain candidates.
+- P10 generic finite Pick obstruction distinguished from arithmetic certification; P11 numerical estimates not certified; P12 fixed-phase microscopic scale unresolved; P13-A exceptional-set rather than pointwise growth; P13-B ordinary indexed monotonicity distinct from conditional evaluation results. P12 and P13-A/B have no abstract environment; accurate public abstracts needed before admission.
+- Initial screenings: 15/24 Zetral, 1/21 Lemora, 0/1 IntegraX = 16/46 active records including deferred frontier14.
+- Batch 2 validation and Pages deployment passed at e32f2e7. Public catalogue unchanged.
+- Next: P14, P15, P17, P18-A/B/C, then P19–P21.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
