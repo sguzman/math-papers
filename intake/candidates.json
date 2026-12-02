@@ -1400,7 +1400,7 @@
       "project": "Zetral",
       "source_path": "papers/obstructions/19-finite-moment-obstruction/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source screening recorded; bounded claims, evidence and review obligations identified. Final attribution, rights, PDF integrity and individual mathematical checks outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1426,14 +1426,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p19.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-20-certified-arithmetic-moments-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/20-certified-arithmetic-moments/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source screening recorded; bounded claims, evidence and review obligations identified. Final attribution, rights, PDF integrity and individual mathematical checks outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1459,14 +1462,17 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p20.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-obstructions-21-paired-packet-oscillation-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/21-paired-packet-oscillation/paper.tex",
       "disposition": "candidate",
-      "reason": "Canonical completed upstream manuscript and tracked PDF; final editorial/reproducibility campaign closed. Archive admission, individual evidence mapping, author approval, rights and independent mathematical review remain outstanding.",
+      "reason": "Initial source screening recorded; bounded claims, evidence and review obligations identified. Final attribution, rights, PDF integrity and individual mathematical checks outstanding.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1492,7 +1498,10 @@
         "generated_pdf_commit": "694d1f9ab84ef58ce83dd075c6652b0c6b091454",
         "scope": "Collection-level editorial and reproducibility evidence; selective Lean coverage only.",
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
-      }
+      },
+      "assessment": "intake/assessments/zetral-p21.md",
+      "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
+      "next_action": "Complete item-specific checks and batch author/rights decision; no admission yet."
     },
     {
       "id": "zetral-papers-theta-cardinal-bound",

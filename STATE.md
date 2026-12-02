@@ -70,6 +70,13 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Batch 3 validation and Pages deployment passed at 717af2b. Public catalogue unchanged.
 - Next: P19, P20, P21, then Lemora remaining manuscript screenings.
 
+## Zetral screening batch 5 (2026-12-02)
+- Screened P19–P21; recorded finite-moment support and gap assumptions, P20 exact historical numerical intervals and subsequent separate-process replay, and P21 active-coordinate phase conditions. P20/P21 lack dedicated abstract environments.
+- All 24 Zetral canonical manuscripts now have item-specific initial screening records. [Screening summary](intake/reconciliation/zetral-screening-summary.md) consolidates remaining admission gates. No independent mathematical audit or PDF inspection claimed.
+- Initial screenings: 24/24 Zetral, 1/21 Lemora, 0/1 IntegraX = 25/46 active records including deferred frontier14.
+- Batch 4 validation and Pages deployment passed at 00b6694. Public catalogue unchanged; no releases approved.
+- Next: Lemora remaining 20 manuscript screenings, grouped by problem family; begin Erdős 1052, 1191 and 128 families. Then IntegraX and consolidated editorial follow-up.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
