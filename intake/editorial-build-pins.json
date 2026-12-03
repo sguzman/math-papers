@@ -2,9 +2,9 @@
   {
     "id": "zetral-p08b",
     "repository": "sguzman/zetral",
-    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "commit": "817187ee61e0e3667308130cf046482020939057",
     "path": "papers/obstructions/08b-endpoint-multiplier/paper.tex",
-    "blob": "14e09ae38048ec2127d5fcb05e00370178df2059"
+    "blob": "aa2bba5673df0b1b76da1acc799fb3d0f3929516"
   },
   {
     "id": "zetral-p10",
@@ -23,9 +23,9 @@
   {
     "id": "zetral-p12",
     "repository": "sguzman/zetral",
-    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "commit": "817187ee61e0e3667308130cf046482020939057",
     "path": "papers/obstructions/12-phase-resonance/paper.tex",
-    "blob": "3d4b71d8961a175c63fd05af82e555612086437c"
+    "blob": "dff76eaa4d9c4ebdebb273ad571914d678cdcb61"
   },
   {
     "id": "zetral-p13a",
@@ -51,8 +51,8 @@
   {
     "id": "zetral-p15",
     "repository": "sguzman/zetral",
-    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "commit": "817187ee61e0e3667308130cf046482020939057",
     "path": "papers/obstructions/15-global-semiboundedness/paper.tex",
-    "blob": "6f22e6f74a7b14a9286710c324c12a349df71b63"
+    "blob": "2a0a57b028e9145f5eb69fd4f3335d62417f362c"
   }
 ]
