@@ -187,6 +187,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 ## Tower attribution comparison (2026-12-02 local)
 - Waldmann (2000), Example 1, printed p. 2, explicitly credits Zachos and defines the same tower family under different symbols. Verified formula correspondence by extracted text; PDF screenshot and original dissertation DOI retrieval failed. Durable audit intake/assessments/lemora-tower-attribution.md. Next revise upstream attribution, preserve existing proof scope, and continue remaining audits. Current compiled tower PDF remains provisional; any revised source needs matching rebuild.
 
+## Tower attribution revision (2026-12-02 local)
+- Upstream editorial/tower-release 06d9ab37277922480954a3823aa9abb2a9e37997, exact source readback verified. Explicit Waldmann/Zachos attribution and notation correspondence added; original dissertation not directly inspected. No novelty claim, no change to mathematical results.
+- Updated build pin and three linked candidate records. Prior four-paper successful build and archival branch remain historical evidence; the tower PDF is now stale relative to revised source. New build not yet verified. Next inspect hosted build and continue manuscript-specific evidence audits, avoiding repetitive build-only checks.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

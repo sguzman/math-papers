@@ -34,3 +34,7 @@ No new instruction synthesis, universality proof, register-machine simulation, e
 ## Attribution audit checkpoint
 
 [Source comparison](../intake/assessments/lemora-tower-attribution.md) verifies the exact tower family in Waldmann Example 1, explicitly credited to Zachos. Original 1978 dissertation bibliographic identity established, direct text unavailable. Revise upstream attribution with explicit indirect citation; broader literature and fresh replay remain pending.
+
+## Attribution revision
+
+Upstream commit [06d9ab37277922480954a3823aa9abb2a9e37997](https://github.com/sguzman/lemora/commit/06d9ab37277922480954a3823aa9abb2a9e37997) explicitly credits the inherited tower family via Waldmann Example 1, gives the exact notation correspondence, adds the Zachos reference and qualifies indirect access. No change to mathematical results. Updated reproduction pin; earlier archived PDF is provisional and superseded for preparation purposes only. Fresh build and remaining evidence gates pending.

@@ -553,13 +553,13 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
-      "next_action": "Hosted pinned PDF reproduction and automated layout gate passed (run 46994474630); durable artifact preservation, visual inspection, remaining evidence/rights audits and author approval pending.",
+      "next_action": "Inherited Zachos tower family explicitly attributed via Waldmann Example 1; new source requires matching PDF build. Prior archived PDF remains provisional, not current. Fresh formal replay and broader overlap review pending.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
-        "commit": "17c96c5f53d44754da3f844eab97d4b4695451d5",
+        "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
         "status": "in-progress"
       }
     },
@@ -590,13 +590,13 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
-      "next_action": "Hosted pinned PDF reproduction and automated layout gate passed (run 46994474630); durable artifact preservation, visual inspection, remaining evidence/rights audits and author approval pending.",
+      "next_action": "Inherited Zachos tower family explicitly attributed via Waldmann Example 1; new source requires matching PDF build. Prior archived PDF remains provisional, not current. Fresh formal replay and broader overlap review pending.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
-        "commit": "17c96c5f53d44754da3f844eab97d4b4695451d5",
+        "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
         "status": "in-progress"
       }
     },
@@ -627,13 +627,13 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
-      "next_action": "Hosted pinned PDF reproduction and automated layout gate passed (run 46994474630); durable artifact preservation, visual inspection, remaining evidence/rights audits and author approval pending.",
+      "next_action": "Inherited Zachos tower family explicitly attributed via Waldmann Example 1; new source requires matching PDF build. Prior archived PDF remains provisional, not current. Fresh formal replay and broader overlap review pending.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
-        "commit": "17c96c5f53d44754da3f844eab97d4b4695451d5",
+        "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
         "status": "in-progress"
       }
     },
