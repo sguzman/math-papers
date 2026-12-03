@@ -240,3 +240,7 @@ Hybrid headquarters policy, commissioning workflow and agent instructions establ
 
 ## Publication display repair (2026-12-03)
 - First release validation 47135618181 and Pages deployment 47135616226 succeeded. Owner reported empty site. External live HTTP inspection unavailable. Added static HTML fallback cards for all four exact catalogue records and cache-busted JS; fetch failure preserves static cards. Root cause not established. Future batches must regenerate static cards from catalogue; verify deployed rendering with owner.
+
+## Static catalogue repair — 2026-12-03
+- Owner still saw loader error after fallback deployment. Downloaded actual Pages artifact 15751454866 from successful run 47160494135; inspected its tar: four PDF files, four JSON records, four static HTML cards and script v2. Build logs confirm ./docs uploaded. Live HTTP inspection from chat failed (web unavailable and container DNS blocked); original serving/rendering cause is not established.
+- Replaced fetch-dependent runtime renderer with deterministic static HTML generation from both registries, including all evidence/verification fields and inline local-only filtering; independent publications.html route. No scripts can remove cards based on network failure. CI checks generated HTML exact match; deployed smoke workflow checks live HTML and every PDF hash. No PDF bytes changed. Verify actual workflow and user-visible rendering before continuing other publications.

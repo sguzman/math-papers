@@ -30,7 +30,7 @@ These are upstream research collections, not counts of released or peer-reviewed
 
 ## Hosting
 
-GitHub Pages: Settings → Pages → Deploy from a branch → main → /docs → Save. The site is static HTML/CSS/JavaScript; no package manager or build step is required. Test locally with any static HTTP server pointed at docs/ (opening index.html directly does not support JSON fetch reliably).
+GitHub Pages: Settings → Pages → Deploy from a branch → main → /docs → Save. The site is generated static HTML/CSS with inline, local-only filtering; no runtime catalogue fetch or package manager is required. After changing publication or forthcoming JSON run `node scripts/render-site.mjs`; commit both generated HTML files. CI rejects stale generated pages. The deployed archive smoke check compares live HTML and all released PDF hashes. Test locally with any static HTTP server pointed at docs/ (opening index.html directly also works).
 
 Run `node scripts/validate.mjs` to validate the public catalogue and local PDF integrity. Node is only needed for validation, not serving the site.
 

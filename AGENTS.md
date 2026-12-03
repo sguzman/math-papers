@@ -12,3 +12,5 @@ Read STATE.md, EDITORIAL.md and COMMISSIONING.md before executing. The approved 
 
 ## Presentation and organization
 Keep the README concise, professional and reader-facing; put execution logs, reconciliation evidence and working records in STATE.md or appropriate intake/ subdirectories. Update the public website and catalogue whenever an externally relevant collection, forthcoming record or release changes. Distinguish upstream manuscript counts from actual archive publications; never expose internal agent bookkeeping as scholarly claims. Keep filenames and directories consistent, and avoid clutter or unverified badges.
+
+- After any catalogue or forthcoming JSON change, regenerate both static HTML pages with `node scripts/render-site.mjs`; CI checks exact synchronization. Publication visibility must not depend on JS, fetch, or external assets. Verify actual live HTML and PDF hashes, not just Pages success.
