@@ -1,0 +1,46 @@
+name: Preserve batch 02 editorial PDFs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-editorial-batch-02.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: editorial/archive-batch-02
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial-pdf-reproduction
+          run-id: 47171246351
+          github-token: ${{ github.token }}
+          path: recovered
+      - name: Verify and preserve exact PDFs
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil
+          evidence = json.loads("{\"run_id\":47171246351,\"artifact_id\":15759087618,\"head_sha\":\"81498ddb6a3686f6623b933bf5c3265afbe77196\",\"manuscripts\":[{\"id\":\"zetral-p01\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/01-small-window-spectrum/paper.tex\",\"blob\":\"55dc954a18e70ba23d347e1aa414a926f4f64319\",\"pdf_sha256\":\"409ceff513e2269dbe1a21db42a3e934702f69551db7230d1a4bff6e7b07cad7\",\"source_sha256\":\"c36b66fd320962621a5d993d1a577d262ba977b402ebbbfa965118332520dcf2\",\"pages\":8},{\"id\":\"zetral-p02\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/02-theta-pencil-obstructions/paper.tex\",\"blob\":\"75a7f9156f4380ce044d72f2d2ef2c4facb9e37b\",\"pdf_sha256\":\"8d9fb2d948d6fa72c467fd88131f42ae2ee08c6572c9ed8bc3f6a32da09127c9\",\"source_sha256\":\"3ec29ef9d7594b0e601064e91f9e5622e0f44b7176dc9221f4a51196b0c903f5\",\"pages\":4},{\"id\":\"zetral-p03\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/03-fixed-zero-system/paper.tex\",\"blob\":\"1ac5c27c1eb2c0eb313409abb0568a5a9bd2d983\",\"pdf_sha256\":\"ae35179896c7c9678bbb7d7d42aed460cbfb9c7bdadedf9f584e75582a5bfae8\",\"source_sha256\":\"be03f6cbca3b1c33229858dbc1b6cf98440449d14b9e92bf364521c6ad238a5e\",\"pages\":12},{\"id\":\"zetral-p05\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/05-sampling-obstructions/paper.tex\",\"blob\":\"9d72dc4dbfaf859de1a227024152eaee550452a7\",\"pdf_sha256\":\"59b95ff8fafa7badc760babc73dfadb06e28b2cac57bc2d6ad2f599790e6b767\",\"source_sha256\":\"9231ecbe77c37ba1f83a0c85bc1700be5a89aeb45a50589ceb5fe90d80b2e163\",\"pages\":5},{\"id\":\"zetral-p06a\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/06-sobolev-parity-trace/paper.tex\",\"blob\":\"68f8b1fde74f71e4816373fde6434bc2e3d86bb1\",\"pdf_sha256\":\"bd14c05c83feb3e5d262fd0f738bc5aa5fc0a7c5c1bd109d644ae0143bff553b\",\"source_sha256\":\"add89d33637e235332c1e9783fed19b1c2f354ac297c6b4cedaffc81bc464ce4\",\"pages\":5},{\"id\":\"zetral-p06b\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/06b-sobolev-endpoint-spectrum/paper.tex\",\"blob\":\"f5866a6ff61a126a34106d44b1aaef04e8ab4d0c\",\"pdf_sha256\":\"460be681c594227f6b7613577e9a7e1eb2e5074a8582a84ff9b3c8597cc5d9e2\",\"source_sha256\":\"1482702b3390c9538dee8bf8898c488bb4aa9dd02020ad53bb39bc8b13ad2bd4\",\"pages\":9},{\"id\":\"zetral-p07\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/07-clark-common-limit/paper.tex\",\"blob\":\"5cebc06d1e285cca2398e4d03ccd54bda0dce567\",\"pdf_sha256\":\"3ba22cd2893b8f47e6ade268ba8948a48180ba7b5e197eb1cd7c3c7d66611b96\",\"source_sha256\":\"637289b03a681924ae756eaa691428442265c5863df96a21e989fad7edffb0a1\",\"pages\":8},{\"id\":\"zetral-p08a\",\"repository\":\"sguzman/zetral\",\"commit\":\"d430489671cf3cc5b838f712681a9d4abf60edb2\",\"path\":\"papers/obstructions/08-fixed-width-positivity/paper.tex\",\"blob\":\"0bedd925be3b2377703e2028a4fc0e0564c1c977\",\"pdf_sha256\":\"c6b3500b1487637cc58c9ddcafc46023cf85f7f5735cd31a3d1241cd97d9be5d\",\"source_sha256\":\"c20029352496c99cc99317c11c93b5f80255acbc015f8a78a65a8380cd5c3941\",\"pages\":3}]}")
+          assert len(evidence["manuscripts"]) == 8
+          dest = pathlib.Path("intake/provisional/batch-02")
+          dest.mkdir(parents=True, exist_ok=True)
+          for m in evidence["manuscripts"]:
+              source = pathlib.Path("recovered") / m["id"]
+              for filename, key in [("manuscript.pdf", "pdf_sha256"), ("manuscript.tex", "source_sha256")]:
+                  assert hashlib.sha256((source / filename).read_bytes()).hexdigest() == m[key]
+              assert (source / "manuscript.pdf").read_bytes().startswith(b"%PDF-")
+              shutil.copyfile(source / "manuscript.pdf", dest / (m["id"] + ".pdf"))
+              print(m["id"], m["pdf_sha256"])
+          (dest / "provenance.json").write_text(json.dumps(evidence, indent=2) + "\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add intake/provisional/batch-02
+          git diff --cached --quiet || git commit -m "Preserve eight checksum-verified batch 02 PDFs"
+          git push origin HEAD:refs/heads/editorial/archive-batch-02
