@@ -60,7 +60,7 @@
       ],
       "preferred_snapshot": "19872eab7d03da34e42af6bca820958b9f87f95f",
       "assessment": "intake/assessments/integrax-exponential-approximation.md",
-      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
+      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
       "commission": "commissions/integrax-exponential-release.md",
       "preparation": {
         "repository": "sguzman/integrax",
@@ -553,7 +553,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
-      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
+      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
@@ -590,7 +590,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
-      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
+      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
@@ -627,7 +627,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
-      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
+      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
@@ -641,8 +641,8 @@
       "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
-      "disposition": "deferred",
-      "reason": "Pilot assessment: upstream manuscript expressly requires a fresh independent proof-corpus replay; author attribution and AI disclosure need finalization. No archive release until these gates and PDF/source checks are satisfied.",
+      "disposition": "candidate",
+      "reason": "Historical replay limitation disclosed; eligible for author consideration as unreviewed preparation-draft preprint under revised publication policy, not yet admitted.",
       "priority": "first",
       "snapshots": [
         {
@@ -664,7 +664,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-frontier14.md",
-      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope. Retain explicit historical-replay limitation; reassess deferral on actual editorial defects only.",
+      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/frontier14-release",
@@ -842,7 +842,7 @@
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
       },
       "assessment": "intake/assessments/zetral-p04.md",
-      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
+      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
       "commission": "commissions/zetral-p04-release.md",
       "preparation": {

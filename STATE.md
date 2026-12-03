@@ -227,5 +227,9 @@ Read this controlling plan, AGENTS.md, EDITORIAL.md, COMMISSIONING.md, candidate
 - Maintain intake/verification-backlog.md for optional post-release work; run bounded existing Lean targets when practical without delaying publication. No fresh replay was performed by the schema update. Known material errors still require correction or a warning.
 - Publication queue remains first priority; next first-batch lightweight approval packet. No publication status changed.
 
+## First-batch approval packet (2026-12-03)
+- Re-read four pinned source headers, abstracts, limitations, bibliographies, disclosures, bylines and root licenses. Prepared intake/reconciliation/batch-01-author-approval.md with exact PDF links, proposed archive v1 releases, checksums, review and rights limitations. Frontier14 old replay-gate language disclosed; author may approve exact preparation draft or request minimal wording correction. No fresh verification is required.
+- First-batch approval is now the only immediate author decision; do not publish before confirmation. CI and Pages passed at a3ebda0. No new PDF build or formal replay performed.
+
 ## Architecture handoff
 Hybrid headquarters policy, commissioning workflow and agent instructions established; the controlling 2026-12-03 publication-first plan above supersedes historical next-step instructions. Historical handoff began with Zetral's completed publication branch at 9d394d8963f92dcc3bed8d3863eb2246d3809452 and its ACCEPTANCE.md. Prior comparison found all 24 canonical manuscript paths already present, all with PDF counterparts, plus two legacy source records. Reconcile exact revisions and dispositions rather than counting drafts twice. Then reconcile Lemora branches and assess the pilots. No claim of paper admission, proof review or live browser QA. No further architecture decision is needed for routine iteration.
