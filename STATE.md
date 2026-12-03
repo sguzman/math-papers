@@ -199,6 +199,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Run 47020336292, job 143960118599, artifact 15676524933: all four manuscripts passed. Unchanged source and PDF hashes for P04, IntegraX and Frontier14; revised tower four pages, PDF SHA256 b83a8c99bd48319de373e46c4286d7708923c8fad2ba222b9a3d0c11fa2dfe15. Record intake/editorial-build-results-revision-02.json.
 - Scoped preservation workflow added to archive revised tower in a new subdirectory without overwriting the original four PDFs. Actual execution and remote PDF verification pending. Revised pages require visual review; evidence and author gates remain.
 
+## Revised tower preservation verified (2026-12-03)
+- Run 47119528191, job 144299503013, archival commit 7fc4b33f8e422716f923242e5e89907647d576e3. Remote PDF blob 6787aa87dba3565eba1f2929d0db9fb84b9a2233, 258358 bytes, provenance and both checksum log lines matched; all four previous PDF paths retained. Recorded preservation in revision-02 build ledger. Archive validation and Pages passed at 29e58168786977ea66ded5a2e925343ec05916e2.
+- Next actual visual inspection and remaining manuscript-specific scholarly gates; no publication approved.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

@@ -51,5 +51,15 @@
       "result": "pass"
     }
   ],
-  "notes": "All four passed two-pass reproduction and automated layout gates. Other three source and PDF hashes unchanged from first successful build. Revised tower PDF needs visual screening and durable preservation. Prior batch retained unchanged."
+  "notes": "All four passed two-pass reproduction and automated layout gates. Other three source and PDF hashes unchanged from first successful build. Revised tower PDF needs visual screening and durable preservation. Prior batch retained unchanged.",
+  "preservation": {
+    "branch": "editorial/archive-batch-01",
+    "commit": "7fc4b33f8e422716f923242e5e89907647d576e3",
+    "run_id": 47119528191,
+    "job_id": 144299503013,
+    "path": "intake/provisional/batch-01/tower-attribution-revision/lemora-tower.pdf",
+    "git_blob": "6787aa87dba3565eba1f2929d0db9fb84b9a2233",
+    "size": 258358,
+    "verification": "Remote tree and provenance readback match; successful job logs confirm source and PDF SHA256; prior four PDF paths retained."
+  }
 }
