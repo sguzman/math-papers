@@ -4,14 +4,14 @@ A research publication headquarters and curated public archive of mathematical r
 
 **Website:** https://sguzman.github.io/math-papers/
 
-Research remains in its original repositories: [Lemora](https://github.com/sguzman/lemora), [Zetral](https://github.com/sguzman/zetral), and [IntegraX](https://github.com/sguzman/integrax). This repository coordinates discovery, commissioning, editorial assessment, publication and corrections. Research, LaTeX and Lean normally remain together in their owning project; this repository hosts released PDFs, citations and precise provenance. Standalone or genuinely cross-project work may be developed here under an explicitly approved exception.
+Research remains in its original repositories: [Lemora](https://github.com/sguzman/lemora), [Zetral](https://github.com/sguzman/zetral), and [IntegraX](https://github.com/sguzman/integrax). This repository coordinates discovery, lightweight editorial preparation, publication and corrections of the author's unreviewed preprints. It is not a peer-reviewed journal; deeper verification is separate from routine release preparation. Research, LaTeX and Lean normally remain together in their owning project; this repository hosts released PDFs, citations and precise provenance. Standalone or genuinely cross-project work may be developed here under an explicitly approved exception.
 
 ## Research collections
 
 | Project | Focus | Editorial status |
 |---|---|---|
 | [Lemora](https://github.com/sguzman/lemora) | Combinatory logic and discrete mathematics | 21 source manuscripts identified; editorial selection in progress |
-| [Zetral](https://github.com/sguzman/zetral) | Analytic number theory and operator theory | 24 canonical manuscripts identified; archive assessment pending |
+| [Zetral](https://github.com/sguzman/zetral) | Analytic number theory and operator theory | 24 canonical manuscripts identified and initially screened; release preparation in progress |
 | [IntegraX](https://github.com/sguzman/integrax) | Arithmetic descriptions and lossless compression | Technical report and research prospectus identified |
 
 These are upstream research collections, not counts of released or peer-reviewed papers. See the [public catalogue](https://sguzman.github.io/math-papers/) for admitted releases.

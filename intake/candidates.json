@@ -60,7 +60,7 @@
       ],
       "preferred_snapshot": "19872eab7d03da34e42af6bca820958b9f87f95f",
       "assessment": "intake/assessments/integrax-exponential-approximation.md",
-      "next_action": "All 18 corpus table rows and totals independently matched pinned records; EA04–07 scope and hosted fixture records inspected, IEX1 framing and hierarchy DP source cross-checked. Literature context, complete verification and author gate remain.",
+      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
       "commission": "commissions/integrax-exponential-release.md",
       "preparation": {
         "repository": "sguzman/integrax",
@@ -553,7 +553,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
-      "next_action": "Inherited Zachos tower family explicitly attributed via Waldmann Example 1; new source requires matching PDF build. Prior archived PDF remains provisional, not current. Fresh formal replay and broader overlap review pending.",
+      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
@@ -590,7 +590,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
-      "next_action": "Inherited Zachos tower family explicitly attributed via Waldmann Example 1; new source requires matching PDF build. Prior archived PDF remains provisional, not current. Fresh formal replay and broader overlap review pending.",
+      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
@@ -627,7 +627,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
-      "next_action": "Inherited Zachos tower family explicitly attributed via Waldmann Example 1; new source requires matching PDF build. Prior archived PDF remains provisional, not current. Fresh formal replay and broader overlap review pending.",
+      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
@@ -664,7 +664,7 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-frontier14.md",
-      "next_action": "Hosted pinned PDF reproduction and automated layout gate passed (run 46994474630); durable artifact preservation, visual inspection, remaining evidence/rights audits and author approval pending.",
+      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope. Retain explicit historical-replay limitation; reassess deferral on actual editorial defects only.",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/frontier14-release",
@@ -842,7 +842,7 @@
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
       },
       "assessment": "intake/assessments/zetral-p04.md",
-      "next_action": "Hosted pinned PDF reproduction and automated layout gate passed (run 46994474630); durable artifact preservation, visual inspection, remaining evidence/rights audits and author approval pending.",
+      "next_action": "Lightweight final editorial/rights and metadata checks; current matching PDF archived and preliminary visual screening recorded in revision-02 ledger. Batch first-release author approval. No new formal or experimental replay required under 2026-12-03 scope.",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
       "commission": "commissions/zetral-p04-release.md",
       "preparation": {
