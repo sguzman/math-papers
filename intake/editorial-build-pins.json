@@ -23,9 +23,9 @@
   {
     "id": "zetral-p12",
     "repository": "sguzman/zetral",
-    "commit": "817187ee61e0e3667308130cf046482020939057",
+    "commit": "6dd804022da73168176fb28ee6a92a23d958f446",
     "path": "papers/obstructions/12-phase-resonance/paper.tex",
-    "blob": "dff76eaa4d9c4ebdebb273ad571914d678cdcb61"
+    "blob": "e7e43ec1c18ad31afab63053efe97f4279a8203f"
   },
   {
     "id": "zetral-p13a",
@@ -51,8 +51,8 @@
   {
     "id": "zetral-p15",
     "repository": "sguzman/zetral",
-    "commit": "817187ee61e0e3667308130cf046482020939057",
+    "commit": "6dd804022da73168176fb28ee6a92a23d958f446",
     "path": "papers/obstructions/15-global-semiboundedness/paper.tex",
-    "blob": "2a0a57b028e9145f5eb69fd4f3335d62417f362c"
+    "blob": "016aef39f3460825e4cb2e0dca1831743a19343c"
   }
 ]
