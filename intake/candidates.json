@@ -710,8 +710,8 @@
       "id": "zetral-papers-obstructions-01-small-window-spectrum-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/01-small-window-spectrum/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -740,20 +740,21 @@
       },
       "assessment": "intake/assessments/zetral-p01.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p01"
     },
     {
       "id": "zetral-papers-obstructions-02-theta-pencil-obstructions-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/02-theta-pencil-obstructions/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -782,20 +783,21 @@
       },
       "assessment": "intake/assessments/zetral-p02.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p02"
     },
     {
       "id": "zetral-papers-obstructions-03-fixed-zero-system-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/03-fixed-zero-system/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -824,13 +826,14 @@
       },
       "assessment": "intake/assessments/zetral-p03.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p03"
     },
     {
       "id": "zetral-papers-obstructions-04-shift-heat-inequivalence-paper",
@@ -880,8 +883,8 @@
       "id": "zetral-papers-obstructions-05-sampling-obstructions-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/05-sampling-obstructions/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level editorial screening recorded; bounded claims and limitations identified. Individual proof/literature checks, final attribution, rights and archival PDF inspection remain outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -910,20 +913,21 @@
       },
       "assessment": "intake/assessments/zetral-p05.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p05"
     },
     {
       "id": "zetral-papers-obstructions-06-sobolev-parity-trace-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/06-sobolev-parity-trace/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level screening recorded; claim scope and item-specific limitations identified. Individual proof/literature review, final authorship and rights, archive PDF checks outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -952,20 +956,21 @@
       },
       "assessment": "intake/assessments/zetral-p06a.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p06a"
     },
     {
       "id": "zetral-papers-obstructions-06b-sobolev-endpoint-spectrum-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/06b-sobolev-endpoint-spectrum/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level screening recorded; claim scope and item-specific limitations identified. Individual proof/literature review, final authorship and rights, archive PDF checks outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -994,20 +999,21 @@
       },
       "assessment": "intake/assessments/zetral-p06b.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p06b"
     },
     {
       "id": "zetral-papers-obstructions-07-clark-common-limit-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/07-clark-common-limit/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level screening recorded; claim scope and item-specific limitations identified. Individual proof/literature review, final authorship and rights, archive PDF checks outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1036,13 +1042,14 @@
       },
       "assessment": "intake/assessments/zetral-p07.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p07"
     },
     {
       "id": "zetral-papers-obstructions-08-fixed-width-packet-criterion-archived-draft",
@@ -1067,8 +1074,8 @@
       "id": "zetral-papers-obstructions-08-fixed-width-positivity-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/08-fixed-width-positivity/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level screening recorded; claim scope and item-specific limitations identified. Individual proof/literature review, final authorship and rights, archive PDF checks outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -1097,13 +1104,14 @@
       },
       "assessment": "intake/assessments/zetral-p08a.md",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
-      "next_action": "Editorial byline, disclosure and license updates committed; matching PDF build and lightweight layout checks pending. Optional verification nonblocking.",
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/preprints-batch-02",
         "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p08a"
     },
     {
       "id": "zetral-papers-obstructions-08b-endpoint-multiplier-paper",
