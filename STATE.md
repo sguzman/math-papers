@@ -184,6 +184,9 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Preservation run 47014646804 passed; archival branch commit 9546c98f47d0cbcee511e65622cd2b7757841af9 contains all four exact PDFs. Verified remote tree, exact provenance readback and all four PDF SHA256 values in preservation job logs. PDF bytes are now durable Git objects, outside deployed docs, explicitly provisional. Archive validation and Pages passed at 68c64e4de2a1a24de823c2964b5b5f37213bf576.
 - Next finish manuscript-specific evidence/attribution audits, detailed visual inspection and rights/author gates. No final release or fresh Lean/Rust replay claimed.
 
+## Tower attribution comparison (2026-12-02 local)
+- Waldmann (2000), Example 1, printed p. 2, explicitly credits Zachos and defines the same tower family under different symbols. Verified formula correspondence by extracted text; PDF screenshot and original dissertation DOI retrieval failed. Durable audit intake/assessments/lemora-tower-attribution.md. Next revise upstream attribution, preserve existing proof scope, and continue remaining audits. Current compiled tower PDF remains provisional; any revised source needs matching rebuild.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

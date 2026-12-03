@@ -30,3 +30,7 @@ No new instruction synthesis, universality proof, register-machine simulation, e
 ## Formula audit checkpoint
 
 [Verified commit](https://github.com/sguzman/lemora/commit/3d486c09e51127c7104c0e7ea82cbd9e25355ba0): exact adapter and orbit definitions compared, 45 finite strict-LO JavaScript checks passed (including repeated zero controls). No Lean or Rust replay. Primary-source attribution and compilation remain pending.
+
+## Attribution audit checkpoint
+
+[Source comparison](../intake/assessments/lemora-tower-attribution.md) verifies the exact tower family in Waldmann Example 1, explicitly credited to Zachos. Original 1978 dissertation bibliographic identity established, direct text unavailable. Revise upstream attribution with explicit indirect citation; broader literature and fresh replay remain pending.
