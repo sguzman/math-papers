@@ -357,6 +357,238 @@
         "lean_replay": "not-run",
         "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
       }
+    },
+    {
+      "id": "zetral-p08b",
+      "title": "Exponential Type of a Smoothed First-Prime Endpoint Multiplier",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies the exact limsup exponential type of a smoothed first-prime multiplier and its RH-equivalent boundedness, together with an absolute boundedness criterion for complete paired packets.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "Mellin continuation and packet remainder estimates remain subject to review. Absolute boundedness is not full-form positivity or coercivity.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/817187ee61e0e3667308130cf046482020939057/papers/obstructions/08b-endpoint-multiplier/paper.tex",
+      "pdf": "papers/zetral/zetral-p08b/v1.pdf",
+      "sha256": "4289788ae372e914d92061816055555930d42c5a885405db4a8eac421a0cda27",
+      "bibtex": "@misc{guzman2026zetralp08b,\n  author = {Guzman, Salvador},\n  title = {Exponential Type of a Smoothed First-Prime Endpoint Multiplier},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p08b/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p10",
+      "title": "Finite Pick Matrices and the Limits of Global Positivity Certification",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Derives a conditional negative diagonal witness near a hypothetical off-line zero and constructs generic meromorphic perturbations preserving strict positivity on a fixed finite Pick sample while introducing an unsampled pole.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "No actual off-line zero, new RH equivalence or xi-specific finite-data impossibility theorem.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/724e87b7f3ad0f74e9c0d2c83972c76002628a47/papers/obstructions/10-finite-pick-obstruction/paper.tex",
+      "pdf": "papers/zetral/zetral-p10/v1.pdf",
+      "sha256": "bbba4600fc963b833e5052f91ba952630eaf3dec8f40cd6f092a6d905e511033",
+      "bibtex": "@misc{guzman2026zetralp10,\n  author = {Guzman, Salvador},\n  title = {Finite Pick Matrices and the Limits of Global Positivity Certification},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p10/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "Source reports two supporting scalar margin statements; no fresh replay or full theorem formalization."
+      }
+    },
+    {
+      "id": "zetral-p11",
+      "title": "A theta-cardinal bound for spectral convergence in Suzuki's localized Weil spaces",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Assuming RH and Suzuki's sampling and inverse-compression results, derives fixed-index exponential convergence bounds for exact localized differentiation eigenvalues using divided theta kernels and quadratic Rayleigh–Ritz estimates.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "Imported hypotheses, explicit constants and analytic proof require review. No certified numerical enclosure, growing-index uniformity or originality claim.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/724e87b7f3ad0f74e9c0d2c83972c76002628a47/papers/obstructions/11-theta-cardinal/paper.tex",
+      "pdf": "papers/zetral/zetral-p11/v1.pdf",
+      "sha256": "f6251914805145138bfdb895a71c46abbd65f5f645f6f5443dda1ae446780a64",
+      "bibtex": "@misc{guzman2026zetralp11,\n  author = {Guzman, Salvador},\n  title = {A theta-cardinal bound for spectral convergence in Suzuki's localized Weil spaces},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p11/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "Source reports five historically checked scalar lemmas; no fresh replay or full spectral formalization."
+      }
+    },
+    {
+      "id": "zetral-p12",
+      "title": "Arbitrary-phase spectral limits in localized Weil spaces",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Develops RH-conditional signed spectral limits, rank-one inverse comparison, evaluation-kernel limits and resonance classification for arbitrary phase, including an additional phase-dependent mode.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "Actual microscopic fixed-phase scale remains unresolved; no fixed-phase splitting rate or RH proof.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/6dd804022da73168176fb28ee6a92a23d958f446/papers/obstructions/12-phase-resonance/paper.tex",
+      "pdf": "papers/zetral/zetral-p12/v1.pdf",
+      "sha256": "9101417a2ec8cf1b8482504727cf1c7e43a76bb8b76d11bc0b440140a45f62f1",
+      "bibtex": "@misc{guzman2026zetralp12,\n  author = {Guzman, Salvador},\n  title = {Arbitrary-phase spectral limits in localized Weil spaces},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p12/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p13a",
+      "title": "Relative evaluation growth and coercivity threshold obstructions in localized Weil spaces",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Examines RH-conditional relative evaluation growth, a failed sufficient coercivity threshold, revised conditional estimates, exceptional-set bounds and a scalar countermodel to pointwise divergence.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "Additional prolate assumptions and imported normalizations require review. Scalar countermodel is not a Weil realization; no all-window divergence claimed.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/724e87b7f3ad0f74e9c0d2c83972c76002628a47/papers/obstructions/13-relative-evaluation/paper.tex",
+      "pdf": "papers/zetral/zetral-p13a/v1.pdf",
+      "sha256": "b6891694c69bd559b48957ea2bdfb52e34183f104fe5698b08c66ae374d1202c",
+      "bibtex": "@misc{guzman2026zetralp13a,\n  author = {Guzman, Salvador},\n  title = {Relative evaluation growth and coercivity threshold obstructions in localized Weil spaces},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p13a/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p13b",
+      "title": "Strict indexed spectral monotonicity for localized Weil forms",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Within imported closed semibounded form theory, derives strict indexed ordinary eigenvalue descent with window size, quantitative comparisons, continuity and critical evaluation-probe behavior.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "No explicit arithmetic positivity certificate, general simplicity theorem or independent verification.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/724e87b7f3ad0f74e9c0d2c83972c76002628a47/papers/obstructions/13b-spectral-monotonicity/paper.tex",
+      "pdf": "papers/zetral/zetral-p13b/v1.pdf",
+      "sha256": "8f25f3d7e9f2abdcd840264d3152f7db411cfc7e3445922479c3b0668d1aba96",
+      "bibtex": "@misc{guzman2026zetralp13b,\n  author = {Guzman, Salvador},\n  title = {Strict indexed spectral monotonicity for localized Weil forms},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p13b/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p14",
+      "title": "Arithmetic constraints on derivative chains and spectral edge quotients",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies arithmetic boundary moments, derivative-chain multiplicity constraints and spectral edge quotients, followed by RH-conditional sampling and concentration arguments.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "Quotient proof reconstructed from a compact recovery note; inherited bottom-space classification and analytic arguments require review. No general simplicity claim.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/724e87b7f3ad0f74e9c0d2c83972c76002628a47/papers/obstructions/14-derivative-chain/paper.tex",
+      "pdf": "papers/zetral/zetral-p14/v1.pdf",
+      "sha256": "127adf685cc16d6ea53011726201c5476ab93639ae6528bb95ff28e4dcd8ad36",
+      "bibtex": "@misc{guzman2026zetralp14,\n  author = {Guzman, Salvador},\n  title = {Arithmetic constraints on derivative chains and spectral edge quotients},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p14/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p15",
+      "title": "Global semiboundedness and negative spectral growth of localized Weil forms",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies global lower bounds, negative spectral growth, inertia, parity, finite-pair resolution and frequency-local necessary constraints for localized Weil operators.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing source-level editorial screening. Manual visual inspection not performed.",
+      "limitations": "Conditional density bounds and necessary carrier constraints are not attained spectra. No matching unconditional ordinary upper exponent or numerical original-form certificate.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/6dd804022da73168176fb28ee6a92a23d958f446/papers/obstructions/15-global-semiboundedness/paper.tex",
+      "pdf": "papers/zetral/zetral-p15/v1.pdf",
+      "sha256": "0b3e940b6b209cde79e4c930e113ac8b32b7d2f326da144b48140bc18a8a9918",
+      "bibtex": "@misc{guzman2026zetralp15,\n  author = {Guzman, Salvador},\n  title = {Global semiboundedness and negative spectral growth of localized Weil forms},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p15/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
     }
   ]
 }
