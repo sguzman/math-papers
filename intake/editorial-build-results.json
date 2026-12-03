@@ -53,5 +53,34 @@
       "pdf_sha256": "8abd515a8d0f5256dfb67bf11eeb52cc449b1c368c2406a85ca7e741789ae4b5",
       "result": "pass"
     }
-  ]
+  ],
+  "preservation": {
+    "branch": "editorial/archive-batch-01",
+    "commit": "9546c98f47d0cbcee511e65622cd2b7757841af9",
+    "run_id": 47014646804,
+    "job_id": 143940959508,
+    "verified": "Remote tree contains all four PDF blobs; provenance exact readback; successful preservation job logs match all recorded SHA256 checksums.",
+    "files": [
+      {
+        "path": "intake/provisional/batch-01/integrax-exponential.pdf",
+        "git_blob": "02e2e603bf1ca826abf59c519bd31bb2861d14dd",
+        "size": 253028
+      },
+      {
+        "path": "intake/provisional/batch-01/lemora-frontier14.pdf",
+        "git_blob": "47b1e476281db44374df8ad8263592ad8743042b",
+        "size": 264253
+      },
+      {
+        "path": "intake/provisional/batch-01/lemora-tower.pdf",
+        "git_blob": "ae68b84acf438e914f92bea2163a31f304166086",
+        "size": 255892
+      },
+      {
+        "path": "intake/provisional/batch-01/zetral-p04.pdf",
+        "git_blob": "d97831234a3da050b78b0b1eaea6f22912ee9a4b",
+        "size": 196731
+      }
+    ]
+  }
 }

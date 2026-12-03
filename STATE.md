@@ -180,6 +180,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Created dedicated editorial/archive-batch-01 branch from 67d3419. Scoped workflow downloads exact successful run 46994474630, verifies each PDF and source SHA256 against recorded evidence and commits only provisional PDFs and provenance on that branch (public repository, not deployed). No main-branch PDF release, no admission or author approval implied.
 - Next verify actual workflow and remote branch contents/checksums; no persistence claim until verified. Visual contact-sheet screening was reported in chat; detailed page inspection evidence and remaining scholarly gates still require durable recording.
 
+## Provisional PDF preservation verified (2026-12-02 local)
+- Preservation run 47014646804 passed; archival branch commit 9546c98f47d0cbcee511e65622cd2b7757841af9 contains all four exact PDFs. Verified remote tree, exact provenance readback and all four PDF SHA256 values in preservation job logs. PDF bytes are now durable Git objects, outside deployed docs, explicitly provisional. Archive validation and Pages passed at 68c64e4de2a1a24de823c2964b5b5f37213bf576.
+- Next finish manuscript-specific evidence/attribution audits, detailed visual inspection and rights/author gates. No final release or fresh Lean/Rust replay claimed.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
