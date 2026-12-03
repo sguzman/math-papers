@@ -1,0 +1,74 @@
+name: Stage batch 03 release
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/stage-batch-03.yml'
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Assemble exact release and validate
+        run: |
+          set -euo pipefail
+          git fetch origin refs/heads/editorial/archive-batch-03
+          git rev-parse FETCH_HEAD
+          git show FETCH_HEAD:intake/provisional/batch-03/provenance.json > /tmp/batch-03-provenance.json
+          node --input-type=module <<'JS'
+          import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
+          import {dirname} from 'node:path';
+          import {execFileSync} from 'node:child_process';
+          import {createHash} from 'node:crypto';
+          import assert from 'node:assert/strict';
+          const read=p=>JSON.parse(readFileSync(p,'utf8'));
+          const write=(p,x)=>writeFileSync(p,JSON.stringify(x,null,2)+'\n');
+          const batch=read('intake/batch-03-release-records.json');
+          const archived=read('/tmp/batch-03-provenance.json');
+          assert.deepEqual(batch.provenance,archived);
+          const catalogue=read('docs/data/publications.json');
+          const registry=read('intake/candidates.json');
+          assert.equal(catalogue.publications.length,12);
+          assert.equal(batch.publications.length,8);
+          for(const p of batch.publications){
+            const m=archived.manuscripts.find(m=>m.id===p.id);
+            assert(m);
+            assert.equal(p.sha256,m.pdf_sha256);
+            assert.equal(p.pdf,'papers/zetral/'+p.id+'/v1.pdf');
+            assert(!catalogue.publications.some(x=>x.id===p.id));
+            const bytes=execFileSync('git',['show','FETCH_HEAD:intake/provisional/batch-03/'+p.id+'.pdf']);
+            assert.equal(createHash('sha256').update(bytes).digest('hex'),p.sha256);
+            const path='docs/'+p.pdf;
+            assert(!existsSync(path));
+            mkdirSync(dirname(path),{recursive:true});
+            writeFileSync(path,bytes);
+            const matches=registry.entries.filter(c=>c.project==='Zetral'&&c.source_path===m.path);
+            assert.equal(matches.length,1);
+            const c=matches[0];
+            assert.equal(c.disposition,'candidate');
+            c.disposition='published';
+            c.reason='Prepared v1 preprint included in release transaction; live deployment verification pending.';
+            c.next_action='Verify live catalogue and PDF download; optional deeper verification nonblocking.';
+            c.release_id=p.id;
+            c.preparation={repository:m.repository,branch:'editorial/preprints-batch-03',commit:m.commit,status:'closed'};
+            catalogue.publications.push(p);
+            console.log(p.id,p.sha256);
+          }
+          write('docs/data/publications.json',catalogue);
+          write('intake/candidates.json',registry);
+          JS
+          node scripts/render-site.mjs
+          node scripts/render-site.mjs --check
+          node scripts/validate.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs intake/candidates.json
+          git commit -m "Release eight Zetral preprints in synchronized static catalogue"
+          git push origin HEAD:refs/heads/editorial/release-batch-03
