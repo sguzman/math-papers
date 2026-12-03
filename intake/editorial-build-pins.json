@@ -1,58 +1,58 @@
 [
   {
-    "id": "zetral-p01",
+    "id": "zetral-p08b",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/01-small-window-spectrum/paper.tex",
-    "blob": "55dc954a18e70ba23d347e1aa414a926f4f64319"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/08b-endpoint-multiplier/paper.tex",
+    "blob": "14e09ae38048ec2127d5fcb05e00370178df2059"
   },
   {
-    "id": "zetral-p02",
+    "id": "zetral-p10",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/02-theta-pencil-obstructions/paper.tex",
-    "blob": "75a7f9156f4380ce044d72f2d2ef2c4facb9e37b"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/10-finite-pick-obstruction/paper.tex",
+    "blob": "5d22ae30a2b68f4f3718eee84f7f3b62471b3bf5"
   },
   {
-    "id": "zetral-p03",
+    "id": "zetral-p11",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/03-fixed-zero-system/paper.tex",
-    "blob": "1ac5c27c1eb2c0eb313409abb0568a5a9bd2d983"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/11-theta-cardinal/paper.tex",
+    "blob": "217113f04c0677789efa9a76872b7bb65d98e674"
   },
   {
-    "id": "zetral-p05",
+    "id": "zetral-p12",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/05-sampling-obstructions/paper.tex",
-    "blob": "9d72dc4dbfaf859de1a227024152eaee550452a7"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/12-phase-resonance/paper.tex",
+    "blob": "3d4b71d8961a175c63fd05af82e555612086437c"
   },
   {
-    "id": "zetral-p06a",
+    "id": "zetral-p13a",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/06-sobolev-parity-trace/paper.tex",
-    "blob": "68f8b1fde74f71e4816373fde6434bc2e3d86bb1"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/13-relative-evaluation/paper.tex",
+    "blob": "bfb2b3d8bb9dd5b152036fa215d54bc3660ff7c5"
   },
   {
-    "id": "zetral-p06b",
+    "id": "zetral-p13b",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/06b-sobolev-endpoint-spectrum/paper.tex",
-    "blob": "f5866a6ff61a126a34106d44b1aaef04e8ab4d0c"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/13b-spectral-monotonicity/paper.tex",
+    "blob": "34430d88bae2bc86ae2d64a8b2dcce32dc41aa15"
   },
   {
-    "id": "zetral-p07",
+    "id": "zetral-p14",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/07-clark-common-limit/paper.tex",
-    "blob": "5cebc06d1e285cca2398e4d03ccd54bda0dce567"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/14-derivative-chain/paper.tex",
+    "blob": "47beb604c33af45a386a87dac1d48b52a5c45af5"
   },
   {
-    "id": "zetral-p08a",
+    "id": "zetral-p15",
     "repository": "sguzman/zetral",
-    "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
-    "path": "papers/obstructions/08-fixed-width-positivity/paper.tex",
-    "blob": "0bedd925be3b2377703e2028a4fc0e0564c1c977"
+    "commit": "724e87b7f3ad0f74e9c0d2c83972c76002628a47",
+    "path": "papers/obstructions/15-global-semiboundedness/paper.tex",
+    "blob": "6f22e6f74a7b14a9286710c324c12a349df71b63"
   }
 ]
