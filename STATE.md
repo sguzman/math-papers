@@ -195,6 +195,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - All 18 corpus rows (108 cells) matched pinned EA10-E002, totals recomputed; EA04–07, EA09 hosted evidence, EA11 hierarchy records and relevant IEX1/DAG source inspected. Audit at intake/assessments/integrax-evidence-crosscheck.md. No new experimental run; no manuscript change needed for checked numbers.
 - Next complete remaining literature/evidence gates, inspect attribution-corrected tower build and preserve matching PDF.
 
+## Revised tower build verified (2026-12-03)
+- Run 47020336292, job 143960118599, artifact 15676524933: all four manuscripts passed. Unchanged source and PDF hashes for P04, IntegraX and Frontier14; revised tower four pages, PDF SHA256 b83a8c99bd48319de373e46c4286d7708923c8fad2ba222b9a3d0c11fa2dfe15. Record intake/editorial-build-results-revision-02.json.
+- Scoped preservation workflow added to archive revised tower in a new subdirectory without overwriting the original four PDFs. Actual execution and remote PDF verification pending. Revised pages require visual review; evidence and author gates remain.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

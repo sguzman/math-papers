@@ -1,0 +1,55 @@
+{
+  "headquarters_commit": "f9321cc8916f02a355d685a45bc9e3ce8e7d464f",
+  "run_id": 47020336292,
+  "job_id": 143960118599,
+  "artifact_id": 15676524933,
+  "conclusion": "success",
+  "checked_on": "2026-12-03",
+  "manuscripts": [
+    {
+      "id": "zetral-p04",
+      "repository": "sguzman/zetral",
+      "commit": "fb87d511e9e3b3ab91bbd14e45016756f4d31d0b",
+      "path": "papers/obstructions/04-shift-heat-inequivalence/paper.tex",
+      "blob": "81d2075617fe6527cf76a1f5c401709a4e854f03",
+      "pages": 5,
+      "source_sha256": "7eb596193b8c548837fe84293b1b79a2e05968c04e9f4000906cc4cc0e772d7c",
+      "pdf_sha256": "31add67b08fc358daddfc1227f0cb8c20359e98e603e455b326016716cedfe79",
+      "result": "pass"
+    },
+    {
+      "id": "integrax-exponential",
+      "repository": "sguzman/integrax",
+      "commit": "6d233fabc20c8aac2b17df53c510978544a3b88f",
+      "path": "research/exponential/paper/integrax-exponential.tex",
+      "blob": "d2d28ef1c8756c1f40dc0d9a5fb39c3166b6e56e",
+      "pages": 6,
+      "source_sha256": "57554ba1387fa3767454f293d1b39123316a2166af450959d9f50d94da986c3a",
+      "pdf_sha256": "06544d26c200f8996d2c9869c30cd741382574e43445eda18df1edf737509b3d",
+      "result": "pass"
+    },
+    {
+      "id": "lemora-frontier14",
+      "repository": "sguzman/lemora",
+      "commit": "06bf581f2bdf782b17e15bf19da7dec5dc14f62e",
+      "path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
+      "blob": "6fef8aaa5ae0caf18d76de8f0605599e638450c0",
+      "pages": 6,
+      "source_sha256": "937920bcef7a0d8b6c03b6d8738069b4928055a4e34ff06fa7f31cf65179d315",
+      "pdf_sha256": "cd156d87fe45c3f7063138b5a7041597c3170a6f7d03f5accb9304d206770ce7",
+      "result": "pass"
+    },
+    {
+      "id": "lemora-tower",
+      "repository": "sguzman/lemora",
+      "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
+      "path": "problems/wolfram-s-combinator/paper/tower-calling-conventions.tex",
+      "blob": "90b0b2702d840d2fd38a515168640b9fe616fb4a",
+      "pages": 4,
+      "source_sha256": "524145f653c5fd86bffdbf10085b488bf9c25f15b8cd1f4d673a3e2b08ab0667",
+      "pdf_sha256": "b83a8c99bd48319de373e46c4286d7708923c8fad2ba222b9a3d0c11fa2dfe15",
+      "result": "pass"
+    }
+  ],
+  "notes": "All four passed two-pass reproduction and automated layout gates. Other three source and PDF hashes unchanged from first successful build. Revised tower PDF needs visual screening and durable preservation. Prior batch retained unchanged."
+}
