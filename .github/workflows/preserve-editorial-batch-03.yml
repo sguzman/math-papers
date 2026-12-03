@@ -1,0 +1,50 @@
+name: Preserve batch 03 editorial PDFs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-editorial-batch-03.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a09014bed7d8028523496cbef42e9f14f2dd2ba8
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial-pdf-reproduction
+          run-id: 47213160607
+          github-token: ${{ github.token }}
+          path: recovered
+      - name: Verify and preserve exact artifact
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil
+          evidence = json.loads("{\"run_id\":47213160607,\"artifact_id\":15776619894,\"artifact_digest\":\"sha256:47ebb156c25ef16c18bc8d03165160d8f876fe29a5a1d2230112216d7a2c0c2d\",\"head_sha\":\"a09014bed7d8028523496cbef42e9f14f2dd2ba8\",\"manuscripts\":[{\"id\":\"zetral-p08b\",\"repository\":\"sguzman/zetral\",\"commit\":\"817187ee61e0e3667308130cf046482020939057\",\"path\":\"papers/obstructions/08b-endpoint-multiplier/paper.tex\",\"blob\":\"aa2bba5673df0b1b76da1acc799fb3d0f3929516\",\"pages\":4},{\"id\":\"zetral-p10\",\"repository\":\"sguzman/zetral\",\"commit\":\"724e87b7f3ad0f74e9c0d2c83972c76002628a47\",\"path\":\"papers/obstructions/10-finite-pick-obstruction/paper.tex\",\"blob\":\"5d22ae30a2b68f4f3718eee84f7f3b62471b3bf5\",\"pages\":3},{\"id\":\"zetral-p11\",\"repository\":\"sguzman/zetral\",\"commit\":\"724e87b7f3ad0f74e9c0d2c83972c76002628a47\",\"path\":\"papers/obstructions/11-theta-cardinal/paper.tex\",\"blob\":\"217113f04c0677789efa9a76872b7bb65d98e674\",\"pages\":6},{\"id\":\"zetral-p12\",\"repository\":\"sguzman/zetral\",\"commit\":\"6dd804022da73168176fb28ee6a92a23d958f446\",\"path\":\"papers/obstructions/12-phase-resonance/paper.tex\",\"blob\":\"e7e43ec1c18ad31afab63053efe97f4279a8203f\",\"pages\":6},{\"id\":\"zetral-p13a\",\"repository\":\"sguzman/zetral\",\"commit\":\"724e87b7f3ad0f74e9c0d2c83972c76002628a47\",\"path\":\"papers/obstructions/13-relative-evaluation/paper.tex\",\"blob\":\"bfb2b3d8bb9dd5b152036fa215d54bc3660ff7c5\",\"pages\":3},{\"id\":\"zetral-p13b\",\"repository\":\"sguzman/zetral\",\"commit\":\"724e87b7f3ad0f74e9c0d2c83972c76002628a47\",\"path\":\"papers/obstructions/13b-spectral-monotonicity/paper.tex\",\"blob\":\"34430d88bae2bc86ae2d64a8b2dcce32dc41aa15\",\"pages\":4},{\"id\":\"zetral-p14\",\"repository\":\"sguzman/zetral\",\"commit\":\"724e87b7f3ad0f74e9c0d2c83972c76002628a47\",\"path\":\"papers/obstructions/14-derivative-chain/paper.tex\",\"blob\":\"47beb604c33af45a386a87dac1d48b52a5c45af5\",\"pages\":6},{\"id\":\"zetral-p15\",\"repository\":\"sguzman/zetral\",\"commit\":\"6dd804022da73168176fb28ee6a92a23d958f446\",\"path\":\"papers/obstructions/15-global-semiboundedness/paper.tex\",\"blob\":\"016aef39f3460825e4cb2e0dca1831743a19343c\",\"pages\":12}]}")
+          dest = pathlib.Path("intake/provisional/batch-03")
+          dest.mkdir(parents=True, exist_ok=True)
+          assert len(evidence["manuscripts"]) == 8
+          for m in evidence["manuscripts"]:
+              source = pathlib.Path("recovered") / m["id"]
+              tex = (source / "manuscript.tex").read_bytes()
+              pdf = (source / "manuscript.pdf").read_bytes()
+              assert hashlib.sha1(b"blob "+str(len(tex)).encode()+b"\x00"+tex).hexdigest() == m["blob"], m["id"]
+              assert pdf.startswith(b"%PDF-")
+              m["pdf_sha256"] = hashlib.sha256(pdf).hexdigest()
+              m["source_sha256"] = hashlib.sha256(tex).hexdigest()
+              shutil.copyfile(source / "manuscript.pdf", dest / (m["id"] + ".pdf"))
+              print(m["id"], m["pdf_sha256"])
+          (dest / "provenance.json").write_text(json.dumps(evidence, indent=2) + "\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add intake/provisional/batch-03
+          git commit -m "Preserve eight batch 03 PDFs and source provenance"
+          git push origin HEAD:refs/heads/editorial/archive-batch-03
