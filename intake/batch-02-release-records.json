@@ -1,0 +1,323 @@
+{
+  "provenance": {
+    "run_id": 47171246351,
+    "artifact_id": 15759087618,
+    "head_sha": "81498ddb6a3686f6623b933bf5c3265afbe77196",
+    "manuscripts": [
+      {
+        "id": "zetral-p01",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/01-small-window-spectrum/paper.tex",
+        "blob": "55dc954a18e70ba23d347e1aa414a926f4f64319",
+        "pdf_sha256": "409ceff513e2269dbe1a21db42a3e934702f69551db7230d1a4bff6e7b07cad7",
+        "source_sha256": "c36b66fd320962621a5d993d1a577d262ba977b402ebbbfa965118332520dcf2",
+        "pages": 8
+      },
+      {
+        "id": "zetral-p02",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/02-theta-pencil-obstructions/paper.tex",
+        "blob": "75a7f9156f4380ce044d72f2d2ef2c4facb9e37b",
+        "pdf_sha256": "8d9fb2d948d6fa72c467fd88131f42ae2ee08c6572c9ed8bc3f6a32da09127c9",
+        "source_sha256": "3ec29ef9d7594b0e601064e91f9e5622e0f44b7176dc9221f4a51196b0c903f5",
+        "pages": 4
+      },
+      {
+        "id": "zetral-p03",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/03-fixed-zero-system/paper.tex",
+        "blob": "1ac5c27c1eb2c0eb313409abb0568a5a9bd2d983",
+        "pdf_sha256": "ae35179896c7c9678bbb7d7d42aed460cbfb9c7bdadedf9f584e75582a5bfae8",
+        "source_sha256": "be03f6cbca3b1c33229858dbc1b6cf98440449d14b9e92bf364521c6ad238a5e",
+        "pages": 12
+      },
+      {
+        "id": "zetral-p05",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/05-sampling-obstructions/paper.tex",
+        "blob": "9d72dc4dbfaf859de1a227024152eaee550452a7",
+        "pdf_sha256": "59b95ff8fafa7badc760babc73dfadb06e28b2cac57bc2d6ad2f599790e6b767",
+        "source_sha256": "9231ecbe77c37ba1f83a0c85bc1700be5a89aeb45a50589ceb5fe90d80b2e163",
+        "pages": 5
+      },
+      {
+        "id": "zetral-p06a",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/06-sobolev-parity-trace/paper.tex",
+        "blob": "68f8b1fde74f71e4816373fde6434bc2e3d86bb1",
+        "pdf_sha256": "bd14c05c83feb3e5d262fd0f738bc5aa5fc0a7c5c1bd109d644ae0143bff553b",
+        "source_sha256": "add89d33637e235332c1e9783fed19b1c2f354ac297c6b4cedaffc81bc464ce4",
+        "pages": 5
+      },
+      {
+        "id": "zetral-p06b",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/06b-sobolev-endpoint-spectrum/paper.tex",
+        "blob": "f5866a6ff61a126a34106d44b1aaef04e8ab4d0c",
+        "pdf_sha256": "460be681c594227f6b7613577e9a7e1eb2e5074a8582a84ff9b3c8597cc5d9e2",
+        "source_sha256": "1482702b3390c9538dee8bf8898c488bb4aa9dd02020ad53bb39bc8b13ad2bd4",
+        "pages": 9
+      },
+      {
+        "id": "zetral-p07",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/07-clark-common-limit/paper.tex",
+        "blob": "5cebc06d1e285cca2398e4d03ccd54bda0dce567",
+        "pdf_sha256": "3ba22cd2893b8f47e6ade268ba8948a48180ba7b5e197eb1cd7c3c7d66611b96",
+        "source_sha256": "637289b03a681924ae756eaa691428442265c5863df96a21e989fad7edffb0a1",
+        "pages": 8
+      },
+      {
+        "id": "zetral-p08a",
+        "repository": "sguzman/zetral",
+        "commit": "d430489671cf3cc5b838f712681a9d4abf60edb2",
+        "path": "papers/obstructions/08-fixed-width-positivity/paper.tex",
+        "blob": "0bedd925be3b2377703e2028a4fc0e0564c1c977",
+        "pdf_sha256": "c6b3500b1487637cc58c9ddcafc46023cf85f7f5735cd31a3d1241cd97d9be5d",
+        "source_sha256": "c20029352496c99cc99317c11c93b5f80255acbc015f8a78a65a8380cd5c3941",
+        "pages": 3
+      }
+    ]
+  },
+  "publications": [
+    {
+      "id": "zetral-p01",
+      "title": "Small-Window Asymptotics for Weil-Form Differentiation Spectra",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Derives fixed-index two-term logarithmic small-window asymptotics for local self-adjoint differentiation extensions, and a first-order expansion uniform over the open phase interval, without assuming RH.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "No growing-index uniformity, ordinary L² spectrum or zeta-zero approximation claim. Imported C04 estimates and full analytic derivation remain subject to review.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/01-small-window-spectrum/paper.tex",
+      "pdf": "papers/zetral/zetral-p01/v1.pdf",
+      "sha256": "409ceff513e2269dbe1a21db42a3e934702f69551db7230d1a4bff6e7b07cad7",
+      "bibtex": "@misc{guzman2026zetralp01,\n  author = {Guzman, Salvador},\n  title = {Small-Window Asymptotics for Weil-Form Differentiation Spectra},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p01/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p02",
+      "title": "Local-Weight and Domain Obstructions for a Theta Differential Pencil",
+      "project": "Zetral",
+      "genre": "negative-result",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Classifies smooth positive local densities satisfying a compact-test symmetry identity and obtains a separate derivative-chain obstruction for positive metrics on specified domains.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "Theta specialization uses stated asymptotic input whose primary-source conventions remain to be checked. Does not exclude all nonlocal metrics or smaller domains.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/02-theta-pencil-obstructions/paper.tex",
+      "pdf": "papers/zetral/zetral-p02/v1.pdf",
+      "sha256": "8d9fb2d948d6fa72c467fd88131f42ae2ee08c6572c9ed8bc3f6a32da09127c9",
+      "bibtex": "@misc{guzman2026zetralp02,\n  author = {Guzman, Salvador},\n  title = {Local-Weight and Domain Obstructions for a Theta Differential Pencil},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p02/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p03",
+      "title": "A Fixed Discrete Zero-System Countermodel to Geometric Spectral Growth Bounds",
+      "project": "Zetral",
+      "genre": "negative-result",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Constructs a single abstract symmetric discrete zero system with bounded deviations, sparse nonreal nodes and prescribed projection properties whose paired sampling forms exhibit faster negative spectral growth than the geometric exponent alone suggests.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "No Euler product, arithmetic explicit formula or actual zeta-zero configuration. Detailed construction and estimates remain unreviewed.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/03-fixed-zero-system/paper.tex",
+      "pdf": "papers/zetral/zetral-p03/v1.pdf",
+      "sha256": "ae35179896c7c9678bbb7d7d42aed460cbfb9c7bdadedf9f584e75582a5bfae8",
+      "bibtex": "@misc{guzman2026zetralp03,\n  author = {Guzman, Salvador},\n  title = {A Fixed Discrete Zero-System Countermodel to Geometric Spectral Growth Bounds},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p03/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p05",
+      "title": "Obstructions to Multiplicity-Sensitive Sampling in the Global Weil Completion",
+      "project": "Zetral",
+      "genre": "negative-result",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Given a specified local evaluation-vector asymptotic, derives unboundedness and nonclosability of derivative evaluation, with separate restrictions on uniformly separated Hermite interpolation.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "Kernel asymptotic is a hypothesis; infinite jet maps, nonuniform sampling and alternative completions are not excluded. Imported interpolation hypotheses remain subject to review.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/05-sampling-obstructions/paper.tex",
+      "pdf": "papers/zetral/zetral-p05/v1.pdf",
+      "sha256": "59b95ff8fafa7badc760babc73dfadb06e28b2cac57bc2d6ad2f599790e6b767",
+      "bibtex": "@misc{guzman2026zetralp05,\n  author = {Guzman, Salvador},\n  title = {Obstructions to Multiplicity-Sensitive Sampling in the Global Weil Completion},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p05/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "supporting",
+        "lean_replay": "not-run",
+        "lean_summary": "Existing elementary norm-bound transfer formalization only; kernel and sampling theorems not covered. No fresh replay."
+      }
+    },
+    {
+      "id": "zetral-p06a",
+      "title": "Sobolev Parity Traces and Exact Recovery of Zeta Zero Data",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Realizes the paired Weil form as a trace-class Dirichlet Sobolev operator, computes a reflection trace and describes exact zero-data recovery and arithmetic Green correlation inversion.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "Exact-data identities, not a practical zero-finding method or RH proof. Historical benchmark is not proof of the trace formula.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/06-sobolev-parity-trace/paper.tex",
+      "pdf": "papers/zetral/zetral-p06a/v1.pdf",
+      "sha256": "bd14c05c83feb3e5d262fd0f738bc5aa5fc0a7c5c1bd109d644ae0143bff553b",
+      "bibtex": "@misc{guzman2026zetralp06a,\n  author = {Guzman, Salvador},\n  title = {Sobolev Parity Traces and Exact Recovery of Zeta Zero Data},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p06a/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p06b",
+      "title": "Sobolev Endpoint Couplings and Indexed Spectral Growth of the Paired Weil Form",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Develops endpoint profiles and trace-norm approximation for the generalized Dirichlet Sobolev spectrum, with fixed-index exponential rates for negative eigenvalues.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "Matching ordinary L² upper rate requires an extra density hypothesis. No off-line zero is asserted; positive-deviation claims are vacuous under RH.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/06b-sobolev-endpoint-spectrum/paper.tex",
+      "pdf": "papers/zetral/zetral-p06b/v1.pdf",
+      "sha256": "460be681c594227f6b7613577e9a7e1eb2e5074a8582a84ff9b3c8597cc5d9e2",
+      "bibtex": "@misc{guzman2026zetralp06b,\n  author = {Guzman, Salvador},\n  title = {Sobolev Endpoint Couplings and Indexed Spectral Growth of the Paired Weil Form},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p06b/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p07",
+      "title": "A Common Clark Endpoint for Shifted and Heat Deformations of the Riemann Xi Function",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Under RH, normalized shifted and heat deformations share a scalar Clark endpoint with strong model-space projection and strong-resolvent limits.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "All operator limits conditional on RH. No finite-parameter intertwiner, uniform high-energy control, identification of original arithmetic Hamiltonians or zero-independent operator.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/07-clark-common-limit/paper.tex",
+      "pdf": "papers/zetral/zetral-p07/v1.pdf",
+      "sha256": "3ba22cd2893b8f47e6ade268ba8948a48180ba7b5e197eb1cd7c3c7d66611b96",
+      "bibtex": "@misc{guzman2026zetralp07,\n  author = {Guzman, Salvador},\n  title = {A Common Clark Endpoint for Shifted and Heat Deformations of the Riemann Xi Function},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p07/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    },
+    {
+      "id": "zetral-p08a",
+      "title": "A Fixed-Width Reflection-Packet Criterion for the Riemann Hypothesis",
+      "project": "Zetral",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Establishes a proposed equivalence of RH with positivity on equal reflected packets of any fixed positive width using an existential generic profile and Landau's singularity principle.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful two-pass build, checksum-gated preservation and preliminary visual screening. Existing source-level editorial screening.",
+      "limitations": "Not a finite test or proof of RH. Primary-source comparison with Danesh remains preliminary; Baire/Landau argument not formally verified.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/d430489671cf3cc5b838f712681a9d4abf60edb2/papers/obstructions/08-fixed-width-positivity/paper.tex",
+      "pdf": "papers/zetral/zetral-p08a/v1.pdf",
+      "sha256": "c6b3500b1487637cc58c9ddcafc46023cf85f7f5735cd31a3d1241cd97d9be5d",
+      "bibtex": "@misc{guzman2026zetralp08a,\n  author = {Guzman, Salvador},\n  title = {A Fixed-Width Reflection-Packet Criterion for the Riemann Hypothesis},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p08a/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial source screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No whole-paper formalization or fresh kernel replay claimed."
+      }
+    }
+  ]
+}
