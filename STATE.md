@@ -237,3 +237,6 @@ Read this controlling plan, AGENTS.md, EDITORIAL.md, COMMISSIONING.md, candidate
 
 ## Architecture handoff
 Hybrid headquarters policy, commissioning workflow and agent instructions established; the controlling 2026-12-03 publication-first plan above supersedes historical next-step instructions. Historical handoff began with Zetral's completed publication branch at 9d394d8963f92dcc3bed8d3863eb2246d3809452 and its ACCEPTANCE.md. Prior comparison found all 24 canonical manuscript paths already present, all with PDF counterparts, plus two legacy source records. Reconcile exact revisions and dispositions rather than counting drafts twice. Then reconcile Lemora branches and assess the pilots. No claim of paper admission, proof review or live browser QA. No further architecture decision is needed for routine iteration.
+
+## Publication display repair (2026-12-03)
+- First release validation 47135618181 and Pages deployment 47135616226 succeeded. Owner reported empty site. External live HTTP inspection unavailable. Added static HTML fallback cards for all four exact catalogue records and cache-busted JS; fetch failure preserves static cards. Root cause not established. Future batches must regenerate static cards from catalogue; verify deployed rendering with owner.
