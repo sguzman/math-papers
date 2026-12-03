@@ -61,5 +61,13 @@
     "git_blob": "6787aa87dba3565eba1f2929d0db9fb84b9a2233",
     "size": 258358,
     "verification": "Remote tree and provenance readback match; successful job logs confirm source and PDF SHA256; prior four PDF paths retained."
+  },
+  "visual_screening": {
+    "date": "2026-12-03",
+    "artifact_id": 15676524933,
+    "method": "Downloaded ZIP, extracted PDFs and CI page PNGs; independently computed all four PDF SHA256 values matching this ledger; generated two-column contact sheets and visually inspected all 21 page images at reduced scale.",
+    "pages": 21,
+    "result": "No obvious clipping, overlap, missing pages or broken glyphs at contact-sheet scale.",
+    "limitations": "Not a full-resolution mathematical glyph or accessibility audit. P04 and IntegraX last pages sparse; disclosure paragraphs split across pages; minor pagination polish optional. Tower code block and bibliography visible; Frontier14 tables within margins. Human QA and scholarly review outstanding."
   }
 }
