@@ -1,0 +1,30 @@
+[
+  {
+    "id": "zetral-p04",
+    "repository": "sguzman/zetral",
+    "commit": "fb87d511e9e3b3ab91bbd14e45016756f4d31d0b",
+    "path": "papers/obstructions/04-shift-heat-inequivalence/paper.tex",
+    "blob": "81d2075617fe6527cf76a1f5c401709a4e854f03"
+  },
+  {
+    "id": "integrax-exponential",
+    "repository": "sguzman/integrax",
+    "commit": "6d233fabc20c8aac2b17df53c510978544a3b88f",
+    "path": "research/exponential/paper/integrax-exponential.tex",
+    "blob": "d2d28ef1c8756c1f40dc0d9a5fb39c3166b6e56e"
+  },
+  {
+    "id": "lemora-frontier14",
+    "repository": "sguzman/lemora",
+    "commit": "06bf581f2bdf782b17e15bf19da7dec5dc14f62e",
+    "path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
+    "blob": "6fef8aaa5ae0caf18d76de8f0605599e638450c0"
+  },
+  {
+    "id": "lemora-tower",
+    "repository": "sguzman/lemora",
+    "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
+    "path": "problems/wolfram-s-combinator/paper/tower-calling-conventions.tex",
+    "blob": "90b0b2702d840d2fd38a515168640b9fe616fb4a"
+  }
+]
