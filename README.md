@@ -10,9 +10,9 @@ Research remains in its original repositories: [Lemora](https://github.com/sguzm
 
 | Project | Focus | Editorial status |
 |---|---|---|
-| [Lemora](https://github.com/sguzman/lemora) | Combinatory logic and discrete mathematics | 21 source manuscripts identified; editorial selection in progress |
-| [Zetral](https://github.com/sguzman/zetral) | Analytic number theory and operator theory | 24 canonical manuscripts identified and initially screened; release preparation in progress |
-| [IntegraX](https://github.com/sguzman/integrax) | Arithmetic descriptions and lossless compression | Technical report and research prospectus identified |
+| [Lemora](https://github.com/sguzman/lemora) | Combinatory logic and discrete mathematics | 2 preprints in first release; remaining source families in preparation |
+| [Zetral](https://github.com/sguzman/zetral) | Analytic number theory and operator theory | 1 preprint in first release; 23 canonical manuscripts remain in preparation |
+| [IntegraX](https://github.com/sguzman/integrax) | Arithmetic descriptions and lossless compression | 1 technical report in first release; research prospectus listed |
 
 These are upstream research collections, not counts of released or peer-reviewed papers. See the [public catalogue](https://sguzman.github.io/math-papers/) for admitted releases.
 

@@ -1,4 +1,130 @@
 {
   "schema_version": 1,
-  "publications": []
+  "publications": [
+    {
+      "id": "zetral-p04",
+      "title": "Shift and Heat Deformations of the Riemann Xi Function: Restricted Inequivalence Results",
+      "project": "Zetral",
+      "genre": "negative-result",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Compares symmetric imaginary translation with de Bruijn–Newman heat deformation. Their multipliers agree to second order but differ at fourth order; a log-convexity argument excludes a positive mixture of real heat times. Further restricted comparisons concern local zero motion and scalar-time and constant projective changes of normalized Weyl quotients.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned source; matching two-pass PDF build and recorded preliminary visual screening. Statement-level checks of coefficients and normalization; partial audit, not independent review.",
+      "limitations": "The multiplier obstruction is unconditional; the real-zero pole argument and Herglotz interpretation use RH. No general operator-intertwiner or universal zero-set inequivalence claim. No comprehensive novelty assessment.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; author approved 2026-12-03. Existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/zetral/blob/fb87d511e9e3b3ab91bbd14e45016756f4d31d0b/papers/obstructions/04-shift-heat-inequivalence/paper.tex",
+      "pdf": "papers/zetral/zetral-p04/v1.pdf",
+      "sha256": "31add67b08fc358daddfc1227f0cb8c20359e98e603e455b326016716cedfe79",
+      "bibtex": "@misc{guzman2026zetralp04,\n  author = {Guzman, Salvador},\n  title = {Shift and Heat Deformations of the Riemann Xi Function: Restricted Inequivalence Results},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/zetral/zetral-p04/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "partial",
+        "deep_summary": "Statement-level checks of coefficients and normalization; partial audit, not independent review.",
+        "lean_coverage": "supporting",
+        "lean_replay": "historical-pass",
+        "lean_summary": "The existing Lean theorem checks the scalar algebraic contradiction in the alternative moment argument only, not the Fourier, measure or stronger Cauchy–Schwarz steps. Historical hosted pass; fresh replay not performed.",
+        "lean_evidence_url": "https://github.com/sguzman/zetral/actions/runs/46801223952",
+        "lean_source_commit": "a36f70b2aa664dcc9e9fef9f12986aed8d583d9a",
+        "lean_checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "integrax-exponential",
+      "title": "Exponential Approximation as a Lossless Integer Codec: A bounded negative result on enwik9",
+      "project": "IntegraX",
+      "genre": "computational-report",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Tests bounded arithmetic expressions and exact residuals as lossless large-integer descriptions. Constructed arithmetic controls compress, but all 18 overlapping enwik9 samples select raw IEX1 mode. A prefix-only single-power screen rejects 2,030 bounded candidates; factor-assisted and hierarchical pilots find no improvement.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned source; matching two-pass PDF build and recorded preliminary visual screening. All 108 numerical table cells matched pinned experimental records; selected implementation and hierarchy evidence cross-checked. Not a complete implementation audit.",
+      "limitations": "Selected overlapping samples, bounded search and experimental codecs; no general incompressibility, whole-corpus codec result, or contest eligibility claim. No fresh replication.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; author approved 2026-12-03. Existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/integrax/blob/6d233fabc20c8aac2b17df53c510978544a3b88f/research/exponential/paper/integrax-exponential.tex",
+      "pdf": "papers/integrax/integrax-exponential/v1.pdf",
+      "sha256": "06544d26c200f8996d2c9869c30cd741382574e43445eda18df1edf737509b3d",
+      "bibtex": "@misc{guzman2026integraxexponential,\n  author = {Guzman, Salvador},\n  title = {Exponential Approximation as a Lossless Integer Codec: A bounded negative result on enwik9},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/integrax/integrax-exponential/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "partial",
+        "deep_summary": "All 108 numerical table cells matched pinned experimental records; selected implementation and hierarchy evidence cross-checked. Not a complete implementation audit.",
+        "lean_coverage": "none",
+        "lean_replay": "not-run",
+        "lean_summary": "No Lean formalization is claimed for this computational report."
+      }
+    },
+    {
+      "id": "lemora-frontier14",
+      "title": "A certificate-based classification of single-origin protection at fourteen leaves in pure S combinatory logic",
+      "project": "Lemora",
+      "genre": "computational-report",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "An exhaustive computational sweep of 742,900 closed fourteen-leaf S-trees identifies 6,690,390 single-origin markings in the nonnormalizing-erasure stratum. Certificate methods classify 6,317,434 as exposed and 372,956 as protected. Historical local verification reports protection theorems for all 183 initially unresolved inputs.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned source; matching two-pass PDF build and recorded preliminary visual screening. Exact accounting and residual input identity checks; partial historical axiom evidence inspected, not a full proof audit.",
+      "limitations": "Finite classification only; whole enumeration not formalized in Lean. Full clean independent replay remains outstanding. The PDF's earlier preparation wording calls replay a publication gate; this archive releases the approved exact draft as an unreviewed preprint, not as a fresh verification claim.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; author approved 2026-12-03. Existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/06bf581f2bdf782b17e15bf19da7dec5dc14f62e/problems/wolfram-s-combinator/paper/frontier14-protection.tex",
+      "pdf": "papers/lemora/lemora-frontier14/v1.pdf",
+      "sha256": "cd156d87fe45c3f7063138b5a7041597c3170a6f7d03f5accb9304d206770ce7",
+      "bibtex": "@misc{guzman2026lemorafrontier14,\n  author = {Guzman, Salvador},\n  title = {A certificate-based classification of single-origin protection at fourteen leaves in pure S combinatory logic},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-frontier14/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "partial",
+        "deep_summary": "Exact accounting and residual input identity checks; partial historical axiom evidence inspected, not a full proof audit.",
+        "lean_coverage": "partial",
+        "lean_replay": "historical-pass",
+        "lean_summary": "Historical local audit reports 183 distinct residual protection theorems; exact input crosswalk checked. Entire Rust enumeration is not formalized and full independent replay remains outstanding.",
+        "lean_evidence_url": "https://github.com/sguzman/lemora/blob/06bf581f2bdf782b17e15bf19da7dec5dc14f62e/problems/wolfram-s-combinator/kernel-batches/local-shards/FRONTIER14_INPUT_CROSSWALK_AUDIT.json",
+        "lean_source_commit": "06bf581f2bdf782b17e15bf19da7dec5dc14f62e",
+        "lean_checked_on": "2026-12-01"
+      }
+    },
+    {
+      "id": "lemora-tower",
+      "title": "Exact tower selectors, passive frames and iterator traces in pure S",
+      "project": "Lemora",
+      "genre": "research-note",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Consolidates three restricted pure-S calling conventions: symbolic tower selection, an adapter and passive normal register frame, and iterator paths exposing equal-arity branch signals. An active-frontier push leaves a trailing continuation whose inertness is not proved.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned source; matching two-pass PDF build and recorded preliminary visual screening. Source formula comparison and 45 finite reduction path checks; not full proof review.",
+      "limitations": "No machine simulation, instruction composition, garbage-isolation theorem or universality claim. Zachos attribution is indirect via Waldmann. Fresh replay and comprehensive overlap review remain outstanding.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; author approved 2026-12-03. Existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/06d9ab37277922480954a3823aa9abb2a9e37997/problems/wolfram-s-combinator/paper/tower-calling-conventions.tex",
+      "pdf": "papers/lemora/lemora-tower/v1.pdf",
+      "sha256": "b83a8c99bd48319de373e46c4286d7708923c8fad2ba222b9a3d0c11fa2dfe15",
+      "bibtex": "@misc{guzman2026lemoratower,\n  author = {Guzman, Salvador},\n  title = {Exact tower selectors, passive frames and iterator traces in pure S},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-tower/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "partial",
+        "deep_summary": "Source formula comparison and 45 finite reduction path checks; not full proof review.",
+        "lean_coverage": "partial",
+        "lean_replay": "historical-pass",
+        "lean_summary": "Existing A01Selector.lean declarations cover principal selector, adapter, frame and iterator paths; explicit step counts are not separately formalized. Historical local evidence, no fresh replay.",
+        "lean_evidence_url": "https://github.com/sguzman/lemora/blob/06d9ab37277922480954a3823aa9abb2a9e37997/problems/wolfram-s-combinator/paper/TOWER-RELEASE-PREPARATION.md",
+        "lean_source_commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
+        "lean_checked_on": "2026-12-01"
+      }
+    }
+  ]
 }

@@ -37,3 +37,6 @@ The Frontier14 wording about a replay publication gate is dated preparation-draf
 
 ## Decision
 Approve all four exact PDFs for public unreviewed preprint release under CC BY 4.0 for owner-controlled manuscript material; confirm byline and contributor/third-party rights, or identify any exceptions. Upon approval, copy verified Git blobs into versioned docs paths and populate catalogue including verification statuses. No waiting for optional Lean replays.
+
+## Recorded approval — 2026-12-03
+Author explicitly approved all four exact manuscripts for public release under CC BY 4.0, confirmed authorship, contributor credit and redistribution authority, and accepted disclosed limitations. Publication authorized. No change to approved PDF bytes.

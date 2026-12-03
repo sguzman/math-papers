@@ -45,8 +45,8 @@
       "id": "integrax-exponential-approximation",
       "project": "IntegraX",
       "source_path": "research/exponential/paper/integrax-exponential.tex",
-      "disposition": "candidate",
-      "reason": "Screened as bounded negative-result computational report; EA10 totals independently recomputed from pinned records and successful workflow status confirmed. PDF, author/rights and implementation/record review outstanding.",
+      "disposition": "published",
+      "reason": "Approved exact v1 preprint included in publication commit; review status unreviewed.",
       "priority": "normal",
       "snapshots": [
         {
@@ -60,14 +60,15 @@
       ],
       "preferred_snapshot": "19872eab7d03da34e42af6bca820958b9f87f95f",
       "assessment": "intake/assessments/integrax-exponential-approximation.md",
-      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
+      "next_action": "Optional verification follow-up only; publication deployment verification pending.",
       "commission": "commissions/integrax-exponential-release.md",
       "preparation": {
         "repository": "sguzman/integrax",
         "branch": "editorial/exponential-release",
         "commit": "6d233fabc20c8aac2b17df53c510978544a3b88f",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "integrax-exponential"
     },
     {
       "id": "lemora-problems-erdos-1052-paper-exceptional-basin-reduction",
@@ -530,8 +531,8 @@
       "id": "lemora-problems-wolfram-s-combinator-paper-a01-tower-selector",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/a01-tower-selector.tex",
-      "disposition": "candidate",
-      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
+      "disposition": "superseded",
+      "reason": "Original note consolidated into approved released tower manuscript.",
       "priority": "normal",
       "snapshots": [
         {
@@ -553,22 +554,23 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a01-tower-selector.md",
-      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
+      "next_action": "Optional verification follow-up only; publication deployment verification pending.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
         "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "lemora-tower"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a02-framed-selector",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/a02-framed-selector.tex",
-      "disposition": "candidate",
-      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
+      "disposition": "superseded",
+      "reason": "Original note consolidated into approved released tower manuscript.",
       "priority": "normal",
       "snapshots": [
         {
@@ -590,22 +592,23 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-a02-framed-selector.md",
-      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
+      "next_action": "Optional verification follow-up only; publication deployment verification pending.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
         "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "lemora-tower"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-b02-tower-iterator",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/b02-tower-iterator.tex",
-      "disposition": "candidate",
-      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
+      "disposition": "superseded",
+      "reason": "Original note consolidated into approved released tower manuscript.",
       "priority": "normal",
       "snapshots": [
         {
@@ -627,22 +630,23 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-s-b02-tower-iterator.md",
-      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
+      "next_action": "Optional verification follow-up only; publication deployment verification pending.",
       "family": "lemora-pure-s-tower-calling-conventions",
       "commission": "commissions/lemora-tower-calling-conventions.md",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/tower-release",
         "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "lemora-tower"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-frontier14-protection",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/frontier14-protection.tex",
-      "disposition": "candidate",
-      "reason": "Historical replay limitation disclosed; eligible for author consideration as unreviewed preparation-draft preprint under revised publication policy, not yet admitted.",
+      "disposition": "published",
+      "reason": "Approved exact v1 preprint included in publication commit; review status unreviewed.",
       "priority": "first",
       "snapshots": [
         {
@@ -664,13 +668,14 @@
       ],
       "preferred_snapshot": "423f72506616a8fc3cff4de99e2c99d69003ce14",
       "assessment": "intake/assessments/lemora-frontier14.md",
-      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
+      "next_action": "Optional verification follow-up only; publication deployment verification pending.",
       "preparation": {
         "repository": "sguzman/lemora",
         "branch": "editorial/frontier14-release",
         "commit": "06bf581f2bdf782b17e15bf19da7dec5dc14f62e",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "lemora-frontier14"
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-regular-separators",
@@ -813,8 +818,8 @@
       "id": "zetral-papers-obstructions-04-shift-heat-inequivalence-paper",
       "project": "Zetral",
       "source_path": "papers/obstructions/04-shift-heat-inequivalence/paper.tex",
-      "disposition": "candidate",
-      "reason": "Source-level pilot screening complete; algebraic coefficients and restricted scope consistent; final upstream source, proof and PDF blob provenance matched. Personal authorship, rights confirmation, archival PDF checksum/inspection, and final editorial review outstanding.",
+      "disposition": "published",
+      "reason": "Approved exact v1 preprint included in publication commit; review status unreviewed.",
       "priority": "normal",
       "snapshots": [
         {
@@ -842,15 +847,16 @@
         "publication_workflow": "https://github.com/sguzman/zetral/actions/runs/46801223952"
       },
       "assessment": "intake/assessments/zetral-p04.md",
-      "next_action": "First-batch author approval packet prepared; confirm exact draft, authorship and rights before publication. Optional verification nonblocking.",
+      "next_action": "Optional verification follow-up only; publication deployment verification pending.",
       "preferred_snapshot": "9d394d8963f92dcc3bed8d3863eb2246d3809452",
       "commission": "commissions/zetral-p04-release.md",
       "preparation": {
         "repository": "sguzman/zetral",
         "branch": "editorial/p04-release",
         "commit": "fb87d511e9e3b3ab91bbd14e45016756f4d31d0b",
-        "status": "in-progress"
-      }
+        "status": "closed"
+      },
+      "release_id": "zetral-p04"
     },
     {
       "id": "zetral-papers-obstructions-05-sampling-obstructions-paper",
@@ -1609,6 +1615,27 @@
         }
       ],
       "replacement_id": "zetral-papers-obstructions-11-theta-cardinal-paper"
+    },
+    {
+      "id": "lemora-tower",
+      "project": "Lemora",
+      "source_path": "problems/wolfram-s-combinator/paper/tower-calling-conventions.tex",
+      "disposition": "published",
+      "reason": "Consolidated manuscript replaces three original notes; approved exact v1 preprint.",
+      "priority": "normal",
+      "snapshots": [
+        {
+          "repository": "sguzman/lemora",
+          "branch": "editorial/tower-release",
+          "commit": "06d9ab37277922480954a3823aa9abb2a9e37997",
+          "source_blob": "90b0b2702d840d2fd38a515168640b9fe616fb4a",
+          "pdf_path": null,
+          "pdf_blob": null
+        }
+      ],
+      "preferred_snapshot": "06d9ab37277922480954a3823aa9abb2a9e37997",
+      "release_id": "lemora-tower",
+      "next_action": "Optional Lean replay; deployment verification pending."
     }
   ]
 }
