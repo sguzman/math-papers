@@ -26,3 +26,7 @@ No compression search expansion, codec development, contest entry, new universal
 ## Execution checkpoint — 2026-12-02
 
 [Editorial source commit](https://github.com/sguzman/integrax/commit/6d233fabc20c8aac2b17df53c510978544a3b88f) verified. Personal byline, disclosure and CC BY manuscript intent prepared. Selected EA02/EA08/EA09 implementation sections and EA02, EA03, EA08, EA11 and hosted record fields reviewed. Full evidence audit, literature review and PDF build remain outstanding. No fresh experiment or software relicensing. Main and original research branch preserved.
+
+## Experimental evidence cross-check
+
+[Audit](../intake/assessments/integrax-evidence-crosscheck.md): 18 corpus rows / 108 numerical cells match pinned record, totals independently recomputed; synthetic and hierarchy records and relevant codec source inspected. No new experiment or full implementation/security audit. Literature and final gates remain.

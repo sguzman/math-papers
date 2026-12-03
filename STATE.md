@@ -191,6 +191,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - Upstream editorial/tower-release 06d9ab37277922480954a3823aa9abb2a9e37997, exact source readback verified. Explicit Waldmann/Zachos attribution and notation correspondence added; original dissertation not directly inspected. No novelty claim, no change to mathematical results.
 - Updated build pin and three linked candidate records. Prior four-paper successful build and archival branch remain historical evidence; the tower PDF is now stale relative to revised source. New build not yet verified. Next inspect hosted build and continue manuscript-specific evidence audits, avoiding repetitive build-only checks.
 
+## IntegraX evidence cross-check (2026-12-03)
+- All 18 corpus rows (108 cells) matched pinned EA10-E002, totals recomputed; EA04–07, EA09 hosted evidence, EA11 hierarchy records and relevant IEX1/DAG source inspected. Audit at intake/assessments/integrax-evidence-crosscheck.md. No new experimental run; no manuscript change needed for checked numbers.
+- Next complete remaining literature/evidence gates, inspect attribution-corrected tower build and preserve matching PDF.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.
