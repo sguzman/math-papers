@@ -176,6 +176,10 @@ Bootstrap a professional, public mathematical-paper archive on GitHub Pages; sys
 - All four exact pinned sources compiled twice and passed automated reference/layout gates; page rasterization completed. Run 46994474630, job 143870005566, artifact 15665048879 (14-day retention). P04 5 pages; IntegraX 6; Frontier14 6; tower 4; total 21. Archive validation 46994475071 and Pages 46994473182 passed at 3391fa9473103c426105aafad25d6d49f950d05e.
 - Durable hash and provenance ledger: intake/editorial-build-results.json. PDF bytes still in expiring CI artifact, not admitted or published. Next preserve exact bytes outside deployed docs and visually inspect pages, complete existing evidence gates and batch author approval. Do not confuse automated layout with visual inspection or compilation with proof verification.
 
+## Provisional PDF preservation route (2026-12-02)
+- Created dedicated editorial/archive-batch-01 branch from 67d3419. Scoped workflow downloads exact successful run 46994474630, verifies each PDF and source SHA256 against recorded evidence and commits only provisional PDFs and provenance on that branch (public repository, not deployed). No main-branch PDF release, no admission or author approval implied.
+- Next verify actual workflow and remote branch contents/checksums; no persistence claim until verified. Visual contact-sheet screening was reported in chat; detailed page inspection evidence and remaining scholarly gates still require durable recording.
+
 ## Next unfinished work (in order)
 1. Branch-level inventory reconciliation: complete for Zetral and Lemora. Individual content-level revision/family reconciliation remains part of assessment.
 2. Lemora frontier14 pilot screening complete; deferred with proposed upstream commission. Remaining publication gates are not complete; do not admit.

@@ -1,0 +1,51 @@
+name: Preserve verified editorial PDFs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-editorial-batch.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: editorial/archive-batch-01
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial-pdf-reproduction
+          run-id: 46994474630
+          github-token: ${{ github.token }}
+          path: recovered
+      - name: Verify exact bytes and preserve provisional PDFs
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil
+          evidence = json.loads(pathlib.Path("intake/editorial-build-results.json").read_text())
+          assert evidence["run_id"] == 46994474630
+          assert evidence["artifact_id"] == 15665048879
+          assert len(evidence["manuscripts"]) == 4
+          dest = pathlib.Path("intake/provisional/batch-01")
+          dest.mkdir(parents=True, exist_ok=True)
+          for m in evidence["manuscripts"]:
+              source = pathlib.Path("recovered") / m["id"]
+              for filename, key in [("manuscript.pdf", "pdf_sha256"), ("manuscript.tex", "source_sha256")]:
+                  data = (source / filename).read_bytes()
+                  assert hashlib.sha256(data).hexdigest() == m[key], (m["id"], filename)
+              pdf = source / "manuscript.pdf"
+              assert pdf.read_bytes().startswith(b"%PDF-")
+              shutil.copyfile(pdf, dest / (m["id"] + ".pdf"))
+              print(m["id"], m["pdf_sha256"])
+          shutil.copyfile("intake/editorial-build-results.json", dest / "provenance.json")
+          (dest / "README.md").write_text("# Provisional editorial build artifacts\\n\\nNot admitted or approved for publication. Public repository branch; excluded from the deployed website. Exact successful CI output, not peer review.\\n".replace("\\n", "\n"))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add intake/provisional/batch-01
+          git diff --cached --quiet || git commit -m "Preserve four checksum-verified provisional PDFs"
+          git push origin HEAD:refs/heads/editorial/archive-batch-01
