@@ -406,8 +406,8 @@
       "id": "lemora-problems-erdos-552-paper-degree-and-construction-barriers",
       "project": "Lemora",
       "source_path": "problems/erdos-552/paper/degree-and-construction-barriers.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, individual proof/literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -429,14 +429,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-552.md",
-      "next_action": "Review specific proof dependencies, reconcile formal and computational evidence, prepare upstream PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "release_id": "lemora-erdos-552",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-06",
+        "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-64-paper-interval-score",
       "project": "Lemora",
       "source_path": "problems/erdos-64/paper/interval-score.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, individual proof/literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -458,14 +465,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-64.md",
-      "next_action": "Review specific proof dependencies, reconcile formal and computational evidence, prepare upstream PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "release_id": "lemora-erdos-64",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-06",
+        "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-708-paper-integer-two-prime-dominance",
       "project": "Lemora",
       "source_path": "problems/erdos-708/paper/integer-two-prime-dominance.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -487,14 +501,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-708.md",
-      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "release_id": "lemora-erdos-708",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-06",
+        "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-86-paper-hypercube-defects-and-lifts",
       "project": "Lemora",
       "source_path": "problems/erdos-86/paper/hypercube-defects-and-lifts.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -516,14 +537,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-86.md",
-      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "release_id": "lemora-erdos-86",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-06",
+        "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-oeis-308734-paper-sparse-shifts",
       "project": "Lemora",
       "source_path": "problems/oeis-308734/paper/sparse-shifts.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -545,14 +573,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-oeis-308734.md",
-      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "release_id": "lemora-oeis-308734",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-06",
+        "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-shallit-4-paper-replacement-and-rank",
       "project": "Lemora",
       "source_path": "problems/shallit-4/paper/replacement-and-rank.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, item-specific mathematical and literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -574,7 +609,14 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-shallit-4.md",
-      "next_action": "Review specific dependencies and supporting evidence, prepare reproducible PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "release_id": "lemora-shallit-4",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-06",
+        "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-wolfram-s-combinator-paper-a01-tower-selector",
@@ -730,8 +772,8 @@
       "id": "lemora-problems-wolfram-s-combinator-paper-regular-separators",
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/regular-separators.tex",
-      "disposition": "candidate",
-      "reason": "Initial statement and scope screening complete; provisional distinct candidate, family consolidation and exact verification evidence outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -753,7 +795,14 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-s-regular-separators.md",
-      "next_action": "Review main and later frontier branch revisions; later version adds fourteen-leaf material overlapping separate deferred frontier14 manuscript. Prefer main baseline provisionally; reconcile scope before admission."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "release_id": "lemora-regular-separators",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-06",
+        "commit": "fdb878d08ece73b76301bdbb11bdcbc6d6c2fc6f",
+        "status": "closed"
+      }
     },
     {
       "id": "zetral-papers-obstructions-01-small-window-spectrum-paper",
