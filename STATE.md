@@ -274,3 +274,7 @@ Hybrid headquarters policy, commissioning workflow and agent instructions establ
 
 ## Batch 03 integrated (2026-12-03)
 - Preservation 47217067900 passed; remote provenance verified on editorial/archive-batch-03. Eight release records with matching checksums committed at e7fb0a9aa2c2969617909417c1f5c0caf2696739. Stage run 47227864239 passed; release commit 0e1a5689e3140b3cdcdc6bd335bcc30935c9c83b fast-forwarded to main. Main readback confirms twenty catalogue entries and static HTML. Manual visual inspection not performed; automated layout gate passed. Twelve previously verified live, eight pending deployment verification. Next verify live HTML/PDF checksums, then prepare final seven canonical Zetral manuscripts. No fresh mathematical proof audit.
+
+## Batch 03 live acceptance and batch 04 scope (2026-12-04 UTC)
+- Live acceptance run 47232700037, job 144703647227, passed; logs confirm exact HTML bytes on all three public routes and SHA256 matches for all twenty PDFs. Archive validation 47232700103 passed. Batch 03 accepted. Manual visual inspection not performed; automated layout gate passed. No fresh mathematical verification.
+- Next batch: seven remaining canonical Zetral manuscripts P17, P18A/B/C, P19, P20, P21 from 9d394d8963f92dcc3bed8d3863eb2246d3809452. Same bounded editorial policy, dedicated editorial/preprints-batch-04 branch, existing assessments and exact source pins. Target 27 live papers; 14 other active candidates thereafter, subject to consolidation. Do not reopen accepted releases absent concrete defects.
