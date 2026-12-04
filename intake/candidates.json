@@ -96,8 +96,8 @@
       "id": "lemora-problems-erdos-1052-paper-unitary-perfect-reductions",
       "project": "Lemora",
       "source_path": "problems/erdos-1052/paper/unitary-perfect-reductions.tex",
-      "disposition": "candidate",
-      "reason": "Weighted cuts, exponent congruences, parity-budget envelope, squarefree forest reconstruction and exceptional basin compression. Prefer as provisional canonical family because it includes the older note's core and additional congruence/parity filters.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -119,14 +119,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-1052-reductions.md",
-      "next_action": "Complete individual proof and prior-art review, author/rights and PDF preparation."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
+      "release_id": "lemora-erdos-1052",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-05",
+        "commit": "350e4c91277aba787ae71e0697a683fa9bf87bdd",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-1191-paper-stability-and-localization",
       "project": "Lemora",
       "source_path": "problems/erdos-1191/paper/stability-and-localization.tex",
-      "disposition": "candidate",
-      "reason": "Reconstruction of known upper constant 2/√log 2, conditional residue stability and joint difference localization at exact hypothetical attainment, clique consistency and failure of an independent marginal model.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -148,14 +155,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-1191.md",
-      "next_action": "Complete individual proof and prior-art review, author/rights and PDF preparation."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
+      "release_id": "lemora-erdos-1191",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-05",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-128-paper-fixed-direction-certificate",
       "project": "Lemora",
       "source_path": "problems/erdos-128/paper/fixed-direction-certificate.tex",
-      "disposition": "candidate",
-      "reason": "Reweights Anuta's attributed 24 fixed directions: reported bound 0.026099 versus 0.0261, improvement 10⁻⁶, conditional on exact finite certificate and classification; dual barrier at 5219/200000=0.026095 for the same nonnegative cone.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -177,7 +191,14 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-128-certificate.md",
-      "next_action": "Complete individual proof and prior-art review, author/rights and PDF preparation."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
+      "release_id": "lemora-erdos-128",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-05",
+        "commit": "350e4c91277aba787ae71e0697a683fa9bf87bdd",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-128-paper-one-exception",
@@ -241,8 +262,8 @@
       "id": "lemora-problems-erdos-159-paper-ramsey-exchange-quadratic",
       "project": "Lemora",
       "source_path": "problems/erdos-159/paper/ramsey-exchange-quadratic.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, individual proof/literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -264,14 +285,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-159.md",
-      "next_action": "Review specific proof dependencies, reconcile formal and computational evidence, prepare upstream PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
+      "release_id": "lemora-erdos-159",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-05",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-241-paper-signed-packing-and-lifts",
       "project": "Lemora",
       "source_path": "problems/erdos-241/paper/signed-packing-and-lifts.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, individual proof/literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -293,14 +321,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-241.md",
-      "next_action": "Review specific proof dependencies, reconcile formal and computational evidence, prepare upstream PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
+      "release_id": "lemora-erdos-241",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-05",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-30-paper-trimming-and-smoothing",
       "project": "Lemora",
       "source_path": "problems/erdos-30/paper/trimming-and-smoothing.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, individual proof/literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -322,14 +357,21 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-30.md",
-      "next_action": "Review specific proof dependencies, reconcile formal and computational evidence, prepare upstream PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
+      "release_id": "lemora-erdos-30",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-05",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-470-paper-odd-core-extensions",
       "project": "Lemora",
       "source_path": "problems/erdos-470/paper/odd-core-extensions.tex",
-      "disposition": "candidate",
-      "reason": "Initial scope and statement screening complete; distinct candidate retained, individual proof/literature review and release gates outstanding.",
+      "disposition": "published",
+      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
       "priority": "normal",
       "snapshots": [
         {
@@ -351,7 +393,14 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-470.md",
-      "next_action": "Review specific proof dependencies, reconcile formal and computational evidence, prepare upstream PDF and batch author/rights decisions."
+      "next_action": "Verify live catalogue and PDF download; optional deeper verification nonblocking.",
+      "release_id": "lemora-erdos-470",
+      "preparation": {
+        "repository": "sguzman/lemora",
+        "branch": "editorial/preprints-batch-05",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "status": "closed"
+      }
     },
     {
       "id": "lemora-problems-erdos-552-paper-degree-and-construction-barriers",
