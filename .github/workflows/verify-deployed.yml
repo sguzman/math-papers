@@ -23,3 +23,5 @@ jobs:
           node-version: '22'
       - run: node scripts/render-site.mjs --check
       - run: node scripts/check-live.mjs
+
+# Explicit deployment acceptance: batch 03, twenty manuscripts.
