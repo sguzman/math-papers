@@ -1,51 +1,51 @@
 [
   {
-    "id": "lemora-erdos-1052",
+    "id": "lemora-erdos-552",
     "repository": "sguzman/lemora",
-    "commit": "350e4c91277aba787ae71e0697a683fa9bf87bdd",
-    "path": "problems/erdos-1052/paper/unitary-perfect-reductions.tex",
-    "blob": "4dafe1b9d6efe4e4d9f032b32d797e36875c270f"
+    "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+    "path": "problems/erdos-552/paper/degree-and-construction-barriers.tex",
+    "blob": "b4a057c6fbc1ef3cbb888b07d71497fac64d840b"
   },
   {
-    "id": "lemora-erdos-1191",
+    "id": "lemora-erdos-64",
     "repository": "sguzman/lemora",
-    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
-    "path": "problems/erdos-1191/paper/stability-and-localization.tex",
-    "blob": "bff726942e11a2a64107e6b18af8555a0e74300a"
+    "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+    "path": "problems/erdos-64/paper/interval-score.tex",
+    "blob": "8bb5ec0a02e9d03c6b2edadc218eb80c59b05ba3"
   },
   {
-    "id": "lemora-erdos-128",
+    "id": "lemora-erdos-708",
     "repository": "sguzman/lemora",
-    "commit": "350e4c91277aba787ae71e0697a683fa9bf87bdd",
-    "path": "problems/erdos-128/paper/fixed-direction-certificate.tex",
-    "blob": "c7f218acb77c1c7781cb30bcf8ea5da465eb0a58"
+    "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+    "path": "problems/erdos-708/paper/integer-two-prime-dominance.tex",
+    "blob": "8cc6e3e568037cb7a22ffbd3fae561654cd8e487"
   },
   {
-    "id": "lemora-erdos-159",
+    "id": "lemora-erdos-86",
     "repository": "sguzman/lemora",
-    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
-    "path": "problems/erdos-159/paper/ramsey-exchange-quadratic.tex",
-    "blob": "57f14efa4b29a472be598f9bfc4ac70236bc25dd"
+    "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+    "path": "problems/erdos-86/paper/hypercube-defects-and-lifts.tex",
+    "blob": "47635bfcc6b78880f43cb9d0ba03252f647ac70b"
   },
   {
-    "id": "lemora-erdos-241",
+    "id": "lemora-oeis-308734",
     "repository": "sguzman/lemora",
-    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
-    "path": "problems/erdos-241/paper/signed-packing-and-lifts.tex",
-    "blob": "0fbf900ae051f416e8c94fba7df8a292d3c61312"
+    "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+    "path": "problems/oeis-308734/paper/sparse-shifts.tex",
+    "blob": "fa24fa2105ef9d603e2b0197e736f0236544aa50"
   },
   {
-    "id": "lemora-erdos-30",
+    "id": "lemora-shallit-4",
     "repository": "sguzman/lemora",
-    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
-    "path": "problems/erdos-30/paper/trimming-and-smoothing.tex",
-    "blob": "269ce80472ffbfb1584e72ed34c927776a859a28"
+    "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+    "path": "problems/shallit-4/paper/replacement-and-rank.tex",
+    "blob": "bde8c44e04d5251584a8459818d69a05430acc38"
   },
   {
-    "id": "lemora-erdos-470",
+    "id": "lemora-regular-separators",
     "repository": "sguzman/lemora",
-    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
-    "path": "problems/erdos-470/paper/odd-core-extensions.tex",
-    "blob": "04e4f52659ed295b7f68d72551635081629aab18"
+    "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+    "path": "problems/wolfram-s-combinator/paper/regular-separators.tex",
+    "blob": "a0dee875cdcdc0423e7e000bdb5a1873c6fbafb8"
   }
 ]
