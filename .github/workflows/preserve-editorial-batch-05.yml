@@ -1,0 +1,50 @@
+name: Preserve batch 05 editorial PDFs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-editorial-batch-05.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cf69d0f0d95b99bd5dd26d2fa068feb010b2ad52
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial-pdf-reproduction
+          run-id: 47254727673
+          github-token: ${{ github.token }}
+          path: recovered
+      - name: Verify and preserve exact artifact
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil
+          evidence = json.loads("{\"run_id\":47254727673,\"artifact_id\":15802663845,\"head_sha\":\"cf69d0f0d95b99bd5dd26d2fa068feb010b2ad52\",\"manuscripts\":[{\"id\":\"lemora-erdos-1052\",\"repository\":\"sguzman/lemora\",\"commit\":\"350e4c91277aba787ae71e0697a683fa9bf87bdd\",\"path\":\"problems/erdos-1052/paper/unitary-perfect-reductions.tex\",\"blob\":\"4dafe1b9d6efe4e4d9f032b32d797e36875c270f\",\"source_sha256\":\"6f71522657ea4492a44daa345e753d5694ea98df460282ebcea5526b8c7aa189\",\"pdf_sha256\":\"49c63e8db28e77bdf5fb0b542a86926296b409c724e2893eb719daf70ac4c1b4\",\"pages\":4},{\"id\":\"lemora-erdos-1191\",\"repository\":\"sguzman/lemora\",\"commit\":\"f9a685ea2e178243af62580afc472176ecd01970\",\"path\":\"problems/erdos-1191/paper/stability-and-localization.tex\",\"blob\":\"bff726942e11a2a64107e6b18af8555a0e74300a\",\"source_sha256\":\"77b8b3f3618df7c0ffd605e42b625598df87a0efe0d5f55f0c8c465bd2b4afe7\",\"pdf_sha256\":\"f5d8441f6a72db3be4e5d36f142064d12f72607c208e1a974331ca978571e541\",\"pages\":3},{\"id\":\"lemora-erdos-128\",\"repository\":\"sguzman/lemora\",\"commit\":\"350e4c91277aba787ae71e0697a683fa9bf87bdd\",\"path\":\"problems/erdos-128/paper/fixed-direction-certificate.tex\",\"blob\":\"c7f218acb77c1c7781cb30bcf8ea5da465eb0a58\",\"source_sha256\":\"483135b4edf42b6ee9333406dd82d2bde1a804afa0290bb6cdfe2e3386f3f5ce\",\"pdf_sha256\":\"d65fcf50621b03d35974f634857de0fe55f354dbfd47f1911b39632b7d29732b\",\"pages\":3},{\"id\":\"lemora-erdos-159\",\"repository\":\"sguzman/lemora\",\"commit\":\"f9a685ea2e178243af62580afc472176ecd01970\",\"path\":\"problems/erdos-159/paper/ramsey-exchange-quadratic.tex\",\"blob\":\"57f14efa4b29a472be598f9bfc4ac70236bc25dd\",\"source_sha256\":\"6d6b2c0a234e3f7d861162f1495866ff7ca9d3542f0713c88e105a2f7034e1e5\",\"pdf_sha256\":\"b8642e6aa4abfd52d578ee754eb78abe807fb8807c382928c1fc22d635df9000\",\"pages\":5},{\"id\":\"lemora-erdos-241\",\"repository\":\"sguzman/lemora\",\"commit\":\"f9a685ea2e178243af62580afc472176ecd01970\",\"path\":\"problems/erdos-241/paper/signed-packing-and-lifts.tex\",\"blob\":\"0fbf900ae051f416e8c94fba7df8a292d3c61312\",\"source_sha256\":\"c01f4e60f8456ceca98024886a8d2ba42f8941b7bfd1df8d400bf8b35d3d9d34\",\"pdf_sha256\":\"839c5554230311d8fc351d76e2104c57ffefd33a0f230c88cb051c85c22c0749\",\"pages\":3},{\"id\":\"lemora-erdos-30\",\"repository\":\"sguzman/lemora\",\"commit\":\"f9a685ea2e178243af62580afc472176ecd01970\",\"path\":\"problems/erdos-30/paper/trimming-and-smoothing.tex\",\"blob\":\"269ce80472ffbfb1584e72ed34c927776a859a28\",\"source_sha256\":\"14ec491a17185c377f17617c4565bb0e7e4e8ec6866ed218dc597672fb407544\",\"pdf_sha256\":\"fe343398baf52f2bf6290f217b651a207e732d1d16994f35055d28f6bbb7f824\",\"pages\":3},{\"id\":\"lemora-erdos-470\",\"repository\":\"sguzman/lemora\",\"commit\":\"f9a685ea2e178243af62580afc472176ecd01970\",\"path\":\"problems/erdos-470/paper/odd-core-extensions.tex\",\"blob\":\"04e4f52659ed295b7f68d72551635081629aab18\",\"source_sha256\":\"debe03e689c482da7ad378c1f2b8714f1969fc1d92a5d370f8cb3006f6b7ecd7\",\"pdf_sha256\":\"b0c27145ed7e57eb5e2f9b0ac63fd1dada07b6e3993aa8576a428fac6abbcb7d\",\"pages\":3}]}")
+          dest = pathlib.Path("intake/provisional/batch-05")
+          dest.mkdir(parents=True, exist_ok=True)
+          assert len(evidence["manuscripts"]) == 7
+          for m in evidence["manuscripts"]:
+              source = pathlib.Path("recovered") / m["id"]
+              tex = (source / "manuscript.tex").read_bytes()
+              pdf = (source / "manuscript.pdf").read_bytes()
+              assert hashlib.sha1(b"blob "+str(len(tex)).encode()+b"\x00"+tex).hexdigest() == m["blob"], m["id"]
+              assert hashlib.sha256(tex).hexdigest() == m["source_sha256"], m["id"]
+              assert hashlib.sha256(pdf).hexdigest() == m["pdf_sha256"], m["id"]
+              assert pdf.startswith(b"%PDF-")
+              shutil.copyfile(source / "manuscript.pdf", dest / (m["id"] + ".pdf"))
+              print(m["id"], m["pdf_sha256"])
+          (dest / "provenance.json").write_text(json.dumps(evidence, indent=2) + "\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add intake/provisional/batch-05
+          git commit -m "Preserve seven checksum-verified batch 05 PDFs"
+          git push origin HEAD:refs/heads/editorial/archive-batch-05
