@@ -25,3 +25,5 @@ jobs:
       - run: node scripts/check-live.mjs
 
 # Explicit deployment acceptance: batch 03, twenty manuscripts.
+
+# Explicit deployment acceptance: batch 04, twenty-seven manuscripts.
