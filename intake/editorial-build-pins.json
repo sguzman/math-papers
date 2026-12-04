@@ -30,16 +30,16 @@
   {
     "id": "zetral-p19",
     "repository": "sguzman/zetral",
-    "commit": "51e815626fa9b3960d3a9496a35aa189a23db55a",
+    "commit": "a9aa04d1f30bfa8c6be591627a94189a0d52c9e5",
     "path": "papers/obstructions/19-finite-moment-obstruction/paper.tex",
-    "blob": "9e3bc447f8d5033bff01eec40ba41ebf8188cc02"
+    "blob": "985ae098df4ba73a195c35d234b8f5286b4cb63f"
   },
   {
     "id": "zetral-p20",
     "repository": "sguzman/zetral",
-    "commit": "51e815626fa9b3960d3a9496a35aa189a23db55a",
+    "commit": "a9aa04d1f30bfa8c6be591627a94189a0d52c9e5",
     "path": "papers/obstructions/20-certified-arithmetic-moments/paper.tex",
-    "blob": "2ee6cfe51c15dbee135696f07d8837ef3fb58268"
+    "blob": "6e3b773e590bd70b08dc53c9f7711c26abbe9687"
   },
   {
     "id": "zetral-p21",
