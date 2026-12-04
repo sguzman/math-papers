@@ -1,0 +1,284 @@
+{
+  "provenance": {
+    "run_id": 47254727673,
+    "artifact_id": 15802663845,
+    "head_sha": "cf69d0f0d95b99bd5dd26d2fa068feb010b2ad52",
+    "manuscripts": [
+      {
+        "id": "lemora-erdos-1052",
+        "repository": "sguzman/lemora",
+        "commit": "350e4c91277aba787ae71e0697a683fa9bf87bdd",
+        "path": "problems/erdos-1052/paper/unitary-perfect-reductions.tex",
+        "blob": "4dafe1b9d6efe4e4d9f032b32d797e36875c270f",
+        "source_sha256": "6f71522657ea4492a44daa345e753d5694ea98df460282ebcea5526b8c7aa189",
+        "pdf_sha256": "49c63e8db28e77bdf5fb0b542a86926296b409c724e2893eb719daf70ac4c1b4",
+        "pages": 4
+      },
+      {
+        "id": "lemora-erdos-1191",
+        "repository": "sguzman/lemora",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "path": "problems/erdos-1191/paper/stability-and-localization.tex",
+        "blob": "bff726942e11a2a64107e6b18af8555a0e74300a",
+        "source_sha256": "77b8b3f3618df7c0ffd605e42b625598df87a0efe0d5f55f0c8c465bd2b4afe7",
+        "pdf_sha256": "f5d8441f6a72db3be4e5d36f142064d12f72607c208e1a974331ca978571e541",
+        "pages": 3
+      },
+      {
+        "id": "lemora-erdos-128",
+        "repository": "sguzman/lemora",
+        "commit": "350e4c91277aba787ae71e0697a683fa9bf87bdd",
+        "path": "problems/erdos-128/paper/fixed-direction-certificate.tex",
+        "blob": "c7f218acb77c1c7781cb30bcf8ea5da465eb0a58",
+        "source_sha256": "483135b4edf42b6ee9333406dd82d2bde1a804afa0290bb6cdfe2e3386f3f5ce",
+        "pdf_sha256": "d65fcf50621b03d35974f634857de0fe55f354dbfd47f1911b39632b7d29732b",
+        "pages": 3
+      },
+      {
+        "id": "lemora-erdos-159",
+        "repository": "sguzman/lemora",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "path": "problems/erdos-159/paper/ramsey-exchange-quadratic.tex",
+        "blob": "57f14efa4b29a472be598f9bfc4ac70236bc25dd",
+        "source_sha256": "6d6b2c0a234e3f7d861162f1495866ff7ca9d3542f0713c88e105a2f7034e1e5",
+        "pdf_sha256": "b8642e6aa4abfd52d578ee754eb78abe807fb8807c382928c1fc22d635df9000",
+        "pages": 5
+      },
+      {
+        "id": "lemora-erdos-241",
+        "repository": "sguzman/lemora",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "path": "problems/erdos-241/paper/signed-packing-and-lifts.tex",
+        "blob": "0fbf900ae051f416e8c94fba7df8a292d3c61312",
+        "source_sha256": "c01f4e60f8456ceca98024886a8d2ba42f8941b7bfd1df8d400bf8b35d3d9d34",
+        "pdf_sha256": "839c5554230311d8fc351d76e2104c57ffefd33a0f230c88cb051c85c22c0749",
+        "pages": 3
+      },
+      {
+        "id": "lemora-erdos-30",
+        "repository": "sguzman/lemora",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "path": "problems/erdos-30/paper/trimming-and-smoothing.tex",
+        "blob": "269ce80472ffbfb1584e72ed34c927776a859a28",
+        "source_sha256": "14ec491a17185c377f17617c4565bb0e7e4e8ec6866ed218dc597672fb407544",
+        "pdf_sha256": "fe343398baf52f2bf6290f217b651a207e732d1d16994f35055d28f6bbb7f824",
+        "pages": 3
+      },
+      {
+        "id": "lemora-erdos-470",
+        "repository": "sguzman/lemora",
+        "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+        "path": "problems/erdos-470/paper/odd-core-extensions.tex",
+        "blob": "04e4f52659ed295b7f68d72551635081629aab18",
+        "source_sha256": "debe03e689c482da7ad378c1f2b8714f1969fc1d92a5d370f8cb3006f6b7ecd7",
+        "pdf_sha256": "b0c27145ed7e57eb5e2f9b0ac63fd1dada07b6e3993aa8576a428fac6abbcb7d",
+        "pages": 3
+      }
+    ]
+  },
+  "publications": [
+    {
+      "id": "lemora-erdos-1052",
+      "title": "Dependency cuts and exceptional-component reconstruction for unitary perfect numbers",
+      "project": "Lemora",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies weighted dependency cuts, exponent congruences, parity-budget envelopes, squarefree forest reconstruction and exceptional basin compression for unitary perfect numbers.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing selected-section editorial screening. Manual visual inspection not performed.",
+      "limitations": "No uniform parameter bound, finiteness theorem or new example. Prior-art overlap and the scope of identified inference errors need independent review.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/350e4c91277aba787ae71e0697a683fa9bf87bdd/problems/erdos-1052/paper/unitary-perfect-reductions.tex",
+      "pdf": "papers/lemora/lemora-erdos-1052/v1.pdf",
+      "sha256": "49c63e8db28e77bdf5fb0b542a86926296b409c724e2893eb719daf70ac4c1b4",
+      "bibtex": "@misc{guzman2026lemoraerdos1052,\n  author = {Guzman, Salvador},\n  title = {Dependency cuts and exceptional-component reconstruction for unitary perfect numbers},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-erdos-1052/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "Source reports 14 supporting arithmetic lemmas and 18 Rust tests; no full graph-level formalization or fresh replay."
+      }
+    },
+    {
+      "id": "lemora-erdos-1191",
+      "title": "Conditional stability and localization for thick infinite Sidon sets",
+      "project": "Lemora",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Reconstructs the known upper constant and studies residue stability, joint difference localization and clique consistency conditional on exact attainment, including an obstruction to independent marginal models.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing selected-section editorial screening. Manual visual inspection not performed.",
+      "limitations": "No improved unconditional constant or zero-liminf solution; correlated models remain unresolved.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/f9a685ea2e178243af62580afc472176ecd01970/problems/erdos-1191/paper/stability-and-localization.tex",
+      "pdf": "papers/lemora/lemora-erdos-1191/v1.pdf",
+      "sha256": "f5d8441f6a72db3be4e5d36f142064d12f72607c208e1a974331ca978571e541",
+      "bibtex": "@misc{guzman2026lemoraerdos1191,\n  author = {Guzman, Salvador},\n  title = {Conditional stability and localization for thick infinite Sidon sets},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-erdos-1191/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "Source reports supporting scalar inequalities in Energy.lean and finite Rust controls; no full analytic formalization or fresh replay."
+      }
+    },
+    {
+      "id": "lemora-erdos-128",
+      "title": "A fixed-direction certificate refinement for sparse halves and its exact optimization barrier",
+      "project": "Lemora",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies a reweighting of Anuta's attributed 24 fixed certificate directions, reporting a bound of 0.026099 versus 0.0261 conditional on the exact finite certificate and classification, and a dual barrier at 0.026095 in the same nonnegative cone.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing selected-section editorial screening. Manual visual inspection not performed.",
+      "limitations": "Finite certificate, classification and collision limit require independent review. No graph-level Lean theorem or solution of the 1/50 conjecture. The original certificate is credited to Anuta; underlying numerical data retain Apache-2.0 licensing.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged. Anuta's original certificate and Apache-2.0 numerical data are attributed, not relicensed.",
+      "source_url": "https://github.com/sguzman/lemora/blob/350e4c91277aba787ae71e0697a683fa9bf87bdd/problems/erdos-128/paper/fixed-direction-certificate.tex",
+      "pdf": "papers/lemora/lemora-erdos-128/v1.pdf",
+      "sha256": "d65fcf50621b03d35974f634857de0fe55f354dbfd47f1911b39632b7d29732b",
+      "bibtex": "@misc{guzman2026lemoraerdos128,\n  author = {Guzman, Salvador},\n  title = {A fixed-direction certificate refinement for sparse halves and its exact optimization barrier},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-erdos-128/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No complete graph-level formalization or fresh replay claimed."
+      }
+    },
+    {
+      "id": "lemora-erdos-159",
+      "title": "Exchange inequalities and quadratic-map obstructions for the cycle–complete Ramsey problem",
+      "project": "Lemora",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies independence-set exchange estimates in C4-free graphs, an aggregate relaxation barrier, and independence bounds for quadratic-map sum graphs in odd characteristic, with restricted extensions.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing selected-section editorial screening. Manual visual inspection not performed.",
+      "limitations": "The relaxation does not refute the Ramsey target. No general power saving or prize solution; growing-exponent sequences remain unresolved.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/f9a685ea2e178243af62580afc472176ecd01970/problems/erdos-159/paper/ramsey-exchange-quadratic.tex",
+      "pdf": "papers/lemora/lemora-erdos-159/v1.pdf",
+      "sha256": "b8642e6aa4abfd52d578ee754eb78abe807fb8807c382928c1fc22d635df9000",
+      "bibtex": "@misc{guzman2026lemoraerdos159,\n  author = {Guzman, Salvador},\n  title = {Exchange inequalities and quadratic-map obstructions for the cycle–complete Ramsey problem},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-erdos-159/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "Source reports five supporting Lean lemmas and finite Rust regression tests; no full quadratic decomposition or theorem-level replay."
+      }
+    },
+    {
+      "id": "lemora-erdos-241",
+      "title": "Signed packing, conditional energy and construction barriers for B3 sets",
+      "project": "Lemora",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies signed triple packing, conditional energy, continuous minimax relaxation and restrictions on modular and tagged algebraic lifts of B3 sets.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing selected-section editorial screening. Manual visual inspection not performed.",
+      "limitations": "Scalar convolution recovers existing bounds; no strict minimax gap established. Partial fibers and integer carries are not excluded.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/f9a685ea2e178243af62580afc472176ecd01970/problems/erdos-241/paper/signed-packing-and-lifts.tex",
+      "pdf": "papers/lemora/lemora-erdos-241/v1.pdf",
+      "sha256": "839c5554230311d8fc351d76e2104c57ffefd33a0f230c88cb051c85c22c0749",
+      "bibtex": "@misc{guzman2026lemoraerdos241,\n  author = {Guzman, Salvador},\n  title = {Signed packing, conditional energy and construction barriers for B3 sets},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-erdos-241/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "No full theorem-level formalization or fresh replay claimed."
+      }
+    },
+    {
+      "id": "lemora-erdos-30",
+      "title": "Trimming and scalar smoothing barriers for finite Sidon sets",
+      "project": "Lemora",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies cyclic arc variance, deficit bounds, scalar smoothing limitations and macroscopic averaging of collisions when embedding integer Sidon sets cyclically.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing selected-section editorial screening. Manual visual inspection not performed.",
+      "limitations": "Averaging assumes asymptotic density and fixed macroscopic modulus intervals. No control of exceptional moduli or unconditional exponent improvement.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/f9a685ea2e178243af62580afc472176ecd01970/problems/erdos-30/paper/trimming-and-smoothing.tex",
+      "pdf": "papers/lemora/lemora-erdos-30/v1.pdf",
+      "sha256": "fe343398baf52f2bf6290f217b651a207e732d1d16994f35055d28f6bbb7f824",
+      "bibtex": "@misc{guzman2026lemoraerdos30,\n  author = {Guzman, Salvador},\n  title = {Trimming and scalar smoothing barriers for finite Sidon sets},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-erdos-30/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "Source reports scalar arithmetic checks in Arcs.lean and finite Rust regression tests; no full combinatorial or analytical formalization or fresh replay."
+      }
+    },
+    {
+      "id": "lemora-erdos-470",
+      "title": "Restricted prime-extension methods for odd weird numbers",
+      "project": "Lemora",
+      "genre": "research-paper",
+      "authors": [
+        "Salvador Guzman"
+      ],
+      "release_date": "2026-12-03",
+      "version": "v1",
+      "abstract": "Studies deficient-core prime extensions, fixed-excess finite branching and a central proper-divisor interval criterion, with bounded searches for a specific 630-gap route.",
+      "review_status": "unreviewed",
+      "review_evidence": "No independent or peer review documented.",
+      "evidence": "Pinned upstream source; successful editorial compilation and automated layout gate; preserved PDF and source checksums. Existing selected-section editorial screening. Manual visual inspection not performed.",
+      "limitations": "Reported four-base exclusion is specific to that route; five through seven bases inconclusive. Overflow and budget exhaustion are not exclusion certificates. No odd weird number or general exclusion.",
+      "ai_disclosure": "Substantial AI assistance in mathematical exploration, drafting, implementation and verification support under human direction. Author responsible for content.",
+      "rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for original owner-controlled manuscript content; existing software and third-party licenses unchanged.",
+      "source_url": "https://github.com/sguzman/lemora/blob/f9a685ea2e178243af62580afc472176ecd01970/problems/erdos-470/paper/odd-core-extensions.tex",
+      "pdf": "papers/lemora/lemora-erdos-470/v1.pdf",
+      "sha256": "b0c27145ed7e57eb5e2f9b0ac63fd1dada07b6e3993aa8576a428fac6abbcb7d",
+      "bibtex": "@misc{guzman2026lemoraerdos470,\n  author = {Guzman, Salvador},\n  title = {Restricted prime-extension methods for odd weird numbers},\n  year = {2026},\n  note = {Unreviewed preprint, archive version 1},\n  url = {https://sguzman.github.io/math-papers/papers/lemora/lemora-erdos-470/v1.pdf}\n}",
+      "verification": {
+        "deep_status": "not-assessed",
+        "deep_summary": "Initial editorial screening only; no full mathematical audit.",
+        "lean_coverage": "not-assessed",
+        "lean_replay": "not-run",
+        "lean_summary": "Source reports supporting Lean arithmetic and bounded Rust controls; no full number-theoretic formalization or fresh replay."
+      }
+    }
+  ]
+}
