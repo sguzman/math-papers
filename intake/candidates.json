@@ -407,7 +407,7 @@
       "project": "Lemora",
       "source_path": "problems/erdos-552/paper/degree-and-construction-barriers.tex",
       "disposition": "published",
-      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
+      "reason": "Prepared v1 preprint included in batch 06; live PDF checksum and catalogue routes verified 2026-12-04.",
       "priority": "normal",
       "snapshots": [
         {
@@ -429,7 +429,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-552.md",
-      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "next_action": "Optional deeper verification remains nonblocking.",
       "release_id": "lemora-erdos-552",
       "preparation": {
         "repository": "sguzman/lemora",
@@ -443,7 +443,7 @@
       "project": "Lemora",
       "source_path": "problems/erdos-64/paper/interval-score.tex",
       "disposition": "published",
-      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
+      "reason": "Prepared v1 preprint included in batch 06; live PDF checksum and catalogue routes verified 2026-12-04.",
       "priority": "normal",
       "snapshots": [
         {
@@ -465,7 +465,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-64.md",
-      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "next_action": "Optional deeper verification remains nonblocking.",
       "release_id": "lemora-erdos-64",
       "preparation": {
         "repository": "sguzman/lemora",
@@ -479,7 +479,7 @@
       "project": "Lemora",
       "source_path": "problems/erdos-708/paper/integer-two-prime-dominance.tex",
       "disposition": "published",
-      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
+      "reason": "Prepared v1 preprint included in batch 06; live PDF checksum and catalogue routes verified 2026-12-04.",
       "priority": "normal",
       "snapshots": [
         {
@@ -501,7 +501,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-708.md",
-      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "next_action": "Optional deeper verification remains nonblocking.",
       "release_id": "lemora-erdos-708",
       "preparation": {
         "repository": "sguzman/lemora",
@@ -515,7 +515,7 @@
       "project": "Lemora",
       "source_path": "problems/erdos-86/paper/hypercube-defects-and-lifts.tex",
       "disposition": "published",
-      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
+      "reason": "Prepared v1 preprint included in batch 06; live PDF checksum and catalogue routes verified 2026-12-04.",
       "priority": "normal",
       "snapshots": [
         {
@@ -537,7 +537,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-erdos-86.md",
-      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "next_action": "Optional deeper verification remains nonblocking.",
       "release_id": "lemora-erdos-86",
       "preparation": {
         "repository": "sguzman/lemora",
@@ -551,7 +551,7 @@
       "project": "Lemora",
       "source_path": "problems/oeis-308734/paper/sparse-shifts.tex",
       "disposition": "published",
-      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
+      "reason": "Prepared v1 preprint included in batch 06; live PDF checksum and catalogue routes verified 2026-12-04.",
       "priority": "normal",
       "snapshots": [
         {
@@ -573,7 +573,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-oeis-308734.md",
-      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "next_action": "Optional deeper verification remains nonblocking.",
       "release_id": "lemora-oeis-308734",
       "preparation": {
         "repository": "sguzman/lemora",
@@ -587,7 +587,7 @@
       "project": "Lemora",
       "source_path": "problems/shallit-4/paper/replacement-and-rank.tex",
       "disposition": "published",
-      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
+      "reason": "Prepared v1 preprint included in batch 06; live PDF checksum and catalogue routes verified 2026-12-04.",
       "priority": "normal",
       "snapshots": [
         {
@@ -609,7 +609,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-shallit-4.md",
-      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "next_action": "Optional deeper verification remains nonblocking.",
       "release_id": "lemora-shallit-4",
       "preparation": {
         "repository": "sguzman/lemora",
@@ -773,7 +773,7 @@
       "project": "Lemora",
       "source_path": "problems/wolfram-s-combinator/paper/regular-separators.tex",
       "disposition": "published",
-      "reason": "Prepared v1 preprint included in release transaction; live deployment verification pending.",
+      "reason": "Prepared v1 preprint included in batch 06; live PDF checksum and catalogue routes verified 2026-12-04.",
       "priority": "normal",
       "snapshots": [
         {
@@ -795,7 +795,7 @@
       ],
       "preferred_snapshot": "79da86ff9a0c1862ada9d86c0bf7dfca40438ee1",
       "assessment": "intake/assessments/lemora-s-regular-separators.md",
-      "next_action": "Verify live catalogue and PDF download; optional deeper verification remains nonblocking.",
+      "next_action": "Optional deeper verification remains nonblocking.",
       "release_id": "lemora-regular-separators",
       "preparation": {
         "repository": "sguzman/lemora",
