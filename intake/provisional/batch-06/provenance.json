@@ -1,0 +1,77 @@
+{
+  "run_id": 47262922933,
+  "artifact_id": 15807487259,
+  "head_sha": "3c00c460d3c5b3e71272ce2aeb8965747e10752a",
+  "manuscripts": [
+    {
+      "id": "lemora-erdos-552",
+      "repository": "sguzman/lemora",
+      "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+      "path": "problems/erdos-552/paper/degree-and-construction-barriers.tex",
+      "blob": "b4a057c6fbc1ef3cbb888b07d71497fac64d840b",
+      "source_sha256": "450e4d27b32f27925e1c763de83f525475eab83fb08a37bf338d7495f09e8966",
+      "pdf_sha256": "de4adfd3132e75d1f0f9ab542d0daa53a682acabc65d4a0e0f69033bc90372cf",
+      "pages": 3
+    },
+    {
+      "id": "lemora-erdos-64",
+      "repository": "sguzman/lemora",
+      "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+      "path": "problems/erdos-64/paper/interval-score.tex",
+      "blob": "8bb5ec0a02e9d03c6b2edadc218eb80c59b05ba3",
+      "source_sha256": "7ee211afc66ee0387defffdd56c0f2d0ac01fcbe1cde33c9db2c07526fbd7eb1",
+      "pdf_sha256": "aa58b844d3976e2deb38a18cffa2c3f15a7510755a1bf4fb5db39772ce263d5b",
+      "pages": 2
+    },
+    {
+      "id": "lemora-erdos-708",
+      "repository": "sguzman/lemora",
+      "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+      "path": "problems/erdos-708/paper/integer-two-prime-dominance.tex",
+      "blob": "8cc6e3e568037cb7a22ffbd3fae561654cd8e487",
+      "source_sha256": "bb0de27fe692d9f112f6d4f95172c36e7c37c4641c18ef89edbb657da0ea52ff",
+      "pdf_sha256": "afc05bef42fb162a4292b8f8f390beac43a52579efa1ac1872823c7a5ec25b35",
+      "pages": 3
+    },
+    {
+      "id": "lemora-erdos-86",
+      "repository": "sguzman/lemora",
+      "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+      "path": "problems/erdos-86/paper/hypercube-defects-and-lifts.tex",
+      "blob": "47635bfcc6b78880f43cb9d0ba03252f647ac70b",
+      "source_sha256": "0e17236c36e508c681c67ba0f44bb9c1450b565c31a047ef9b3647bf04de8ca2",
+      "pdf_sha256": "6ef3636309ba0a259876e4602fe182184b1711545c723f55af7997546bb51543",
+      "pages": 5
+    },
+    {
+      "id": "lemora-oeis-308734",
+      "repository": "sguzman/lemora",
+      "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+      "path": "problems/oeis-308734/paper/sparse-shifts.tex",
+      "blob": "fa24fa2105ef9d603e2b0197e736f0236544aa50",
+      "source_sha256": "7d60c7f3f0bf860669152ab0bc38dfd386cf43a13b5d43d664413da2a7452e3a",
+      "pdf_sha256": "5fdbb3f72c708af2c29b677b0c095be5bf7d1645d15566627592a64c6edca900",
+      "pages": 12
+    },
+    {
+      "id": "lemora-shallit-4",
+      "repository": "sguzman/lemora",
+      "commit": "63fcc3ccb03f8f0681bbf4f50214707ef5817d4c",
+      "path": "problems/shallit-4/paper/replacement-and-rank.tex",
+      "blob": "bde8c44e04d5251584a8459818d69a05430acc38",
+      "source_sha256": "8b901c6a7a99bf58798ba0c711f370e68fdb9db20668b0d7770742a3d49fcb46",
+      "pdf_sha256": "fbe74712524228356b9bf23958c26cee5b643fd27ad766bb3d523ec9d1fcedda",
+      "pages": 3
+    },
+    {
+      "id": "lemora-regular-separators",
+      "repository": "sguzman/lemora",
+      "commit": "fdb878d08ece73b76301bdbb11bdcbc6d6c2fc6f",
+      "path": "problems/wolfram-s-combinator/paper/regular-separators.tex",
+      "blob": "e40fe8becdbbdc6e8c1a29ddfdf233cdc346b515",
+      "source_sha256": "43dab25504fc17a701881f1e27b17461add4129b5e9a36b0b7e6684ccab805bc",
+      "pdf_sha256": "fd34a9d1e78c8bf7ab9df4e8ee8ef77ab5d495000d233d062c2dfeef8ab5780c",
+      "pages": 27
+    }
+  ]
+}
