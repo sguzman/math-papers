@@ -1,0 +1,77 @@
+{
+  "run_id": 47244338304,
+  "artifact_id": 15798730320,
+  "head_sha": "119a745f1f1f7e83e2f72629b618837d83fbccf2",
+  "manuscripts": [
+    {
+      "id": "zetral-p17",
+      "repository": "sguzman/zetral",
+      "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
+      "path": "papers/obstructions/17-boundary-profile-inverse/paper.tex",
+      "blob": "754e5fcc192bcce9b63773cd684b6568509c4a97",
+      "source_sha256": "69ffa4c4a7f68fd63b626c34265ae872a2eab30445b329a8b1499cd9f62eb7df",
+      "pdf_sha256": "59e2c86b3d46533b37562de840b44c51fe1fdc4cba8f029c24e0e70191a61a22",
+      "pages": 11
+    },
+    {
+      "id": "zetral-p18a",
+      "repository": "sguzman/zetral",
+      "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
+      "path": "papers/obstructions/18-prime-shift-rigidity/paper.tex",
+      "blob": "2fd641b98e6ceed44076aff4ba404c5efdea938e",
+      "source_sha256": "202bba75cee507679dd687bd3d275be25851c4c3f498b100a1d81006a5946fc0",
+      "pdf_sha256": "5a9b1a4d73d0623104695c76a3a658009982fa26ef74e650111d5a2cceec4575",
+      "pages": 9
+    },
+    {
+      "id": "zetral-p18b",
+      "repository": "sguzman/zetral",
+      "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
+      "path": "papers/obstructions/18b-phase-characterization/paper.tex",
+      "blob": "2254b547de55ef788a6918b97a009799fa010771",
+      "source_sha256": "3403f0afb1005b6941b44c10df4b6e111d9e37b4f1a231fd80100e2837b90f20",
+      "pdf_sha256": "fa921e3f2f880d878a15598eb1761ba0c097700bd9427d5a713a333550b9c899",
+      "pages": 9
+    },
+    {
+      "id": "zetral-p18c",
+      "repository": "sguzman/zetral",
+      "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
+      "path": "papers/obstructions/18c-spectral-decoupling/paper.tex",
+      "blob": "d826950890e4681bd12505b7e5388f095de27b66",
+      "source_sha256": "e3f7a0cfacf6ad34eec6eae0acfc483d5ca986c60809a455e5cc7cb893672413",
+      "pdf_sha256": "eac7421c05b7087443c5eb5828d7e2fc4cba679941172c13c54a587b211693f9",
+      "pages": 10
+    },
+    {
+      "id": "zetral-p19",
+      "repository": "sguzman/zetral",
+      "commit": "a9aa04d1f30bfa8c6be591627a94189a0d52c9e5",
+      "path": "papers/obstructions/19-finite-moment-obstruction/paper.tex",
+      "blob": "985ae098df4ba73a195c35d234b8f5286b4cb63f",
+      "source_sha256": "160cd0fd445b35a503997db26ae50a4c707c4d7ccc13b46c258b017a4c5bbb27",
+      "pdf_sha256": "613033a0d8d9ff0085b9f195eff627c81062f1de2535780167ba8aeb40387531",
+      "pages": 16
+    },
+    {
+      "id": "zetral-p20",
+      "repository": "sguzman/zetral",
+      "commit": "a9aa04d1f30bfa8c6be591627a94189a0d52c9e5",
+      "path": "papers/obstructions/20-certified-arithmetic-moments/paper.tex",
+      "blob": "6e3b773e590bd70b08dc53c9f7711c26abbe9687",
+      "source_sha256": "075c714c2ba90eebf88e131f23f897bd7a51000cde194acf583a8552a94baa1e",
+      "pdf_sha256": "a5242b90cf634dd8ef2d438285d999410feee87389c4c17ee3efa124e611f725",
+      "pages": 11
+    },
+    {
+      "id": "zetral-p21",
+      "repository": "sguzman/zetral",
+      "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
+      "path": "papers/obstructions/21-paired-packet-oscillation/paper.tex",
+      "blob": "e048686170377a677d5dda7b46fa636a0e822291",
+      "source_sha256": "c5bf8c014c9e3329209216ef7b791eed99901672bfb7e85e1484bcdebe5a9b26",
+      "pdf_sha256": "263390c387aea61ad3db12d01ce8e8df0bc34dcd2b4357d2ef0d73eaca2ee656",
+      "pages": 6
+    }
+  ]
+}
