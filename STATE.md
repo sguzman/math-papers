@@ -302,3 +302,8 @@ Hybrid headquarters policy, commissioning workflow and agent instructions establ
 - Staging workflow run 47355163989 passed provenance equality, all seven PDF checksums, candidate transitions, static HTML regeneration/check and structural validation (41 publications, 49 candidate records, 2 forthcoming records). Release commit 5430f58a928e42da5dffb27ffb271a4dd94d3dbb was fast-forwarded to `main`.
 - Archive validation run 47355493583 passed. GitHub Pages deployment run 47355491407 succeeded. Live acceptance run 47355814279 succeeded: `/`, `index.html`, and `publications.html` matched generated HTML byte-for-byte; all 41 public PDF downloads matched catalogue SHA-256 checksums. Final public archive: 41/41 published and live-verified.
 - Batch 06 candidates marked published with live acceptance evidence. Manual visual inspection and fresh mathematical verification were not performed; releases remain unreviewed preprints as recorded in catalogue metadata. Campaign acceptance complete; no additional research or compilation remains in scope.
+
+
+## Parked — 2026-12-04
+
+The 41-paper publication campaign is complete. A closing, bounded cross-repository scan produced [the future manuscript reserve](intake/FUTURE-MANUSCRIPTS.md): seven provisional families (five newly identified, two existing prospects), with pinned evidence, priorities, overlap checks and claim boundaries. The reserve is not a publication queue or a new research authorization. No public catalogue entries or upstream research repositories changed. Resume only on explicit owner direction, refreshing evidence and defining a bounded commission. No further action is needed now.
