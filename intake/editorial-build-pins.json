@@ -1,51 +1,51 @@
 [
   {
-    "id": "zetral-p17",
-    "repository": "sguzman/zetral",
-    "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
-    "path": "papers/obstructions/17-boundary-profile-inverse/paper.tex",
-    "blob": "754e5fcc192bcce9b63773cd684b6568509c4a97"
+    "id": "lemora-erdos-1052",
+    "repository": "sguzman/lemora",
+    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+    "path": "problems/erdos-1052/paper/unitary-perfect-reductions.tex",
+    "blob": "272e98e8338ce363dae738367be7173c4b50b3f5"
   },
   {
-    "id": "zetral-p18a",
-    "repository": "sguzman/zetral",
-    "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
-    "path": "papers/obstructions/18-prime-shift-rigidity/paper.tex",
-    "blob": "2fd641b98e6ceed44076aff4ba404c5efdea938e"
+    "id": "lemora-erdos-1191",
+    "repository": "sguzman/lemora",
+    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+    "path": "problems/erdos-1191/paper/stability-and-localization.tex",
+    "blob": "bff726942e11a2a64107e6b18af8555a0e74300a"
   },
   {
-    "id": "zetral-p18b",
-    "repository": "sguzman/zetral",
-    "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
-    "path": "papers/obstructions/18b-phase-characterization/paper.tex",
-    "blob": "2254b547de55ef788a6918b97a009799fa010771"
+    "id": "lemora-erdos-128",
+    "repository": "sguzman/lemora",
+    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+    "path": "problems/erdos-128/paper/fixed-direction-certificate.tex",
+    "blob": "ad40119dfab6c6ee7ce334f1b5f15de9614132cb"
   },
   {
-    "id": "zetral-p18c",
-    "repository": "sguzman/zetral",
-    "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
-    "path": "papers/obstructions/18c-spectral-decoupling/paper.tex",
-    "blob": "d826950890e4681bd12505b7e5388f095de27b66"
+    "id": "lemora-erdos-159",
+    "repository": "sguzman/lemora",
+    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+    "path": "problems/erdos-159/paper/ramsey-exchange-quadratic.tex",
+    "blob": "57f14efa4b29a472be598f9bfc4ac70236bc25dd"
   },
   {
-    "id": "zetral-p19",
-    "repository": "sguzman/zetral",
-    "commit": "a9aa04d1f30bfa8c6be591627a94189a0d52c9e5",
-    "path": "papers/obstructions/19-finite-moment-obstruction/paper.tex",
-    "blob": "985ae098df4ba73a195c35d234b8f5286b4cb63f"
+    "id": "lemora-erdos-241",
+    "repository": "sguzman/lemora",
+    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+    "path": "problems/erdos-241/paper/signed-packing-and-lifts.tex",
+    "blob": "0fbf900ae051f416e8c94fba7df8a292d3c61312"
   },
   {
-    "id": "zetral-p20",
-    "repository": "sguzman/zetral",
-    "commit": "a9aa04d1f30bfa8c6be591627a94189a0d52c9e5",
-    "path": "papers/obstructions/20-certified-arithmetic-moments/paper.tex",
-    "blob": "6e3b773e590bd70b08dc53c9f7711c26abbe9687"
+    "id": "lemora-erdos-30",
+    "repository": "sguzman/lemora",
+    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+    "path": "problems/erdos-30/paper/trimming-and-smoothing.tex",
+    "blob": "269ce80472ffbfb1584e72ed34c927776a859a28"
   },
   {
-    "id": "zetral-p21",
-    "repository": "sguzman/zetral",
-    "commit": "985f839062d8b38e4f8dced0115f1e4fbec757b5",
-    "path": "papers/obstructions/21-paired-packet-oscillation/paper.tex",
-    "blob": "e048686170377a677d5dda7b46fa636a0e822291"
+    "id": "lemora-erdos-470",
+    "repository": "sguzman/lemora",
+    "commit": "f9a685ea2e178243af62580afc472176ecd01970",
+    "path": "problems/erdos-470/paper/odd-core-extensions.tex",
+    "blob": "04e4f52659ed295b7f68d72551635081629aab18"
   }
 ]
