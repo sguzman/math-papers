@@ -283,7 +283,7 @@ AngelListScraper	master	not-marked-archived	unreviewed
 ProjectEuler	master	not-marked-archived	unreviewed
 CoqRepo	master	not-marked-archived	unreviewed
 PythonParser	master	not-marked-archived	unreviewed
-MathematicaMathFun	master	not-marked-archived	unreviewed
+MathematicaMathFun	master	not-marked-archived	historical-source-sample
 ubuntu-ocaml-docker	master	not-marked-archived	unreviewed
 docker-google-drive-ocamlfuse	master	not-marked-archived	unreviewed
 youtube-stats-web-get	master	not-marked-archived	unreviewed
@@ -404,7 +404,7 @@ DotNetKoans	master	not-marked-archived	unreviewed
 gitfs-test	master	not-marked-archived	unreviewed
 racket-koans	master	not-marked-archived	unreviewed
 gentoo-build-docker	master	not-marked-archived	unreviewed
-collatz-junk	master	not-marked-archived	unreviewed
+collatz-junk	master	not-marked-archived	historical-readme-crosswalk
 tally-letters	master	not-marked-archived	unreviewed
 grapejuice	master	not-marked-archived	unreviewed
 runelite	master	not-marked-archived	unreviewed
@@ -412,7 +412,7 @@ kernel-config	master	not-marked-archived	unreviewed
 awt-example	master	not-marked-archived	unreviewed
 rust-tally	master	not-marked-archived	unreviewed
 gentoo	master	not-marked-archived	unreviewed
-to-research	master	archived	unreviewed
+to-research	master	archived	duplicate-reading-list
 sites-to-read	master	not-marked-archived	unreviewed
 rough-notes	master	not-marked-archived	unreviewed
 govinfo-combined-pdfs	master	not-marked-archived	unreviewed
@@ -428,7 +428,7 @@ osrxbox-json-to-sql	main	not-marked-archived	unreviewed
 the-quantum-ad-list	master	not-marked-archived	unreviewed
 pantheon-to-sql	main	not-marked-archived	unreviewed
 youtube-new-gen	main	not-marked-archived	unreviewed
-articles	main	not-marked-archived	manuscript-first-pass
+articles	main	not-marked-archived	historical-source-sample
 web-hello-world	main	not-marked-archived	unreviewed
 english-fiction-writeup	main	not-marked-archived	unreviewed
 angular-hello	main	not-marked-archived	unreviewed
@@ -462,7 +462,7 @@ project-duolingo-v2-sql-write	main	not-marked-archived	unreviewed
 project-duolingo-v3	main	not-marked-archived	unreviewed
 python-ray-examples	main	not-marked-archived	unreviewed
 correlate-stocks	main	not-marked-archived	unreviewed
-mathematica-data	main	not-marked-archived	unreviewed
+mathematica-data	main	not-marked-archived	historical-source-sample
 oec-data	main	not-marked-archived	unreviewed
 oec-data-url-enumerate	main	not-marked-archived	unreviewed
 oec-data-url-enumerate-but-faster	main	not-marked-archived	unreviewed
@@ -476,7 +476,7 @@ azeron-profile	main	not-marked-archived	unreviewed
 vulkan-example-test	main	not-marked-archived	unreviewed
 littleVulkanEngine	master	not-marked-archived	unreviewed
 vulkan-tutorial-rs	master	not-marked-archived	unreviewed
-MathWhiteBoard	main	not-marked-archived	unreviewed
+MathWhiteBoard	main	not-marked-archived	historical-readme-crosswalk
 top-1000000-domains	master	not-marked-archived	unreviewed
 hello-world-haskell	main	not-marked-archived	unreviewed
 wgpu-rs-test	main	not-marked-archived	unreviewed
@@ -540,7 +540,7 @@ webgpu-examples	main	not-marked-archived	unreviewed
 elm-json-example-app	main	not-marked-archived	unreviewed
 canvas-snake	main	not-marked-archived	unreviewed
 node-test	main	not-marked-archived	unreviewed
-toc-articles	main	not-marked-archived	unreviewed
+toc-articles	main	not-marked-archived	readme-triage
 bin-scripts	main	not-marked-archived	unreviewed
 py-sox-snapshot	main	not-marked-archived	unreviewed
 example-yew-app	main	not-marked-archived	unreviewed
@@ -667,7 +667,7 @@ mueller-report	master	not-marked-archived	unreviewed
 bevy	main	not-marked-archived	unreviewed
 bevy-template	main	not-marked-archived	unreviewed
 llama-dl	main	not-marked-archived	unreviewed
-math-research	main	not-marked-archived	readme-triage
+math-research	main	not-marked-archived	historical-crosswalk-reviewed
 pixelator	main	not-marked-archived	unreviewed
 leetcode-main	main	not-marked-archived	unreviewed
 quips	main	not-marked-archived	unreviewed
@@ -686,7 +686,7 @@ FastChat	main	not-marked-archived	unreviewed
 audiocraft	main	not-marked-archived	unreviewed
 rust-raytracer	main	not-marked-archived	unreviewed
 bevy-glsl-shadertoy-test	main	not-marked-archived	unreviewed
-computer-research	main	not-marked-archived	unreviewed
+computer-research	main	not-marked-archived	duplicate-idea-list
 my-lisp-lang	main	not-marked-archived	unreviewed
 bevy_shadertoy_wgsl	main	not-marked-archived	unreviewed
 productive-software	main	not-marked-archived	unreviewed
@@ -734,7 +734,7 @@ monagonize	main	not-marked-archived	unreviewed
 raylibpy-test	main	not-marked-archived	unreviewed
 mediawiki-parser	main	not-marked-archived	unreviewed
 prime_factor_guesser	main	not-marked-archived	unreviewed
-generate-primes-cuda	main	not-marked-archived	unreviewed
+generate-primes-cuda	main	not-marked-archived	readme-triage
 yuzu-cheats	main	not-marked-archived	unreviewed
 switch-cheat	master	not-marked-archived	unreviewed
 SXOS-CheatDB	master	not-marked-archived	unreviewed
@@ -780,7 +780,7 @@ botw_editor2	main	not-marked-archived	unreviewed
 iptv	master	not-marked-archived	unreviewed
 fonts	main	not-marked-archived	unreviewed
 free-the-web-apps	master	not-marked-archived	unreviewed
-research	main	not-marked-archived	unreviewed
+research	main	not-marked-archived	historical-source-sample
 plastic	master	not-marked-archived	unreviewed
 anki-major-system	main	not-marked-archived	unreviewed
 peersky-browser	main	not-marked-archived	unreviewed
@@ -888,7 +888,7 @@ doxx	main	not-marked-archived	unreviewed
 lstr	main	not-marked-archived	unreviewed
 books3	master	not-marked-archived	unreviewed
 martin	main	not-marked-archived	unreviewed
-article-books	main	not-marked-archived	unreviewed
+article-books	main	not-marked-archived	readme-triage
 mathematica-flake	main	not-marked-archived	unreviewed
 wine-flake	main	not-marked-archived	unreviewed
 agregore-browser	master	not-marked-archived	unreviewed
@@ -1000,7 +1000,7 @@ hyperframe-testing	main	not-marked-archived	unreviewed
 assets	main	not-marked-archived	unreviewed
 geoBoundaries	main	not-marked-archived	unreviewed
 manifoldr	main	not-marked-archived	unreviewed
-math-portfolio	main	not-marked-archived	readme-triage
+math-portfolio	main	not-marked-archived	historical-navigation-reviewed
 wasm-edge-lab	main	not-marked-archived	unreviewed
 mnist-from-scratch	main	not-marked-archived	unreviewed
 weathergraph-rs	main	not-marked-archived	unreviewed
@@ -1040,7 +1040,7 @@ ephemeris	main	not-marked-archived	unreviewed
 mirrarium	main	not-marked-archived	unreviewed
 otpick	main	not-marked-archived	unreviewed
 lexwright	main	not-marked-archived	unreviewed
-math-openai	main	not-marked-archived	unreviewed
+math-openai	main	not-marked-archived	reference-readme-triage
 cheatarium	main	not-marked-archived	unreviewed
 ludographium	main	not-marked-archived	unreviewed
 passflick	main	not-marked-archived	unreviewed
@@ -1104,7 +1104,7 @@ fund-me	main	not-marked-archived	unreviewed
 aevral	main	not-marked-archived	evidence-first-pass
 permissive-commercial-license	main	not-marked-archived	unreviewed
 math-channel	main	not-marked-archived	unreviewed
-open-math-agents	main	not-marked-archived	unreviewed
+open-math-agents	main	not-marked-archived	reference-readme-triage
 lemora	main	not-marked-archived	unreviewed
 open-city-project	main	not-marked-archived	unreviewed
 youtube-download-nix-flake	main	not-marked-archived	unreviewed
