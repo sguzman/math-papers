@@ -546,3 +546,18 @@ Checkpoint: 20 older names screened, 18 README results, 2 unavailable. No new pa
 - xdo2l and lua_missions README unavailable; remain unresolved.
 
 Checkpoint: 20 older names screened, 18 README results and 2 unavailable. No new paper IDs; tally-letters is cross-referenced into Q-067 rather than inflated into a separate candidate.
+
+
+## Batch 21 — language-learning data, statutory parsers and graphics tutorials
+
+2026-12-12 local. No new standalone mathematical paper candidates.
+
+- vocage acc7094c7bc064b64fd51f07d5ceffd848b03a88 uses a standard Leitner-style spaced-repetition schedule; flashcard-data 2d73cdcd635f5579e6df06a6cbd80a21c8fc3f3a stores vocabulary data for it. These are a possible language-learning data source, not evidence of a novel scheduling algorithm. Existing Q-067 linguistic work remains the appropriate cross-reference.
+- uscode efd310a818c81a8c854e168d64a9f83e036feccb parses U.S. Code hierarchy and content; hy-california-code d549d150348b830d59eec301aa21307459dd22f4 and california-code-compilation 3082e6585a691867c6750bbdbdf6490033595961 attempt California statutory/regulatory text compilation. These support Lexguard's structured legal corpus and Q-054/Q-055 formalization families, but no independent mathematical result is present.
+- littleVulkanEngine 40e32fa4fffba45a8257395c4ae06ff2b79ba1d1 is a graphics tutorial/reference; top-1000000-domains 7a05f87902b0511f2c1e2439af8ceae6a9cc6b27 is an external ranked-domain dataset; azeron-profile 6be13df9a42e366bc6979b726b38280248cbc0ac is a device-profile export.
+- my-data e616cf1162cde8d48ca95f82906825ecbd1080d3 is a personal-repository index, not a research dataset. rust-goodreads-data-aggro 12c7c683ccdc8b71d19dd27667f53cf039d54239 is a personal reading-data compiler; no statistical study.
+- duolingo-quality-of-life-tampermonkey-script 49ed50f06676bd9cc51973f314c4670bd3d09e0e, journal-entry.el 5b2fa1ba6b3947d82f93c0142ff1dd21d4fe64c3, save-normal-mode.el af692eadef7dec9c1812a68d18d86dd51e759a28, amass-queue-work 2c39553130690b8a82bcecb3806ac3570da4341f: small utilities and scripts.
+- clojure-california-code README hash 9caaec9a2d3524a3e3c42372ed95ff372488883a is identical to the earlier clojure-clean-up-pdf README, so treat as a duplicate/mislabelled description pending deeper source inspection.
+- learn-wgpu, blog, vocadata and Netflix-4K-Script README unavailable; remain unresolved.
+
+Checkpoint: 20 older names screened, 16 README results, 4 unavailable. No new paper IDs. California and U.S. statutory parsers are cross-referenced to Lexguard; no private user content from my-data imported.
