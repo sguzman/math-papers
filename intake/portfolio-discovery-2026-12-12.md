@@ -628,3 +628,15 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - External implementation/reference READMEs: sandbox 018faf9b9512c907debda893e8c6ca519e4b447b, ox c281ac6b078914e844d255a6fcdaa1b539143aaa, pier 7497772d864463ba917f63e9ad4130c4b9da9d2f, opossum 0feb7c3ae9bc08084375264521e19bda38352074, saltwater f2ed4bfd0faece48bc23ebe4c9325b40d13b30a2, plastic f63ddaf60ed0f4e44d949fcd8ae0253cdf7e6f13. Rusch 15fbf024a0df51dc27da2710ca27ddbdb29ceb83 is a Scheme interpreter; no original semantics result evident, attribution not established. Skanuvaty eadb5922ac60ede075b1ebe84643430925baadc9 is a network utility, no mathematical research claim. la-county-mapdata 1016b8acec459592f6c6ac4e2bbd078c5ed9e9d3 is mapping infrastructure; after-school-worksheets 8ac89e5708c0a0f3e96200e1203760d401c0578d educational materials.
 
 20 additional README results, no unavailable in this tranche. Prior Batch 24 persistence verified. Next remaining ambiguous data/graphics/learning clusters. No new research, drafting or publication.
+
+
+## Batch 26 — historical language-learning and graphics resources
+
+- Language Reactor README 18d3dd59265bef0dfdd45545f557816617cfd2da describes planned vocabulary-state tracking, new-word detection, reading analytics and spaced repetition. No measured learning outcome or new model; cross-reference Q-067 and Q-070.
+- duolingo-tracker f94476076da22b1d8d2bb7f34960789903d7250f, project-duo 967a20cdbb48ad3afa1df0eb480ad50037b455d3 and project-duolingo-v3 5398f8e07ea9d5bf0dc61fa7de21359505a7af95 confirm historical collection infrastructure, not an analyzed longitudinal cohort. Duolingo 4664a2ce5cf3389c1b81483aff081ff8108a72ba is external API implementation. No personal profile data imported.
+- DictionaryFilter ac4352ff1c96308aacd89d7d457a400f325d4b9c, english-flashcards-vocage 3e823e1435388fcd413bb784c8b8938d7523ed45 and translate-gemma-rs 6f0752822c86126cee1a880db7a1e58d8228456c are filtering, learning and translation infrastructure. FrequencyWords 699216f2874089f5ac0bf487c5c8ab9cf5a613d6 is external corpus frequency reference, not original research. fr_to_eng fb9983986268c48b6cec9b1416918294d5ad529e placeholder; stanza-fetch empty README e69de29bb2d1d6434b8b29ae775ad8c2e48c5391.
+- mal 3fa1c13df2bf8aa6e6a85ccb1458b154d38c19cc is upstream Make a Lisp teaching project; Pretty-Print-Library 55bc468c4374d17ce6998e5ca17094ecb65d22ca is a C++ container display utility, no new algorithm result.
+- Cornell-Box d10c01c9b21d642fe26dcb2f2603f9fea43e1ecf is third-party rendering reference; pixelator 965a1228cf6c9add1218e0adef73bb6ee230fe7f generic framework README, implementation unresolved. Irontide-tentative 9a3acd479e44db84597fb7a7e2274396c3221d12 RSS port. card-deck-data eb153c4018c42c33d0332b7e9c2b4510f2037af1 and pokemon-tcg-data e0a94acfc0859b91c090b7d9ee13782060183035 data resources, no game-theoretic result.
+- bevy-flatr and bevy-explorer README unavailable; retain unresolved. Zpars was already screened in Batch 25; no duplicate work needed.
+
+20 attempted, 17 nonempty READMEs, one empty and two unavailable. No new paper IDs. No research initiated.
