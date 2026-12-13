@@ -576,3 +576,18 @@ Checkpoint: 20 older names screened, 16 README results, 4 unavailable. No new pa
 - usc17.xml README unavailable; retain unresolved.
 
 Checkpoint: 20 older names screened, 18 README results, 2 unavailable. No new paper IDs. The statutory hierarchy repositories add more source material to Lexguard but do not justify a separate mathematics paper.
+
+
+## Batch 23 — graphics references, phonetic tools and Chinese-language flashcards
+
+2026-12-12 local. No new standalone mathematical paper candidate; phonetic tooling cross-referenced.
+
+- openipa ac8d794331ab403f7bc7784666fbde1f47e31916 is a Latin/French text-to-IPA transcription tool with rule explanations. Potentially useful as a linguistic-engineering reference for Q-067, but no formal phonological transducer, coverage analysis or evaluation corpus is documented in the sampled README.
+- elm-china-char-flashcards f3af6f6abf5202e5609eebc71d76be3790bbe6c6 and rust-china-char-flashcards 868b0f3a7594d9d604c43ff9f3a12e42765d79b5 are successive Chinese-character flashcard prototypes; no learning experiment or spaced-repetition result. chinese-chars-to-json README unavailable.
+- wgpu-rs 904eb4825b6d4bf9799fccf3a6682f6341dc2a5c explicitly moved into the wgpu project; wgpu 12c7459786b5a951f836ce5d816549fa14a76ad9 and Deno 20a0b0aa18d15fc307f0703368dd08a3a2207534, Redox 058a30d8192cbce657625541ad84cf54e7a7bffd and AppFlowy 4ee222140ab978fb994756a87be00c81d1cc56f7 are upstream infrastructure projects, not owner-authored mathematical work.
+- little graphics/media projects: svg-experiments 3afc181fdf6a76ba3b8840fb8d16949eee950f59, Birb Engine b72c2d9047ee080e4fb231d358438a6c63132027, musescore/graphics practice already cross-screened. No computational geometry result.
+- libgen-aria-get 97b6f06a42db14d1446a523e8460c82ec9fa501a, hn-dl bbdf8a7a37b3200bda269d404657cae1add401fa, yt-playlist-todo-list 181b1f73735e4bb37e6f4add7f21ba4673f331ce: download/metadata utilities; no research.
+- language/creative/reference: short-stories e4a1d88e04e38d3d2e4c179eba90f6b70aef2ed9, improve-youtube-settings f7b8be15f27a42abb377f875e6e5522c33e41674, runelite-scala 102c5cad5f845ac8a0433fa9bf7f544aa6ee0fbd, and azeron profile previously screened.
+- Vulkan-Docs, linux, steam-deck-cad, chinese-chars-to-json and us-code-stash README unavailable; remain unresolved.
+
+Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new paper IDs; OpenIPA and Chinese-character data are cross-referenced to the linguistic family rather than treated as discoveries.
