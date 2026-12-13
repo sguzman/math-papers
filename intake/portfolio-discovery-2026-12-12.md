@@ -713,3 +713,14 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - us-code-docs-type README unavailable; retain unresolved, related legal data cluster warrants source followup before closure.
 
 20 attempted, 19 readable README results, one unavailable. Batch 31 backlog and inventory readback verified. No new research initiated. Continue remaining public inventory and prioritize deferred substantive source audits before closure.
+
+
+## Batch 33 — Rust ecosystem references and historical experiments
+
+2026-12-13 local. No new standalone paper IDs.
+
+- External ecosystem/reference READMEs: cronify 6b646af8b189384c3725e9ef9a1f4855ad3e077e (chris13524), bevy_editor_pls c57f88072b19b3ceeadb386f56dddaaa5debc544, nana 809fe6b09929f1a0ae929187d67946b30fc1dba4 (experimental Nushell GUI, attribution not independently checked), blog_os da654e64773a80e5fc08043f5a78f70f926d1e6b (Philipp Oppermann), meilisearch b97a10e7de45711bf533722c96eda101964f73d8, veloren 8ef00450c1da0429e5c30c8885761c47847a76eb, Deedy-Resume-Cover-Letter 0c5bea1933235077f6c40b8489afac3301070cb4, vaultwarden 4a233496be4fab56fd5cfc4779d057273ed005db, flox cd4b9011964ad4394762fdf4a4dd45ba48f9428e, scanmem 432c7646fb8bd4df6ce41464b35ebe0f8b2a143f, ytstudio 2ff89049c53cedf07574d6d0a36b0a3b25b35b40, bevy 6a95c928449a9bba6cd5c92ad333a54f60be4f6b, llama-dl cf4353b4cdb5ea373514db07ec02b8c05ace2607. No upstream results attributed to owner; fork-specific changes not audited.
+- hugo-data 3ddfaad81110732f63e84b2fc2bb51ca18e2b0ca website data; simple-bevy-wasm 3e4152f945fca3a8a32549298a7bdd50e8066302 deployment example; bevy-experiments 0cb7b3464a9249620dc3159e3418f2e782d61488 collection of experiments, substantive contents not established; youtube-transcripts 270e4b0688776229378987ec8c36ebddb3b1e271 Whisper-generated transcription collection, no evaluation result; leetcode-main a1c10b2563a9a410e8e7aa4f7c03901c6566cb4a multilingual programming exercises, not a novel algorithm result.
+- BevyBasics and mueller-report README unavailable. No underlying transcript corpus or personal material retrieved.
+
+20 attempted, 18 readable README results, two unavailable. Batch 32 readback verified. 115 numbered records and at most 113 candidate families. Continue remaining ambiguous names; deferred substantive source audits still required. No new research, drafting or publication.
