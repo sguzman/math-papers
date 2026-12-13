@@ -784,3 +784,16 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - glimpse, God-of-War-Ragnarok, pdf-to-studyv2, system_prompts_leaks README unavailable; retain unresolved.
 
 20 attempted, 16 readable READMEs, four unavailable. Batch 37 backlog/inventory readback verified. No research activated. Next remaining 42 ambiguous public names, then deferred high-value source audits.
+
+
+## Batch 39 — search, reading and data-processing references
+
+2026-12-13 local. No new standalone paper IDs.
+
+- LanternLeaf README 36a9880ca5ab770c4ab07bea18e559fa1540aebf documents sentence-aware synchronized playback, text normalization, chunking and content-hash caching. Direct docs directory inspection reveals architecture, QA and migration reports. Potential supporting implementation to Q-069/Q-065; no formal synchronization result established. Preserve for targeted source audit rather than infer from README.
+- slurp 73b366c616797457cd2bd9c777f2d8f3548fff71 describes configurable chunking and parallel database insertion, historical Q-065 infrastructure, no measured scaling result. gutenberg-rsync 77ef2590cb2bc6e05ccbfc89378a051922174d69 is collection synchronization utility.
+- Reading-List2 README 39143dbae6cd924834415451058249195d9bd5f7 and root directory listing show a substantial third-party distributed systems bibliography (consensus, clocks, snapshots, replication, congestion control, storage). Potential background for Q-065/Q-109, no authorship of those papers attributed and no PDF contents accessed. One notes file and subcollections not inspected.
+- External/reference READMEs: martin 3f06f14eb00717f23ccb75f23472d4970ab856a9 (MapLibre), tvix-depot 212ea668210358939cb2f30ae2edcd3cf7f8beda (TVL), pinokio 13923db6ee2040cd55d1c139d8948e22e946c0fb, Neve 49c805580e543b7e6bee68b2c497d630e69b4e4e, holodeck 23baf8b1b26487955ad097aac3e9b53dbe80fba4, vimini 0e8dc3540d33faa68cf9b854b99e65f4c19ea677, Graphite e5ceda081e889e5e5dc77bdb866f2d83778a52ef, bk 21648eb6be6ed3127c32d2a9dc6bbbbd1d559167, mandown 24021cd55e6c6ab076d8d4cd1dc9e662ab15fe63, Paperion d4defd0f4b4a13c8522a905e5060f042bc0680a1, lexica-ultralegible 9f23e5fc76fe220d97bf7fb813bd3810a1eb4f72, sniffnet d65deebcfd55d5e70e124426fa5433c2e8ee14a8, stract 438f040ceba7cebf160a084dd7d8c8854e5d3fdd, inky 4fcbc0e36168f40f48e5438e2e889175a08a83fc, feedr 6dfa229a6a3dac6191693cfda3df0d7dc9b3fd99. Paperion corpus counts are README claims, not verified metrics; attribution and fork deltas not independently audited. No upstream results attributed to owner.
+- feedrv2 README is empty (e69de29bb2d1d6434b8b29ae775ad8c2e48c5391); substantive scope unresolved.
+
+20 attempted, 19 nonempty README results and one empty. Batch 38 backlog/inventory readback verified. Remaining 22 ambiguous names; preserve deferred high-value source audits. No new research activated.
