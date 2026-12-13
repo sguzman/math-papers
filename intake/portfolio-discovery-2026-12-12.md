@@ -591,3 +591,14 @@ Checkpoint: 20 older names screened, 18 README results, 2 unavailable. No new pa
 - Vulkan-Docs, linux, steam-deck-cad, chinese-chars-to-json and us-code-stash README unavailable; remain unresolved.
 
 Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new paper IDs; OpenIPA and Chinese-character data are cross-referenced to the linguistic family rather than treated as discoveries.
+
+
+## Portfolio checkpoint — 2026-12-13 continuation
+
+- Numbered records: 115 (Q-001 through Q-115, unique and contiguous).
+- Consolidations: Q-113 -> Q-060; Q-114 -> Q-034/Q-035. Current active candidate families: 113, before deeper deduplication.
+- Q-115 is the newest prospective statistical-methodology candidate from historical creator-panel architecture.
+- Public repository inventory: 1,138 unique repository names. 417 have moved beyond the initial metadata-ambiguous state (36.64%); 342 remain metadata-ambiguous; 360 remain metadata-low-priority. Additional unresolved source statuses are tracked separately and must not be mistaken for empty repositories.
+- Batch 23 correction: 16 README results and 4 unavailable, not 15/5.
+- Current batch sequence screened 140 repository names since Batch 14; only Q-115 survived as a new candidate, while several attractive-looking leads were merged or rejected after source/prior-art checks.
+- Next bounded work: continue the remaining 342 ambiguous names, prioritizing formal mathematics, statistical data, algorithm design, scientific computing, and linguistic models. Then review low-priority names in clusters and reconcile private repositories. No papers are being drafted or research campaigns activated.
