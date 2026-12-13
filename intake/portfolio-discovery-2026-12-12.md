@@ -614,3 +614,17 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - translate-with-bert f84fba385de579440e5351ab9fdc4dc984bcd365 explicitly echoes input at prototype stage; fun-with-nllb 59497683650b0a2ce621ca512be016b982454e02 and min-cuda ed225852d49c628761713b1b3c396f67dc98e1b1 placeholders; sql.toml bc59be4ca581faf2231197ae2b57029c982b190b minimal schema description. Parallel-surreal repository description says data import, README unavailable. Both metadata-only cases retained separately.
 
 20 names attempted, 18 README results and two metadata-only followups. No new candidate. Current checkpoint supersedes earlier interrupted turn; 115 numbered records, 113 candidate families before further deduplication. Next prioritize remaining ambiguous names with plausible research contents. No active research or drafting.
+
+
+## Batch 25 — legacy linguistic resources, compression ports and governance
+
+2026-12-12 local. No new paper IDs.
+
+- Zpars README 451a3ab0d848ef21aaf768aeaf965f1b4c7d315d and docs/docs.md be2e9317eba6533cbac09af7041fb64ec17dd8e1 (first 100 lines) establish a compatibility-first Rust port of ZPAQ, using the original C++ implementation as reference. No distinct compression algorithm or mathematical result demonstrated. Cross-reference existing IntegraX and Q-039; tests not replayed, full codec not audited.
+- Software-philosophy README 312c7d5918e15185e9350acd0683fb2d4603f975 and ARCHITECTURE.md 0fea6f52a65f2bbc2b845ebdba93651bcc34dc8f: explicit authority, typed prompt transitions, durable state, evidence and continuity contracts. Cross-reference Q-049/056/065/071; normative doctrine rather than formal theorem.
+- Quack-check 3e8fd37dbb19feaf312908a291a2402fdc8a8135: deterministic PDF routing using quality heuristics, chunk planning and audit trails. Related Q-071, no validated classifier performance. Fathrs af4e7d1a53aa3207397573bffe8dce77ffc59158 is declarative filesystem deployment, not proof of transactional correctness.
+- Linguistic references: english-words 079af7a9cb604f89705079be82da794ac879637c, English-to-IPA cb8e37113ffa66e2546181ddd2c23cff3c5380a4, ipa-dict 19392ec5ebffa616a575d27dc9c12642511928ba, anki-major-system 6c9ba62919f52725463fe6be2d297be72fb52020, wordlist-data f29dce36bb1473cb8d9f1be9a6620fbad7d30b3e. Dictionary/transcription resources or mnemonic materials, not original linguistic results. Related Q-067/093.
+- harvard_notes 550de614593f9fd0f865d6b3dde3285ecd89ed8d confirmed fork of dongryul-kim/harvard_notes by repository metadata; external mathematical course notes, no attribution to owner.
+- External implementation/reference READMEs: sandbox 018faf9b9512c907debda893e8c6ca519e4b447b, ox c281ac6b078914e844d255a6fcdaa1b539143aaa, pier 7497772d864463ba917f63e9ad4130c4b9da9d2f, opossum 0feb7c3ae9bc08084375264521e19bda38352074, saltwater f2ed4bfd0faece48bc23ebe4c9325b40d13b30a2, plastic f63ddaf60ed0f4e44d949fcd8ae0253cdf7e6f13. Rusch 15fbf024a0df51dc27da2710ca27ddbdb29ceb83 is a Scheme interpreter; no original semantics result evident, attribution not established. Skanuvaty eadb5922ac60ede075b1ebe84643430925baadc9 is a network utility, no mathematical research claim. la-county-mapdata 1016b8acec459592f6c6ac4e2bbd078c5ed9e9d3 is mapping infrastructure; after-school-worksheets 8ac89e5708c0a0f3e96200e1203760d401c0578d educational materials.
+
+20 additional README results, no unavailable in this tranche. Prior Batch 24 persistence verified. Next remaining ambiguous data/graphics/learning clusters. No new research, drafting or publication.
