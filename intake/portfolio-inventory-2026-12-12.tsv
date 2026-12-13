@@ -27,7 +27,7 @@ RxjsKeydownTillKeyup	master	not-marked-archived	implementation-readme-triage
 Rxjs2dBox	master	not-marked-archived	implementation-readme-triage
 JSnake	master	not-marked-archived	implementation-readme-triage
 PapersRead	master	not-marked-archived	reference-readme-triage
-GPeaSy	master	not-marked-archived	metadata-unresolved
+GPeaSy	master	not-marked-archived	implementation-description-triage
 LeetCodeScala	master	not-marked-archived	educational-readme-triage
 Angular2InlineBlockCalendar	master	not-marked-archived	implementation-readme-triage
 HackerRankSolutions	master	not-marked-archived	educational-readme-triage
@@ -108,7 +108,7 @@ GoDataMassager	master	not-marked-archived	minimal-readme-unresolved
 ScraperJS	master	not-marked-archived	metadata-low-priority
 WatchScraper	master	not-marked-archived	metadata-low-priority
 GoWatchScalajs	master	not-marked-archived	minimal-readme-unresolved
-Ionime	master	not-marked-archived	metadata-unresolved
+Ionime	master	not-marked-archived	implementation-description-triage
 StreamLordScraper	master	not-marked-archived	metadata-low-priority
 AnimeJolt	master	not-marked-archived	minimal-readme-unresolved
 joltjs	master	not-marked-archived	minimal-readme-unresolved
@@ -292,7 +292,7 @@ rust-youtube-stats-proxy	master	not-marked-archived	metadata-low-priority
 awesome-sec-talks	master	not-marked-archived	metadata-low-priority
 rust-docker-static-binary	master	not-marked-archived	metadata-low-priority
 rust-web	master	not-marked-archived	metadata-low-priority
-rocket	master	not-marked-archived	metadata-unresolved
+rocket	master	not-marked-archived	educational-readme-triage
 rust-youtube-serverless	master	not-marked-archived	metadata-low-priority
 openfaas-rust-template	master	not-marked-archived	metadata-low-priority
 pguint	master	not-marked-archived	metadata-low-priority
@@ -307,7 +307,7 @@ test-repo	master	not-marked-archived	metadata-low-priority
 test-tcp-server	master	not-marked-archived	metadata-low-priority
 test-tcp-client	master	not-marked-archived	metadata-low-priority
 test-tokio-tcp-server	master	not-marked-archived	metadata-low-priority
-crunchbase-data	master	not-marked-archived	metadata-unresolved
+crunchbase-data	master	not-marked-archived	reference-readme-triage
 data-scientist-roadmap	master	not-marked-archived	reference-readme-triage
 data-science-blogs	master	not-marked-archived	reference-readme-triage
 awesome-public-datasets	master	not-marked-archived	metadata-low-priority
@@ -359,7 +359,7 @@ openlibrary-dump-to-postgresql	master	not-marked-archived	metadata-low-priority
 openlibrary-dump-to-postgresql-rust	master	not-marked-archived	metadata-low-priority
 sqlite-to-git	master	not-marked-archived	implementation-readme-triage
 python-build-url-from-csv-dump	master	not-marked-archived	metadata-low-priority
-xdo2l	master	not-marked-archived	metadata-unresolved
+xdo2l	master	not-marked-archived	implementation-description-triage
 asmshell	master	not-marked-archived	implementation-readme-triage
 simple-example-linux-kernel-module	master	not-marked-archived	metadata-low-priority
 easygui-test	master	not-marked-archived	metadata-low-priority
@@ -483,8 +483,8 @@ wgpu-rs-test	main	not-marked-archived	metadata-low-priority
 learn-wgpu	master	not-marked-archived	metadata-unresolved
 quick-search-engine	main	not-marked-archived	metadata-low-priority
 python-opengl-examples	main	not-marked-archived	metadata-low-priority
-blog	main	not-marked-archived	metadata-unresolved
-vocadata	master	not-marked-archived	metadata-unresolved
+blog	main	not-marked-archived	historical-source-sample
+vocadata	master	not-marked-archived	root-directory-triage
 flashcard-data	main	not-marked-archived	implementation-readme-triage
 my-data	main	not-marked-archived	data-infrastructure-readme
 love-lua-snake-game	main	not-marked-archived	metadata-low-priority
@@ -569,7 +569,7 @@ libgen-nonfiction-dump	main	not-marked-archived	metadata-low-priority
 rust-libgen-nonfiction-data-clean	main	not-marked-archived	implementation-readme-triage
 rust-project-template	main	not-marked-archived	metadata-low-priority
 yew-svg-example	master	not-marked-archived	metadata-low-priority
-chinese-chars-to-json	main	not-marked-archived	metadata-unresolved
+chinese-chars-to-json	main	not-marked-archived	implementation-description-triage
 do-i-understand-linear-algebra-done-right	main	not-marked-archived	learning-readme-triage
 short-stories	main	not-marked-archived	implementation-readme-triage
 yt-playlist-todo-list	main	not-marked-archived	implementation-readme-triage
@@ -596,7 +596,7 @@ moby-dick-ebook-json	main	not-marked-archived	metadata-low-priority
 py-rss-aggro	main	not-marked-archived	metadata-low-priority
 bun-rss-repo	main	not-marked-archived	metadata-low-priority
 us-code-stash	main	not-marked-archived	metadata-unresolved
-us-code-docs-type	main	not-marked-archived	metadata-unresolved
+us-code-docs-type	main	not-marked-archived	implementation-description-triage
 bun-aria-rss	main	not-marked-archived	metadata-low-priority
 rust-youtube-rss-cached	main	not-marked-archived	metadata-low-priority
 youtube-rss	main	not-marked-archived	metadata-low-priority
@@ -796,7 +796,7 @@ rust-rpxy	develop	not-marked-archived	reference-readme-triage
 la-county-mapdata	main	not-marked-archived	data-infrastructure-readme
 Math-Books	master	not-marked-archived	reference-source-triage
 harvard_notes	master	not-marked-archived	reference-readme-triage
-library--	master	not-marked-archived	metadata-unresolved
+library--	master	not-marked-archived	reference-readme-triage
 Interesting-Things-on-GitHub	master	not-marked-archived	reference-readme-triage
 popcorn-desktop	development	not-marked-archived	reference-readme-triage
 v0-system-prompts-and-models	main	not-marked-archived	reference-readme-triage
@@ -870,7 +870,7 @@ npmlock2nix	master	not-marked-archived	metadata-low-priority
 ebook-extract	main	not-marked-archived	metadata-low-priority
 pdf-to-audio-study	main	not-marked-archived	metadata-low-priority
 whisperX	main	not-marked-archived	reference-readme-triage
-pdf-to-studyv2	main	not-marked-archived	metadata-unresolved
+pdf-to-studyv2	main	not-marked-archived	root-directory-triage
 system_prompts_leaks	main	not-marked-archived	metadata-unresolved
 Game-Cheats-Manager	main	not-marked-archived	metadata-low-priority
 botw-editor	master	not-marked-archived	metadata-low-priority
@@ -990,7 +990,7 @@ bulk-merge	main	not-marked-archived	implementation-readme-triage
 fiction-stuff	main	not-marked-archived	metadata-unresolved
 flatfekt	main	not-marked-archived	implementation-readme-triage
 marginalia	main	not-marked-archived	implementation-readme-triage
-sal-wiki	main	not-marked-archived	metadata-unresolved
+sal-wiki	main	not-marked-archived	historical-source-sample
 pollstats	main	not-marked-archived	implementation-readme-triage
 woven	main	not-marked-archived	implementation-readme-triage
 backster	main	not-marked-archived	methodology-first-pass
