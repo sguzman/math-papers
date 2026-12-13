@@ -531,3 +531,18 @@ Checkpoint: 20 older names screened, 19 README files available. No new paper IDs
 - crunchbase-data and mongodb-json-files README unavailable; both remain unresolved.
 
 Checkpoint: 20 older names screened, 18 README results, 2 unavailable. No new paper IDs. Q-115 remains the sole statistical candidate from this group of legacy YouTube collectors; the older collector code alone does not establish a usable longitudinal sample.
+
+
+## Batch 20 — text statistics, grammar experiments and archive utilities
+
+2026-12-12 local. No new standalone mathematical paper candidate; one linguistic-statistics antecedent cross-referenced.
+
+- tally-letters bfa883db2cc0d66dd5dd3d7f21b8567a9afec545: small grammar-experiment collection measuring lexeme length, pattern frequency and length-weighted pattern strength. This is a heuristic exploratory metric, not a validated grammar statistic. Cross-reference Q-067 and the linguistic/computational language families; a future paper would need formal invariance properties, corpus controls and predictive value beyond standard n-gram/lexical-frequency baselines.
+- python-protobuf-journal 6668b078f764ff53f578675e786982eb1508e6f0 and rust-protobuf-journal 9c8d203052793c287c8f5d96842521dcffc783bf: timestamped protobuf journal formats; no temporal-logic result. sqlite-to-git b9cd256ed5f650f0df02407ade43c636d87ae2a1: database export/versioning utility.
+- enum-filepaths 5416199bbc9b1aaa2a9dadb41134a2a99a80031d, hylang-evernote-exporter 74f0781565805f1e400270bfe7568b76b0775554, asmshell 49a6b6a9143f7d7a2cb4757fde8723e355b4052a: file enumeration, data extraction and assembler/emulator utility; no mathematical research.
+- epy b2dc4bae9344cfb940c0f82be3cfff5843594e82 and castero 8306e0f0730468a7464adfca49e1a549d7a24ba3 are upstream ebook/podcast applications; eng-practices 6d1944f2b5d0cebba8c235a4d9863652e1b72c88 is Google's external engineering-practices documentation; 30-days-of-elixir 6f0ce9d5875a7103295bd1b06bad474be7c4bbcb and ReactNativeKatas 02ca59db0cdc4cecdc398443b75a85da15864eb3 are learning exercises.
+- runelite 26abeb39f529818be8b3da02c31313c4737cb8b6 and osrsbox-db 8349bf88b3593632b1ccc2800467390c86298189 are external game-client/data projects; gentoo 3fba93c3da83562dd920e604e4d95d901334ef4c is installation scripts; sites-to-read 49f3ecdeed12933b94d0f22a5a742c5ff2693848 is a research/reading bookmark list, not authored research.
+- govinfo-combined-pdfs 2ac8c955509bb0a8bac5dfd689b454ef9d77aea2 and govinfo-opml 9f950386749b9b2d692a4595d127a316c8f25bac are public-document collection/organization utilities.
+- xdo2l and lua_missions README unavailable; remain unresolved.
+
+Checkpoint: 20 older names screened, 18 README results and 2 unavailable. No new paper IDs; tally-letters is cross-referenced into Q-067 rather than inflated into a separate candidate.
