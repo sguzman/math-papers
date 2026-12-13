@@ -675,3 +675,16 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - AmericanDadEps, UberDL and BindingGoogleMaps README unavailable; retain unresolved.
 
 20 attempted, 17 README results, three unavailable. No new paper IDs. Batch 28 backlog and inventory readback verified. Next remaining old application cluster; all candidates parked.
+
+
+## Batch 30 — legacy Scala web and collection tools
+
+2026-12-13 local. No new standalone paper IDs.
+
+- HtmlCondenser 45dd5abad5c9182d50372afa8a7f4a7e72ab68fc describes removing script/style nodes and minifying HTML for caching. Related historical compression preprocessing to Q-005/Q-039; not lossless unless removed information is retained, no measured compression or novel algorithm established.
+- UberJSData fe502b8db9cc86d8af4e406d4b5d8c14921e7757 is pickup-data publishing infrastructure; UberCookie 821bbeafe9441bce9001778c5ce6d3dced3b23fa has a mismatched UCSB GOLD wrapper description. No actual trip records or authentication material inspected.
+- scalajs-ionic-starttabs 23005f43163b70550ef100640ee81e087711fe10 is an external starter template; MillScala.js 012306caac7131ad39fffb359cbff17c6e920f63 a toolchain experiment; Watch.scala 1ebc72706b8c339125e3400cbec94ef2ca227ca5 a website rewrite; GoWatchAng b4e77d24dd13f7944c9c253a676031e41cf97b93 generic scaffold; GoWatchPage 6890e7ea1d10b279c3306b89320aca67d8216717, GoJS 8de0ad3b0ea83a9cfd67f3348f8132d58c76fe0b and showrepo 5f1521194ed7831f7b920d7ea4c7ef166247a4bd hosting/collection descriptions.
+- Minimal badge-only documentation: ExtractHTMLLinks df8959805d06b0bf39e8c1d434925b901d73a678, RedditParseURLS 3767d3c59926c0f5b70b5e42ca241d7c5c808912, BindingScalaUberLogin e37b07d9c6c8339a7368990ea9e6d343ff278e37, LeetHarvest c3cd6282773b271abc1163f08d3f0ab013ab8eb8, GoWatchScalajs 26a0d1e4e5cfedfb53395f86e0d1b5ced07a1b4f, AnimeJolt 3a25fcb6b9c26f37b727ca137f3d7dc4436b054f, joltjs c76e35438d1b1449b6b3e03956868b67363eaba2. tabbingfun has the identical joltjs README blob; code equivalence not established. Retain substantive scope unresolved.
+- GoWatch and Ionime README unavailable.
+
+20 attempted, 18 README results, two unavailable. Batch 29 readback verified. No new research; next historical archive cluster.
