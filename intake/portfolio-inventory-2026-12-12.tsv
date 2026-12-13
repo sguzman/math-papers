@@ -78,9 +78,9 @@ Binding.scalaSpinner	master	not-marked-archived	implementation-readme-triage
 Binding.Scala-Repeater	master	not-marked-archived	implementation-readme-triage
 ScaladinExample	master	not-marked-archived	metadata-low-priority
 GoldMiner	master	not-marked-archived	data-infrastructure-readme
-AmericanDadEps	master	not-marked-archived	metadata-unresolved
-UberDL	master	not-marked-archived	metadata-unresolved
-BindingGoogleMaps	master	not-marked-archived	metadata-unresolved
+AmericanDadEps	master	not-marked-archived	implementation-description-triage
+UberDL	master	not-marked-archived	implementation-description-triage
+BindingGoogleMaps	master	not-marked-archived	implementation-description-triage
 UberCookie	master	not-marked-archived	minimal-readme-unresolved
 UberJSData	master	not-marked-archived	data-infrastructure-readme
 UberDump	master	not-marked-archived	metadata-low-priority
@@ -100,7 +100,7 @@ showrepo	master	not-marked-archived	data-infrastructure-readme
 GoAnimeScrape	master	not-marked-archived	metadata-low-priority
 videotemplate	master	not-marked-archived	metadata-low-priority
 GoScalaScraper	master	not-marked-archived	metadata-low-priority
-GoWatch	master	not-marked-archived	metadata-unresolved
+GoWatch	master	not-marked-archived	implementation-description-triage
 GoWatchAng	master	not-marked-archived	scaffold-readme-triage
 GoWatchPage	master	not-marked-archived	data-infrastructure-readme
 GoJS	master	not-marked-archived	data-infrastructure-readme
@@ -149,7 +149,7 @@ it-eb.com	master	not-marked-archived	minimal-readme-unresolved
 ScrapeContent	master	not-marked-archived	metadata-low-priority
 ScrapeContentFeeder	master	not-marked-archived	metadata-low-priority
 fresh-pages	master	not-marked-archived	minimal-readme-unresolved
-fresh-pages-snapshot	master	not-marked-archived	metadata-unresolved
+fresh-pages-snapshot	master	not-marked-archived	root-directory-triage
 travis-test	master	not-marked-archived	metadata-low-priority
 pages	master	not-marked-archived	minimal-readme-unresolved
 page-silo	master	not-marked-archived	minimal-readme-unresolved
@@ -176,8 +176,8 @@ gather-it-eb	master	not-marked-archived	minimal-readme-unresolved
 feedly-subdomains	master	not-marked-archived	metadata-low-priority
 rusty-books	master	not-marked-archived	metadata-low-priority
 dftba.com-subdomains	master	not-marked-archived	metadata-low-priority
-binrev-201	master	not-marked-archived	metadata-unresolved
-binrev-101	master	not-marked-archived	metadata-unresolved
+binrev-201	master	not-marked-archived	root-directory-triage
+binrev-101	master	not-marked-archived	root-directory-triage
 DWD-Sample-Readme	master	not-marked-archived	reference-readme-triage
 thecrashcourse-subdomains	master	not-marked-archived	metadata-low-priority
 The-Planetary-Assault-System	master	not-marked-archived	benchmark-attribution-unresolved
@@ -314,7 +314,7 @@ awesome-public-datasets	master	not-marked-archived	metadata-low-priority
 data-science	master	not-marked-archived	reference-readme-triage
 bruteforce-database	master	not-marked-archived	data-infrastructure-readme
 book-scraper	master	not-marked-archived	metadata-low-priority
-mongodb-json-files	master	not-marked-archived	metadata-unresolved
+mongodb-json-files	master	not-marked-archived	reference-readme-triage
 Google-IPs	master	not-marked-archived	data-infrastructure-readme
 insert-pantheon-data	master	not-marked-archived	data-infrastructure-readme
 coq-irrat2	master	not-marked-archived	learning-readme-triage
@@ -380,7 +380,7 @@ dart_koans	master	not-marked-archived	metadata-low-priority
 Objective-C-Koans	master	not-marked-archived	metadata-low-priority
 fp-course	master	not-marked-archived	reference-source-triage
 30-days-of-elixir	master	not-marked-archived	reference-readme-triage
-lua_missions	master	not-marked-archived	metadata-unresolved
+lua_missions	master	not-marked-archived	educational-readme-triage
 MongoDB_Koans	master	not-marked-archived	metadata-low-priority
 reactjs_koans	master	not-marked-archived	metadata-low-priority
 gnu_smalltalk_koans	master	not-marked-archived	metadata-low-priority
@@ -480,7 +480,7 @@ MathWhiteBoard	main	not-marked-archived	historical-readme-crosswalk
 top-1000000-domains	master	not-marked-archived	data-infrastructure-readme
 hello-world-haskell	main	not-marked-archived	metadata-low-priority
 wgpu-rs-test	main	not-marked-archived	metadata-low-priority
-learn-wgpu	master	not-marked-archived	metadata-unresolved
+learn-wgpu	master	not-marked-archived	reference-source-triage
 quick-search-engine	main	not-marked-archived	metadata-low-priority
 python-opengl-examples	main	not-marked-archived	metadata-low-priority
 blog	main	not-marked-archived	historical-source-sample
@@ -513,7 +513,7 @@ language-study	main	not-marked-archived	reference-readme-triage
 bamboo-scrape	main	not-marked-archived	metadata-low-priority
 american-sign-language-gif	main	not-marked-archived	data-infrastructure-readme
 awesome-python	master	not-marked-archived	metadata-low-priority
-steam-deck-cad	master	not-marked-archived	metadata-unresolved
+steam-deck-cad	master	not-marked-archived	reference-readme-triage
 musescore-gymnopedie	main	not-marked-archived	implementation-readme-triage
 blender-fun	main	not-marked-archived	implementation-readme-triage
 lets-get-arrested	master	not-marked-archived	reference-readme-triage
@@ -531,7 +531,7 @@ inkscape-recreate-anime-scene	main	not-marked-archived	implementation-readme-tri
 py-rust-code	main	not-marked-archived	implementation-readme-triage
 mathematica-us-code	main	not-marked-archived	implementation-readme-triage
 us-code-xml-dump	main	not-marked-archived	metadata-low-priority
-usc17.xml	main	not-marked-archived	metadata-unresolved
+usc17.xml	main	not-marked-archived	root-directory-triage
 wasm-rust-example-game	main	not-marked-archived	metadata-low-priority
 spacemacs	develop	not-marked-archived	reference-readme-triage
 multiplication-order-svg	main	not-marked-archived	learning-readme-triage
@@ -557,9 +557,9 @@ os-tutorial	master	not-marked-archived	metadata-low-priority
 rust-os-dev-example	main	not-marked-archived	metadata-low-priority
 webgl-examples	gh-pages	not-marked-archived	metadata-low-priority
 try-out-webgl	main	not-marked-archived	metadata-low-priority
-Vulkan-Docs	main	not-marked-archived	metadata-unresolved
+Vulkan-Docs	main	not-marked-archived	reference-source-triage
 nbodysim	master	not-marked-archived	reference-readme-triage
-linux	master	not-marked-archived	metadata-unresolved
+linux	master	not-marked-archived	reference-readme-triage
 yew-trunk-minimal-template	master	not-marked-archived	metadata-low-priority
 svg-experiments	main	not-marked-archived	implementation-readme-triage
 AppFlowy	main	not-marked-archived	reference-readme-triage
