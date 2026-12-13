@@ -882,3 +882,40 @@ One new Q ID; 119 numbered records, at most 117 provisional Q families under pri
 Additional source checks: ZET-0017 PROBLEM.md f7af41d53b2d61e4fe0d17c76b7b79cc9f732849 confirms Q-046 order encoding versus noncommutative concatenation distinction; ZET-0051 PROBLEM.md 99ccbb6ed7fbf658f4baa7b54c276c7eb0acf170 confirms Q-067 candidate typed context semantics, not validated empirical results. ZET-0038 already treated as low-priority Q-071 methodology, no separate ID. No new mathematical work undertaken.
 
 Two new prospective Q IDs (121 numbered records, at most 119 distinct families under earlier convention before final legacy reserve crosswalk). Inventory unchanged. Next: finish targeted full-text essay comparisons, then reconcile legacy reserve and outstanding public source gaps; determine privacy-safe private-source disposition separately. No upstream edits, publication or research activated. All PARKED.
+
+
+## Batch 46 — complete legacy reserve crosswalk
+
+2026-12-13 local. Batch 45 backlog readback verified (121 numbered Q records; previous upper-bound convention 119 Q families). Reopened the entire legacy [FUTURE-MANUSCRIPTS.md](FUTURE-MANUSCRIPTS.md), blob bdb9f319a6816074514c1a16295287dd821d05f2, and compared all 22 R entries with the Q register. Stable R identifiers and original pinned sources remain intact. Do not add Q aliases for existing R entries merely to increase count. This is a registry crosswalk, not a final novelty or editorial decision.
+
+| Legacy ID | Current disposition | Reason / canonical follow-up |
+|---|---|---|
+| R01 | Retain R01 | Theta-null strong-dual synthesis and zero-jet profiles are distinct from Q-090/Q-091 operator-domain questions; compare released Zetral P02/P05/P06A before commission. |
+| R02 | Retain R02, potential consolidation | Non-L2 endpoint-cleared Sonine distribution and conditional Hardy quotient are distinct earlier results from Q-090/Q-091's generic deficiency/trace and coupled range questions. Consider combined operator-domain paper only after claim-level overlap review. |
+| R03 | Retain R03 and existing forthcoming identity integrax-arithmetic-description-length | Actual enwik9 factor-root costs and exact archive results are not Q-003 Factral's synthetic concatenation study. Compare R15/R17 and Q-103, preserve existing gate. |
+| R04 | Q-005 | Same C03 grammar-compression counterexamples and first-rule cost barrier. |
+| R05 | Q-087 | Historical B06 draft and migrated Stellix constructive results; Q-088/089 are distinct companion tracks. |
+| R06 | Q-004 | C01 parity-word admissibility and historical corrections; possible joint note with Q-005. |
+| R07 | Q-092 / existing gated P16 | Same certification program; Q-092 adds source-to-transformed-certificate audit, not a second publication commitment. |
+| R08 | Q-016 | Same existing nested quadrature expository manuscript. |
+| R09 | Q-022 | Same ZET-0068 campaign A allocation and observation results. |
+| R10 | Q-017 | Same ZET-0071 fixed-kernel research, Q-017 extends to B; Q-018 is subsequent C/D theoretical family. |
+| R11 | Q-021 | Same historical iterated-function-algebra manuscript and counterexample ledger; Q-009 is later coefficient study. |
+| R12 | Q-049 historical antecedent | Truth as Process essay, not independently a mathematical paper; retain original as essay evidence, do not interpret as a halting-theorem refutation. |
+| R13 | Retain R13 | Erdős #7 composite-fiber CRT capacity bound, reconfirmed Batch 44; not Q-119 (#708). |
+| R14 | Retain R14, low priority | Erdős #647 finite-window construction gap, reconfirmed Batch 44; may be too elementary for standalone publication. |
+| R15 | Retain R15, conditional engineering genre | IntegraX verified codec benchmark history, distinct from R03 factor-root result; may not qualify as mathematical manuscript. |
+| R16 | Retain R16 | Whole-integer factor exclusion tests on fixed base/Lucas families; distinct from factor prediction Q-017 and reuse R03. Bounded negative evidence only. |
+| R17 | Retain R17 as consolidation-only reserve | Cross-campaign representation costs may fold into R03/R15 or existing exponential paper. Do not automatically count as independent manuscript. |
+| R18 | Retain R18, conditional standalone | Relative-metric and moving-block transfer obstructions, distinct from Q-090/Q-091 and Q-092; compare released P03/P11/P13A and planned supporting appendix. |
+| R19 | Q-012 | C04 completed results supersede older metric-only checkpoint. |
+| R20 | Q-014/Q-015, with Q-013 as separate extension | Historical absorbing map/selector/stopping-time approach developed into later operator and residual results; no third duplicate historical family. |
+| R21 | Q-048 | ZET-0079 conditional operators already preserved as subtrack. |
+| R22 | Q-073 | Same DNA storage engineering concept; only a substantive coding/error result would justify mathematical paper. |
+
+Direct pinned Zetral source evidence refreshed:
+- R01 [HP03-62.189](https://github.com/sguzman/zetral/blob/fb90958c11cb50605d7df77a865f9ff3dfd4c89b/research/operators/HP03-62-tempered-null-strong-synthesis.md) blob b4f7963a8f25183772e90228e790abda127a1b82 reports strong-dual approximation of tempered null distributions by compact frequency cutoffs and finite jets at real Xi zeros; [HP03-62.194](https://github.com/sguzman/zetral/blob/fb90958c11cb50605d7df77a865f9ff3dfd4c89b/research/operators/HP03-62-complex-polynomial-zero-jet-profile.md) blob bdf9ab976cfa7088aa4ff080408b86098c282b4e reports absolute stepwise and strong truncation convergence for polynomially bounded fixed-order complex zero jets, weighted step bound and expanding-window residual. These are separate restricted classes; neither establishes full theta-null synthesis or RH.
+- R02 [HP95-155](https://github.com/sguzman/zetral/blob/fb90958c11cb50605d7df77a865f9ff3dfd4c89b/research/operators/HP95-155-burnol-sonine-hypothesis-audit.md) blob ec18e1e5e53f2b3b8d2ac5fdc6f4261894a9a957 states the non-L2 obstruction conditional on recorded operator facts; it distinguishes distributional Sonine support from Burnol's L2 hypotheses. No general Sonine impossibility.
+- R18 [C93](https://github.com/sguzman/zetral/blob/fb90958c11cb50605d7df77a865f9ff3dfd4c89b/research/CAMPAIGN-93-CLOSURE.md) blob 9db5d7f60b06626ac7946f719c125c0415b2f8ce and [C94](https://github.com/sguzman/zetral/blob/fb90958c11cb50605d7df77a865f9ff3dfd4c89b/research/CAMPAIGN-94-CLOSURE.md) blob 19f8a604a9aacdb3134bcf38499c3abf4dc000f8 explicitly close the sufficiency audits, not the underlying Prime–Weil problem. Abstract countermodels show relative metric degeneration and nonvanishing Schur coupling; no actual zeta-gap counterexample, arithmetic transfer estimate or operator limit.
+
+Thirteen legacy entries crosswalk to existing Q records; nine retain separate R identifiers (including one consolidation-only entry and an existing forthcoming record). 121 Q records unchanged; 119 is the prior Q-family provisional upper bound, not a total across R and Q or a verified distinct-publication count. Avoid summing the registers as if disjoint. No new research or source replay, no reclassification of the public catalogue. Next: finish selected historical essay comparisons and bounded unresolved-source audit, then consolidate public inventory and address private-source destination separately. All PARKED.
