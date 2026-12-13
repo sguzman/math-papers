@@ -724,3 +724,16 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - BevyBasics and mueller-report README unavailable. No underlying transcript corpus or personal material retrieved.
 
 20 attempted, 18 readable README results, two unavailable. Batch 32 readback verified. 115 numbered records and at most 113 candidate families. Continue remaining ambiguous names; deferred substantive source audits still required. No new research, drafting or publication.
+
+
+## Batch 34 — graphics, machine-learning references and reading archive
+
+2026-12-13 local. No new paper IDs.
+
+- Confirmed upstream forks by repository metadata: shadertoy db26a5afa99d884f329029629f344f4450a96731 (reindernijhoff/shadertoy), ShadertoyHarness 0ce68486b294dc6f4f85b387214d4aed5fcffc5f (Atrix256/ShadertoyHarness), bevy_shadertoy_wgsl 9a76cd3f8cabb92cf3890e64bf2ee82bfcf178d8 (eliotbo/bevy_shadertoy_wgsl), minesweeper-v 50b064b97b7cdd95e6b3048d5e6c3da0916e74ba (ali-furkan/minesweeper-v). No original mathematical results attributed; fork-specific changes not audited.
+- Other external/reference README material: bevy_fps_controller 5d19c2ef1ddf5a4cc59e7745ecf4b999a1504e3f, EpicGraphQL 615915e076fe0073d7df01a202bc689996ece15b, yolov7 3d7af230c4a7906d8ac1a891458fec2207e4a2a0, FastChat 9f9c62ea0b1ea10db15552770746a4c63a8a14aa, play.core 4f91c9796dc29432086364114ef1e5cac24fa390, learn-opengl-rust ffda916debbcaf408640aefdf189ef734952025b, twitter-watch 3c9f94c8979ce6cbed35262f8ae96c7c7c900ca7, binutils-gdb 1db016ed6dda3fa0a5d35f505cd5910366917edc and Yuzu 9cc97f0d358cbae32434b26d50e3f8995a371f70. No upstream results attributed to owner.
+- reading-list b38b81587b51fdf2cd30085d3a5dafddb3bfae3c and actual data/math.md bdc2eba260f9c11636c95c5c6074e14d7e7cadba contain 19 bibliographic entries, no manuscript or research results. Useful background only; not evidence of reading or mastery.
+- productive-software 784014c6a36624d09edb25559544d0f8caa539eb software recommendations; youtube-rust 3c1f7caa4bcf73b78d00af6fea0561cee789f13f collection/cache infrastructure related to Q-115. battlefield-2042-internal-sdk 4db854725c1d7d33c8b804ba94f2ce2b35dba1d6 is incomplete game tooling, attribution not established. findmyfrens ed256f2a87b769a1505fb3cc7dfe26190b6d5011 tracking utility; metadata says nonfork, which does not establish authorship. No network analysis result established, no underlying account data retrieved.
+- home-lab and rusty-youscrubber README unavailable.
+
+20 attempted, 18 readable README results and two unavailable. Batch 33 backlog and inventory readback verified. No new research activated. Deferred substantive source audits remain required.
