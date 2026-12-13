@@ -502,3 +502,16 @@ Checkpoint: 114 numbered records retained for provenance, but Q-113 merged into 
 - rust-hash-incro README unavailable; remains unresolved.
 
 Checkpoint: 115 numbered records, with Q-113 and Q-114 consolidated into existing families, leaving 113 active candidate families pending deduplication. The previous two historical batches yielded 31 readable READMEs and 9 unavailable; correction to Batch 16's count. This batch screened 20 names: 19 README results, 1 unavailable, and 2 duplicate README pairs. The historical metadata inventory remains a broad lead list, not proof that every repository contains authored research.
+
+
+## Batch 18 — older scraping, infrastructure and reference repositories
+
+2026-12-12 local. No new standalone mathematical paper candidates.
+
+- fun-with-html5-parsing ec5aa979dddae320756dc9f76cae38961d5c848f and grinliner 0762383798637ad92b376fe5f363de8451f8aec0: parser/inliner experiments; inliner 6601e9e7cfafe424352a2dc6c8f7330f651dde8b is upstream Node project.
+- rls 72aa8245c27b3da3bbfdb7d81619cb39861db859, rust-4chan 3cd9a75cd2910f0e8e7aeee68da959dd867fa714, Dbase_Channel_Grab dbdd0965267545f88acd7a3b82a7a6e1adad3bd6, angel-startups c5b143678f0a2d4e19071e964d528b658dffca24, youtube-vids 1db6a6a4b10d0e5e02fa5e25e48a5f27b225c3ee, mason-gather 3f18a0d7f8da34f2815869725eb4d2fc0851a24e, parse-shopify c09f5e5cd96a14c24e00f89c1bc3efd4270ddde8: scraping, metadata retrieval and data gathering, without a documented statistical analysis.
+- cvelist 29c421077e6cf3137770a6a68a13af77a5881d9d is an external CVE data project; rust-cross 8fc41ada7b50af0c6434d4543a552695b3b7d30e is upstream cross-compilation documentation; req c41d5ae02d2bbcd76e21aa01ba147d5fe480b452 is an external Go HTTP client; none are owner-authored research.
+- Shrine 0aae5d8d66d5f02ea2bfbad9320fd2cb106e6c4a is a TempleOS distribution; angular-calculator a6c0a7fc53332b03ec1f622eee941a2107a4ed8c a generated calculator frontend; asmttpd 906da8a8dacba38f8b4b1b4c0ed2d18aebf12170 an assembly web server; c---base-project 75c26c153fb28c33e5c8b81b038f5195c96174e7 a template; rust-sccache 1951e8e6970876ef387f8f9694c12bd13a1f7ccb a build-cache container; LeetCodePython b883a13d07e8230c6b8cd4342f13aca5be35ff83 a problem-solution archive. No novel mathematical claims.
+- rocket README unavailable and remains unresolved.
+
+Checkpoint: 20 older names screened, 19 README files available. No new paper IDs. YouTube-related collection tools cross-reference Q-115 but do not provide a verified longitudinal dataset. The older archive remains large; next prioritize math/logic/formal-methods and quantitative-data repositories over generic app scaffolds.
