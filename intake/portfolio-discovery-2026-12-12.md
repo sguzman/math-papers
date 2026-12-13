@@ -561,3 +561,18 @@ Checkpoint: 20 older names screened, 18 README results and 2 unavailable. No new
 - learn-wgpu, blog, vocadata and Netflix-4K-Script README unavailable; remain unresolved.
 
 Checkpoint: 20 older names screened, 16 README results, 4 unavailable. No new paper IDs. California and U.S. statutory parsers are cross-referenced to Lexguard; no private user content from my-data imported.
+
+
+## Batch 22 — language notes, statutory hierarchies and creative utilities
+
+2026-12-12 local. No new standalone mathematical paper candidates.
+
+- us-code-hierarchy-data 53f0c63e2564573bc15874219c722c331f633df8, us-code-hierarchy-flat-data 7fcd25a5e93a3f92c4a69b1290004cc00c751d34, uscode-project-planner 71b09a675525490b61fadcfe8cfe03f784f950ed and py-rust-code 90d736480e24b519f8e2684d1b82772c7fc8cee6: nested statutory hierarchy, flattened representation, search-index planning and parser prototype. Cross-reference Lexguard/Q-054/Q-055; no formal semantic preservation or legal theorem established.
+- language-study cf9f864eda84da60ba2915f5569bae5bf0eaccd3, american-sign-language-gif ac8e352c6a566d004e637e798b0200d56647344b, constructed-languages-resources 995ea5fa4a7b5455b8d4938c8975c9208d23fc1c: language-learning notes, sign-language flashcard media and constructed-language references; no linguistic model or dataset analysis.
+- vocage/flashcard material from the previous batch remains a possible corpus input to Q-067, but no spaced-repetition or phonological learning result is documented.
+- littleVulkanEngine (previous batch) and simple-sphere-inkscape 4922cfdf3ac3c6d91502322f97459291b387d1e9, inkscape-recreate-anime-scene c0f94ebfa99532d351bf0515d60b002a4f14c106, blender-fun a66eb39abc21ca66deeac70f4c2226d7be10ea35, steam-deck-cad (unavailable README): graphics/CAD practice, not computational geometry research.
+- musescore-gymnopedie a0774a39b76938ababe568b719f827172926a252 and poetry 0ea97047274802a95413214b404b1afaba4f1fdb: creative work; no formal music-theory or prosody result.
+- mbox-to-json 4f69856c92a9a3170afbd40a449746f2d32b30f0, journal-entry.el (previous batch), bin-scripts e155c8bee3a699533eeb7319c9ad28d63915f998: data conversion and personal utilities. lets-get-arrested 98fe86a1a622018399b0c854265045bd31ec8cba is a third-party JavaScript-loop demonstration; spacemacs 869641926c0c6cb0c3fbf3d6f3c2c1c0f7f17045 and doom-emacs a6b95f8c4f27344b41085fcd8ce86a140e6820ce are editor distributions; canvas-snake 7d18687f7fed56cbd6d302981ef69e388cc00932 a simple canvas demo; alder (previous batch) a minimal placeholder.
+- usc17.xml README unavailable; retain unresolved.
+
+Checkpoint: 20 older names screened, 18 README results, 2 unavailable. No new paper IDs. The statutory hierarchy repositories add more source material to Lexguard but do not justify a separate mathematics paper.
