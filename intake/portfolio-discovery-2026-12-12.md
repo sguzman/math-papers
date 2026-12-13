@@ -640,3 +640,15 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - bevy-flatr and bevy-explorer README unavailable; retain unresolved. Zpars was already screened in Batch 25; no duplicate work needed.
 
 20 attempted, 17 nonempty READMEs, one empty and two unavailable. No new paper IDs. No research initiated.
+
+
+## Batch 27 — historical distributed data-collection architecture
+
+20 previously ambiguous repositories screened. All 20 README files returned content; several are minimal descriptions rather than substantive documentation. No new standalone candidate.
+
+- Duolingo collection architecture: duo-db 274471dbc382ba03440c64a41a0b3c8b24ff64a6, duo-conf c742741172d75145640a4bac3789f1a5e94e7b90, duo-service-ready 874a1220c33229f5f71a7108733357bfbcd040ea, duo-get-http 59bd8ee8aae4d44c53fb9a60e8b3ff9516f3de2e, duo-get-friendship 267fd5d15b6f6e770283e87347a75fcede9c60ff, project-duolingo-db 6f4d6a442020e7f9bae3385f41096a47998ea49d, project-duolingo-user-grabber 0e95c52d11978ae324e993222dfb681ae6b89601.
+- Second-generation services: project-duolingo-v2-db 7a1f7eea831ce06285abcbc04919da9de95ab652, project-duolingo-v2-get-http 35e113523843c1149d74060f0edf17e6585be546, project-duolingo-v2-user 7e27d786128f7e5a45678815422d2a996ec59588, project-duolingo-v2-clock 236952bdb561a9f52e0ab12277886a4d4f813b60, project-duolingo-v2-sql 16deef36dc3fadaa47ec53116a5d2757faf6ae86, project-duolingo-v2-sql-read 51537b6525766dca3d3c1094d79d9fbbec087654, project-duolingo-v2-sql-write 316794aa34c0057b1a0da42d80c7dcd241e23ed7.
+- Direct source review: project-duolingo-db schema/02-users.sql e6f2eed0a618f43e8f53868f15b6d369d384d7c6 stores unique numeric user IDs and insertion timestamps; v2 schema/02-users.sql 390f32af798d1f48aaf236055e78f89b6bcbd9dd instead stores usernames and timestamps without uniqueness on usernames. V2 schema/04-user-queue.sql 56145ddcab5a2806554cb0c3a5fa8ce0f3cfd06d defines a username queue. duo-get-friendship server.proto c86e96ad7d257ab6ea5d7130bf9bc04537454273 defines a user-to-friends RPC. These are concrete antecedents for graph-discovery sampling and repeated entity observation under Q-108/Q-115, not evidence of unbiased sampling, a completed graph, learning outcomes or an estimable historical panel. A CSV path exists but contents were intentionally not retrieved; no personal profile data imported.
+- airflow-duolingo-dag b82a0f9a23a2763a41457bcf907259ee62b3fa1b and kubenetes-data-pipeline 87e743acd54aa0ba15ca85969429b6796ac6dcae orchestration; duolingo-js 62895a025825f177af58732cb818c08c3c8f3485 tracker; youtube-new-gen 3f1ebd62f16534d670a40f779412fd876ae07c17 generalized collection engine (root inventory confirms db directory; no configuration secrets retrieved); GoDataMassager 0efd6e04c942fa89048ea0faa678472e2793e449 minimally descriptive, retain substantive review unresolved; MillProto 0dff01a74a23c7a41dacf10fe3a5cd21b29ee0ba compiler-plugin integration. No distinct mathematical result.
+
+115 numbered records, 113 candidate families before further deduplication. Batch 26 persistence verified. Next screen remaining older ambiguous clusters; no new research or drafting.
