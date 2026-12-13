@@ -664,3 +664,14 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - GPeaSy README unavailable; unresolved.
 
 20 attempted, 19 readable README files, one unresolved. No new candidate IDs; 115 numbered records, 113 candidate families before further deduplication. Previous inventory readback confirmed 492 beyond metadata triage. Next continue oldest ambiguous cluster.
+
+
+## Batch 29 — early Scala applications and spatial-data visualization
+
+- HaveScourage d0e14e08f012233fdc84d40d6c1df59bada213ef: Santa Clara County crime-report visualization, no statistical inference evidenced. Related spatial-data antecedent to Q-108; no new ID.
+- Collection/service READMEs: Swatch 48073c64ce7d13b59fda519de590695a634b7870 (TV metadata), Scaluber 5b1d66a708fa053166f898fb71ccc135f3ab1314, Scallaborator.js f0968dcd9a55ad5aecfed73df843894497d1dc19, UberLogin 849f3cf3b13225f652223f4bdfdc8e9da996bed2, UberLoginJS 562b9d20d9bc5a0a446f86eb8a80bc02cd62ef84, UberData cb16805965ec2f991c75d58070962432c3515a47, FeedMeUberCookie 90011216e3e912b2512b89dd667b91638e988bf7, ScAUr 121961f4d530a663f49532c51de27eee952d6c10, GoldMiner 75fe1545a6d33de689731609cce72d41ed925a69. No original statistical result established. No authentication material or trip records accessed.
+- JSoldOnGold dca0e89cf6af939537996d913141b1337a586f67: badge-heavy opening; substantive scope unresolved. UberLagg shares UberLogin README blob exactly; Scala.jsCanvas and Scala.jsHoverMouse share BouncyBalls README blob 4864d4805d7a17f35beec2d90b2a1b431f194816. Duplicate documentation is not proof of duplicate code.
+- SCruelebra e8e2c9afa233188230737a2662e20dd91b821a11, Binding.scalaSpinner da25f00208dc501946474b95926514ff230ad668 and Binding.Scala-Repeater 5c1f3b0980f47da9f69e4d70f37af857850f5595: reactive UI/game examples; historical implementation antecedents to Q-065/Q-110, no formal result.
+- AmericanDadEps, UberDL and BindingGoogleMaps README unavailable; retain unresolved.
+
+20 attempted, 17 README results, three unavailable. No new paper IDs. Batch 28 backlog and inventory readback verified. Next remaining old application cluster; all candidates parked.
