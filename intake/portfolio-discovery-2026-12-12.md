@@ -772,3 +772,15 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - Ishiiruka, playall.js, overwolf-marvel-rivals-crosshair, cs2-reactive-crosshair and rusty-cs2-reactive-crosshair README unavailable.
 
 20 attempted, 15 readable READMEs and five unavailable. Batch 36 backlog/inventory readback verified. No new candidates or research activated. Next remaining ambiguous public inventory, then deeper mathematical source audit.
+
+
+## Batch 38 — retrieval, transcription and external software references
+
+2026-12-13 local. No new paper IDs.
+
+- Retrieval and document tools: annas-mcp 7909a2797a969fa7a4b6bef5908e9a109c292c5a and libgen-search 0eac7042284851142fa988e40bdcb9c1755de999 describe search, filtering, and deduplication utilities, historical infrastructure antecedents to Q-071, not validated retrieval research. No underlying copyrighted materials downloaded. docling-serve 1517f23c70661ffc42acb7b7ffcd2aa56ef4e744, whisperX 2b1addae217ed600fd3e22907a6b14a18054b436, doxx 5cc98a618e46d76338ce0e18b4945f889163201c are external implementations, no upstream findings attributed to owner.
+- Other external reference READMEs: fireplace 4f5d67b27082e2a8b586378f2a9a7c3216ffa4c2 (Hearthstone simulator by jleclanche), alejandra e8aacd02d6c790ea1129359f2e1a4ea6d96fee5a, GPTs 8398370dd28ff3e45f3cfaf0be0da6418e746e02 (third-party prompt collection), spotube 26bb1d71eef502ada7ee637e5f56a16c76b313d5, madamiru 3d51426c1cd173264260eff6b7074449603792a4, Vita3K dcb10ff56818c19ebedd54046c13edb0078fcf6f, Kyty 46accf227cd56566d4ac03d31ea9f8e870fa3518, blender-mcp 508f28751abb8aa48dcac30c7171cc1d4d994fba, lstr 30f315e767d66946a8e771ab61c55b9ca30b4d94. No independent fork-delta audit.
+- apple_generative_model_safety_decrypted 962a026fef088be64ac6970b99011edaaf890e01 describes metadata aggregation by locale and region; attribution unresolved, no quantitative result established. NX7 ee314e73e2583e666263dbaf5eab3d489a9cd466 describes game tooling, authorship unresolved. No operational details, keys or prompt contents imported.
+- glimpse, God-of-War-Ragnarok, pdf-to-studyv2, system_prompts_leaks README unavailable; retain unresolved.
+
+20 attempted, 16 readable READMEs, four unavailable. Batch 37 backlog/inventory readback verified. No research activated. Next remaining 42 ambiguous public names, then deferred high-value source audits.
