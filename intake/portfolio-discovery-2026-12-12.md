@@ -515,3 +515,19 @@ Checkpoint: 115 numbered records, with Q-113 and Q-114 consolidated into existin
 - rocket README unavailable and remains unresolved.
 
 Checkpoint: 20 older names screened, 19 README files available. No new paper IDs. YouTube-related collection tools cross-reference Q-115 but do not provide a verified longitudinal dataset. The older archive remains large; next prioritize math/logic/formal-methods and quantitative-data repositories over generic app scaffolds.
+
+
+## Batch 19 — older data utilities, compilers and reference collections
+
+2026-12-12 local. No new standalone mathematical paper candidates.
+
+- rafy-rs c1749c0532dca62ec4abb72a152c419e669d47d7: YouTube metadata library; another historical collection antecedent for Q-115, no statistical method.
+- iron-kaleidoscope 8e2953cbb30ac6a0096a79c06eaa1cc12f526b47: LLVM Kaleidoscope tutorial port; parser, AST and compiler pedagogy, no original compiler theory.
+- crawler cbbdf37da7bf8648d3825a37d9440a20f92315e2, get-uber-trip-data fb8b317797b3fa2654715f6b97f1b9be7217f42a, evernote-to-postgresql e92694e77f4b247e8c04f66879a0145e6ea56366, calibre-duplicate-finder f0ec1df6e31ed324bcdefcce6005fd87e69a6ecb, Simple-Dork-Scanner 1576c845c27f7c7102027bc8a120ea1bebf50775: extraction, migration, duplicate detection or scanning utilities; no reported mathematical result.
+- data-scientist-roadmap 2e40572ceff3504ea987cb71a58a185695c718a5, command-line-tools 15f83aa481eddfdbc5bf3d6c9e99adc79ace7a86, blogs 111b1ead9892aa2cfbe763f797c2872c91b5d5b5: curated learning/reference collections, not owner-authored research.
+- Google-IPs 413f896f8dd7dbd7824bf5c6a98a0b47c0f9c176: external IP range dataset; no mathematical analysis. bruteforce-database 424d3eb25ca151950cbab07a085cd733e0a88f4c: password dictionary collection; no research claim.
+- Shrine 0aae5d8d66d5f02ea2bfbad9320fd2cb106e6c4a, typescript-electron 65d1a25880a50d09fbe245b9075266df048e7cad, asmttpd 906da8a8dacba38f8b4b1b4c0ed2d18aebf12170: operating-system, template or low-level server engineering; no mathematical result.
+- .tmux 470007d976f7a9c0bc308a21eacbe99fc54dce39, vimrc b7b09cb8be997a046bf35958d02986be369a6365, pocket-cli f75511e2913adb35b43883191a8311650a585431, newsboat c1122aeb2dfaa4b81612da51b3b6e0b9758e7bbd, epr ce2abcbdcc76fbcfbaa39246db5da0c5025cef5f: configuration or upstream applications; no owner-authored mathematical content.
+- crunchbase-data and mongodb-json-files README unavailable; both remain unresolved.
+
+Checkpoint: 20 older names screened, 18 README results, 2 unavailable. No new paper IDs. Q-115 remains the sole statistical candidate from this group of legacy YouTube collectors; the older collector code alone does not establish a usable longitudinal sample.
