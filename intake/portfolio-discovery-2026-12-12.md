@@ -737,3 +737,15 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - home-lab and rusty-youscrubber README unavailable.
 
 20 attempted, 18 readable README results and two unavailable. Batch 33 backlog and inventory readback verified. No new research activated. Deferred substantive source audits remain required.
+
+
+## Batch 35 — document-processing and emulation references
+
+2026-12-13 local. No new paper IDs.
+
+- Document and data-processing references: aeneas 5f78c069552e6d23edba592cf1b195a093a32738 explicitly describes an upstream fork, docling a65803b30cd6189d8e25cf3cc687a8d521b402a8 links upstream implementation and paper, piper 18c67d72f9e5a9f2bc63e8bf5a9ea7a74f44190c describes upstream neural speech synthesis, xsv dea13e62af5449204b1721ac40b9855ea5cd46dc links BurntSushi's CSV tool. These are reference technologies for existing data/retrieval work, not owner-authored mathematical results.
+- External utilities and metadata collections: moviemon aec0f624aeffb7fff0b92d924338f12d3d3beac4, titledb 6715cf476b81d7da1e4c40b7e6fbcb709a0d8b8a, PearsonDL ea053f3e88934e98662d3202cb69c477f66e227e, krabby 49e7cd6f1505ddb92ce3d002d7848d1074c50a39 (derivative software; specific fork attribution not audited). py-libgen 6cc4c24da7feb9304e3bc631ed5e40a202872446 and hs-libgen ca55026e21d64c595cecb8b4a20e8af29a7d654e are placeholder/minimal documentation; substantive implementation unresolved.
+- Emulator and archive READMEs: switch-port-mods 467b7071bd84b20e1add3f834a2475d985738fa5, yuzu-mod-archive c8466961d0b76935abf0380ad4238bd0f91d17f1, Cemu dfd35791c14f32e1332fcabdc08ba791e28e04c4, bsnes 1f2aca717377727c9e9fb27e6ee7cff39949deda, mgba d937fa0c9b7d56fe0fb336c37b5dd59e23735124, desmume 4d74327153e9b36e4b5553405f03c249dcc1d022, wiiu-titlekeys 5556eb8776e401c27b5c3c70b9ce4d9076a7c0b9, libretro-database 168ec8e2cc917bc15bdd8af57f14632f00b8f6ad. No upstream research attributed to owner; no key material or archive contents retrieved.
+- subs and suyu-emu README unavailable.
+
+20 attempted, 18 readable README results and two unavailable. Batch 34 readback verified. Continue remaining ambiguous inventory; deferred substantive audits required before closure. No new research, drafting or publication.
