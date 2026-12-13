@@ -652,3 +652,15 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - airflow-duolingo-dag b82a0f9a23a2763a41457bcf907259ee62b3fa1b and kubenetes-data-pipeline 87e743acd54aa0ba15ca85969429b6796ac6dcae orchestration; duolingo-js 62895a025825f177af58732cb818c08c3c8f3485 tracker; youtube-new-gen 3f1ebd62f16534d670a40f779412fd876ae07c17 generalized collection engine (root inventory confirms db directory; no configuration secrets retrieved); GoDataMassager 0efd6e04c942fa89048ea0faa678472e2793e449 minimally descriptive, retain substantive review unresolved; MillProto 0dff01a74a23c7a41dacf10fe3a5cd21b29ee0ba compiler-plugin integration. No distinct mathematical result.
 
 115 numbered records, 113 candidate families before further deduplication. Batch 26 persistence verified. Next screen remaining older ambiguous clusters; no new research or drafting.
+
+
+## Batch 28 — early application and algorithm-practice archives
+
+- htop 100b93820ade4c16225673b4ca62bb3ade63c313 explicitly credits Hisham Muhammad; external reference.
+- LeetCodeScala 8ad33e939bbf4712814505b0c3cef3c33316d68e and HackerRankSolutions 5b88e0de58f4815d3a4e9e12df331512eba14240 are solution archives, not evidence of novel algorithms.
+- RxjsKeydownTillKeyup c98125cd83dfa0e21651a734554c0fa0a24a56fa and Rxjs2dBox 7e1de2537940415fccf717de67fa4e15629cf990 document early reactive event-stream experiments; cross-reference Q-065/Q-110 only as historical implementation antecedents, not formal results.
+- Application prototypes: AngularSliderBackgroundBind 6d2a601d11d7d5f0cbfd38b35e080c957e3f62f8 (generic scaffold), ReactCounter 7358f22f3a8a1985bbcfc32b9eb73ffb43a456b8, 2dBoxMan 719188050b83928e159681784a705d3372a17085, JSnake cecbabbc1236d033572427725536405e8d710f61, Angular2InlineBlockCalendar 3d051f9a777bc074cd9a468f890e596dc5a31e29, RESTEasier dce907dccdff163c5a2579906422edd51d85b807, Scache 82ca8e542558b71a693907f2dd39e684f76045f7. No distinct research result.
+- Collection/automation utilities: Twitter-Universalis a4277d95c945793441c3dc1b3b04649883724668, BadDomainsList edf8131121111ff796f8204c1fd3b9a49142e8ee, WaffleSubmitter ac9fb70c854a32f0b67a5fd7c21612dfc6054bbf, UCSBGoldMiner 6de69157d8f8a407eeae5c9841e54c3460425a1f, WafflesAndPy c9610510909d4e9cff8aa1f17dc86f221ec57c11, Scraber 1c367b0b87635bd4c87b5a3121a85ccadb51bcc0, Scrawler 926b8a99e31b63b8d4db1fa750106fd7d094ba59. No statistical analysis established; no credentials or personal data retrieved.
+- GPeaSy README unavailable; unresolved.
+
+20 attempted, 19 readable README files, one unresolved. No new candidate IDs; 115 numbered records, 113 candidate families before further deduplication. Previous inventory readback confirmed 492 beyond metadata triage. Next continue oldest ambiguous cluster.
