@@ -263,3 +263,21 @@ Queue total 78 provisional families (+23: 18 interdisciplinary prospects includi
 ### Checkpoint
 
 102 unique queue families expected (+8, including two companion/merge candidates and three applied computational-science prospects). No new mathematical manuscript recovered; count remains three, plus historical philosophical essay provenance. Nine core repositories upgraded from earlier preliminary screening to evidence-first-pass or bounded engineering deferral; inventory already counted them, no additional new screened repo count. Next: systematic whole-public-inventory metadata/name classification in finite batches with explicit distinction between metadata triage and source review; discover additional original research beyond the curated list, verify forks/references before excluding, and target only substantive candidates for content reads. Private intake still requires a privacy-safe durable destination; do not copy nonpublic names or claims here. Historical unresolved paths and remaining selected report audits remain deferred, not silently treated as completed. No human action required.
+
+
+## Batch 08 — whole-public-inventory metadata triage
+
+2026-12-12 local. Refresh enumerated 13 repository pages (12×100 plus 78), matched every original public inventory row by case-insensitive name and explicit public visibility, and found three additional public repositories: xaligenia, metricon, vellora. Current verified inventory: 1,138 unique public repositories. Previous 30 source/README/registry-screened entries retained unchanged; 1,108 others classified by metadata only.
+
+| Intake status | Count | Interpretation |
+|---|---:|---|
+| metadata-research-lead | 110 | Name matches broad research/quantitative/technical keywords; prioritization only, many false positives expected |
+| metadata-ambiguous | 635 | Name/size insufficient for judgment; needs further triage |
+| metadata-low-priority | 360 | Name suggests ordinary app, wrapper, tutorial, scraper, infrastructure, etc.; not definitive exclusion |
+| metadata-empty-size | 3 | Connector reported size zero; source not verified, not definitive stub exclusion |
+| Earlier source/README/registry screening | 30 | Preserve actual earlier review levels |
+| Total | 1138 | Metadata accounting complete, source review very incomplete |
+
+Connector list response exposes name, size, branch, archive flag, visibility but not descriptions or fork flags. No fork/original-authorship inference from names. Heuristic priority checked before low-priority patterns; arbitrary broad substring matches (e.g. "lean" in "clean") deliberately retained for later verification. No private names copied. No new paper ideas added; queue remains 102. Inventory commit 8c1e10c4e30448a72de5ebab89593cedc412f5ba, verified blob 8332f6d1760f6a656babfbc8a9f27a98e7d7de56, zero literal unreviewed statuses does NOT mean source screening complete.
+
+Next bounded batch: inspect high-signal historical research names (CoqRepo, coq-irrat2, Scalebra/Scalaber, riemann-for-anti-dummies, nbodysim, mathematica-functions, rust-type-calculator, prime_factor_guesser, num-chrunchr, symfose, manifoldr, kalx, simurom, synmetra, typefinch, correlate-stocks, pollstats, weathergraph-rs, GraphCast-test, wxmatch, metricon and related) by README and actual linked reports/code. Preserve source gaps. Then continue priority candidates and ambiguous names, with special attention to newer opaque project names (ordina, orvexa, noetica, etc.) rather than claiming blanket exclusion. Revisit low-priority category for false negatives. Private intake remains privacy-separated, destination unresolved. No human action needed for public screening.
