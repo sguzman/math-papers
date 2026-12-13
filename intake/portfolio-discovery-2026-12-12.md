@@ -688,3 +688,16 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - GoWatch and Ionime README unavailable.
 
 20 attempted, 18 README results, two unavailable. Batch 29 readback verified. No new research; next historical archive cluster.
+
+
+## Batch 31 — historical web archives and reference collections
+
+2026-12-13 local. No new standalone paper IDs.
+
+- Scala.json bf5c64c1184fa76d00ac439ad316d164dc6003cc: standards-oriented JSON parser implementation, no novel formal-language result evidenced. AnimeSql 5d4ddc52db1f0c713d87d106b47a0db7b47493d9: scraper/storage redesign, no statistical analysis. sitemap-gen 3111a6d98af118051ea406dd8886f5629fb3b51a and ip-address-array 301ae0e6603b7ce0a98d11dba779624f3dbae5e1: utility descriptions, no established mathematical contribution.
+- Minimal or badge-only README descriptions: it-eb.com afe6167d60b02f113baf5d79e084203b101dcc67, fresh-pages 2d8e4f1095b066bf81c376590d6d591d9f52f2bb, pages b6b0088e62244db76f7f14910977eeca9f9042fb, page-silo 5c4550e83c98335c9ee2159fc6c6550a6eb67c40, page-silo-snapshot b5366d112dce1acbbb2dbda8bbd6e490d59e7860, pages-silo-links 910617bdaba3a348fa2cbd7eaa220dad9eb33b39, gather-it-eb 1b7b5cd4702772609677b01755c8da99e1b2b882. Retain unresolved; no inference of algorithm or archive properties from names.
+- VietnamDNSLeak 6194efaafe350b1594885d9c6d2d33a43a2151f6, RussiaDNSLeak 4a7dc19452267bbc89c6919d6c263ffdc178e9c6 and NorthKoreaDNSLeak 3097392f93f065dae878049e07d492e9271ce051 document historical third-party DNS data collections, not owner-authored statistical research. No underlying datasets or operational procedures imported into intake.
+- bibanon 7c75ae74ab4aa3b8d05d2af42c9373c516522f40 is an external internet-culture archive; DWD-Sample-Readme 7c7ea2903dd7497d17d4d0c01f2197bcd59995b8 is educational template; The-Planetary-Assault-System f9b47bc2209d98e3d866ae8b2397fd2c6f9ecc7f is a security tool README with frequency-analysis claims, no original mathematical result or owner attribution established. No operational details imported.
+- fresh-pages-snapshot, binrev-201, binrev-101 README unavailable.
+
+20 attempted, 17 readable README results and three unavailable. Seven minimal descriptions remain unresolved. Batch 30 backlog and inventory readback verified; 115 numbered records, 113 candidate families before further deduplication. Continue remaining ambiguous archive clusters; no research activated.
