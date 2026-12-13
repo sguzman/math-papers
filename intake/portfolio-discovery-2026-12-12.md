@@ -759,3 +759,16 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - ThatSkyMod, DeepFaceLive, library--, journal-subs, simple-rust-module README unavailable; retain unresolved.
 
 20 attempted, 15 readable READMEs and five unavailable. Batch 35 readback verified. No new IDs; prioritize historical essay full-text comparison and substantive mathematical source audits before closure. No research activated.
+
+
+## Batch 37 — data systems and media reference archives
+
+2026-12-13 local. No new paper IDs.
+
+- External data systems/reference READMEs: mini-dashboard cd6b469982b4c87a044b7e1ba1854b2aa5b20f23 (Meilisearch), greptimedb 94944c36ba790140dfdfdecc1da05f6998c8b260 (GreptimeTeam), materialize be6e4e7ffdf220cf9f72dfaca4b546ad72c7702a (MaterializeInc), nh 48d0ae99f03b9a4067ba34b537733f231d274064 (nix-community). No owner-authored database or consistency result established.
+- Game data references: pokemonData c51aa23674336438a5e851f5085ee26bbc8e9744 (documented historical dataset updates from PokemonDB), pokemon.json 47ed96a10cd5ef96445af36e29312b2b35f7bfd2 (Bulbapedia compilation), ArtifactDB f4a7e0684a2dc67368e6186c26196065b31c6f26 (ottah, card metadata). Supporting resources only, not demonstrated original game-theoretic research.
+- Media references: storyteller f29f9a24f8cad36e1b90594ea2023f4201a8a163 (ebook/audio alignment platform), bark 4ea12b7744699f91c4a2650ccd4ef3ee8ea643e3 (Suno audio model), yt-dlp e476c0084b2a8a7846bdb7f1022b0d6f626ddf04, Syphists-Starbound-Songs 421f7e6866c57c94a7e9375b78a5a9bfa03fdcbd. piper-flakified 3dd37ee6578caa5a6f710ba5957be7ef24cd92ba is packaging work rather than speech-model research. No upstream findings attributed to owner.
+- AssaultCube-Multihack 932679ec2170e1337bdde8def5eda2d9678dfa80 links rdbo upstream; Honkai-StarRail-ACE-B 52d0f36862b4e98c524248e5d2744e0693e4a4f6 and SussyPayloads 1b28611aa96dee1b760d1847c32cf0f4b002fc19 describe game tooling with unresolved authorship, no mathematical findings demonstrated. No operational instructions imported.
+- Ishiiruka, playall.js, overwolf-marvel-rivals-crosshair, cs2-reactive-crosshair and rusty-cs2-reactive-crosshair README unavailable.
+
+20 attempted, 15 readable READMEs and five unavailable. Batch 36 backlog/inventory readback verified. No new candidates or research activated. Next remaining ambiguous public inventory, then deeper mathematical source audit.
