@@ -701,3 +701,15 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - fresh-pages-snapshot, binrev-201, binrev-101 README unavailable.
 
 20 attempted, 17 readable README results and three unavailable. Seven minimal descriptions remain unresolved. Batch 30 backlog and inventory readback verified; 115 numbered records, 113 candidate families before further deduplication. Continue remaining ambiguous archive clusters; no research activated.
+
+
+## Batch 32 — historical technical references and collection utilities
+
+2026-12-13 local. No new paper IDs.
+
+- External technical reference or learning collections: osx-abi-macho-file-format-reference 6d986e02b75e7db35ea83cf6f76768451e502c39 (explicit copy of Apple documentation), maloader 42adb5aa8f4518d341ac082b8e2e51b82e426711 (shinh), docs ad758cf635fb27082c1b2d78dabbb001aba23177 and pics 33c9ee606e95a2ef1715238e0f8a14edf02937f9 (Corkami), gitignore 7014eed78dc3fe92dbd1c8556847ef2e2639a158 (GitHub templates), LD46 35b73ec2cab3215c4793cf419bb2a1755d9d63b3 (external game reference), rust-invaders 13144d0fab76b2c1b6da1a8944ff6a0597c0c80b (tutorial), devicon ea3051c04ae2ab4fddf3ab6e5dbe018d51d64361 (upstream icon collection). No original owner research attributed.
+- seclab.cs.ucsb.edu b5672b84de31484399516049c18a488b0b3974ae is a bibliography collection; fernmelder f532074e51654f0331aa691c70d2ccea70feed37 describes async DNS resolution, no performance evidence. osrxbox-json-to-sql 5c05809e79effa74cc60185c1eeb6b859c55a8bb, db 9d980cb25ae8d27a2dcbacc83caeb4248884a9b6, project fb4cf8bb8eabcf02ab45fc63c20a2aeba6307fd4, http-endpoints 5a0cdb87083c2a967b735d61c16613c724da3fe2, query-elasticsearch bb289eaae427689ae9c7920bd74655d0131cf044, dynmap-state-saver 344a14b9d1e1c52e90c17cad1635071d548df392 are collection/infrastructure descriptions, not mathematical results.
+- py-sox-snapshot 7d16e4e16438957ab0a940123ba087008282948b describes audio-level recording; possible historical Q-069 observation antecedent, no time-series analysis established. english-fiction-writeup 652a1170aa547af08bf8a44e168258eeedd5361c is transcription practice; sguzman b13aeff876baa36c18756a70aa353f51e41e9808 is profile entrypoint, not original research.
+- us-code-docs-type README unavailable; retain unresolved, related legal data cluster warrants source followup before closure.
+
+20 attempted, 19 readable README results, one unavailable. Batch 31 backlog and inventory readback verified. No new research initiated. Continue remaining public inventory and prioritize deferred substantive source audits before closure.
