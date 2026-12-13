@@ -797,3 +797,17 @@ Checkpoint: 20 older names screened, 15 README results, 5 unavailable. No new pa
 - feedrv2 README is empty (e69de29bb2d1d6434b8b29ae775ad8c2e48c5391); substantive scope unresolved.
 
 20 attempted, 19 nonempty README results and one empty. Batch 38 backlog/inventory readback verified. Remaining 22 ambiguous names; preserve deferred high-value source audits. No new research activated.
+
+
+## Batch 40 — temporal alignment, canonical representations and provenance
+
+2026-12-13 local. No new standalone ID; three actual source/contract reads support existing families.
+
+- Piperd README 4385a0855e4920ecb3a217108390a7004f0c044c and src/align.rs 8511e5d28b00d158f2b79aa7e896a7a6ab8d33c9: proportional phoneme duration allocation to integer waveform sample counts, rounding with reverse-order residual correction, word span aggregation and monotonic millisecond repair. Q-069/Q-037 supporting source. No optimality theorem or alignment accuracy measurement established; finite nonnegative durations and valid mappings are necessary assumptions, not independently validated here.
+- sub-convtr README 464696623233fc00bd99aa4bc1aed1b9c771be23 and src/model.rs 6f3153a57af347dfb8dd2241b27e83448c1b6695: canonical transcript cues with signed integer millisecond endpoints, text and optional speaker, optional source/language metadata. Duration uses last cue endpoint, so ordering matters; model alone does not enforce monotonicity or guarantee lossless format round trips. Q-054/Q-057/Q-069.
+- bw-password-dedup README 3f21205b24073617afff1e232daf33f6407f8d4f and docs/decision-contract.md b8870ba3364c4b3286d0e453bf8e4f4927bcb72a: snapshot-bound decisions, explicit conflict actions and source-position accounting, deterministic replay under fixed ordered inputs/policy/decisions. Contract reports 55 unit and 25 CLI integration tests at historical M5; not independently replayed. Authentication binds snapshot, not editor identity or decisions. Q-057/Q-065/Q-109 supporting source; no novel cryptography claimed. No credential data retrieved.
+- Pulsewire 12b91237ebb2f8a50ee7395f9f0b43987392dd4e adaptive polling and bounded per-domain concurrency (Q-065/Q-069/Q-115); Oxbed 7210520c39dd1923cdc1b4cc5fee2d7b4cbba71a word-vector training and retrieval pipeline (Q-067/Q-071/Q-093); Cite-Otter 7c8c22010fa803a59dc862965105c52d2af073ec compatibility-first reference parser port (Q-071). Directory inspections confirm documentation exists; substantive experiments remain deferred.
+- csv-to-json cd1b4e3bb95f01cdfe9bdcdd5a485cd9c4051372, calibre-metadata-update a846c7e076e893271f274e8c5d34a8e898fef45e, calibre-updatr-rs aa253ec231f7b89d7b4231138aa5b7f844cc7e2c, chunkr b1852d7ac8976eb65616a55cefa8bab0bada89fa and cfr-to-text 7287b66880fcd4e255a1361186c3f6d558f8e0f1: streaming, idempotence, deduplication, extraction and metadata infrastructure. Existing Q-054/Q-057/Q-065/Q-071 crosswalk; no novel result demonstrated.
+- EasyABC b98ac3862a37f10b252d6b2718c4c89ee8d11a4f and surreal-mcp 01ed8e8e8a5907a189287ab143783f825ba619a7 external reference implementations. qdrant-mcp-ollama empty README e69de29bb2d1d6434b8b29ae775ad8c2e48c5391; js-scripts, internet-archive-collections, fiction-stuff, sal-wiki, assets, libgen-filter unavailable.
+
+20 attempted, 13 nonempty README results, one empty and six unavailable. Batch 39 readback verified. Remaining two ambiguous names; follow with deferred mathematical source audits. No new research initiated.
